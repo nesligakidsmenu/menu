@@ -1375,31 +1375,8 @@
     "aktif": true
   },
   {
-    "id": "b8b73318-039c-4205-8634-21c3869f0285",
-    "order": 67,
-    "anaKategori": "soguk-special",
-    "altKategori": "frozen",
-    "isim": "White Chocolate & Vanilla Frozen",
-    "fiyat": 230,
-    "resim": "white-chocolate-vanilla-frozen.webp",
-    "aciklama": "Beyaz çikolata ve vanilya aromalarıyla hazırlanan, pürüzsüz dokulu serinletici frozen.",
-    "kalori": 335,
-    "icerik": [
-      "Tam yağlı süt",
-      "beyaz çikolata sosu",
-      "vanilya şurubu"
-    ],
-    "alerjen": [
-      "Süt"
-    ],
-    "kafein": false,
-    "vejetaryen": true,
-    "onerilen": false,
-    "aktif": true
-  },
-  {
     "id": 34,
-    "order": 68,
+    "order": 67,
     "anaKategori": "soguk-special",
     "altKategori": "frozen",
     "isim": "Strawberry Frozen",
@@ -1420,7 +1397,7 @@
   },
   {
     "id": "cd2d4e8a-cb45-4807-bf77-c62caa05ff9c",
-    "order": 69,
+    "order": 68,
     "anaKategori": "soguk-special",
     "altKategori": "frozen",
     "isim": "Strawberry & Mango Frozen",
@@ -1443,7 +1420,7 @@
   },
   {
     "id": "12d149be-6fbb-4fb8-b6af-5a0c7c3f9a6b",
-    "order": 73,
+    "order": 69,
     "anaKategori": "tatlilar",
     "altKategori": "pastalar",
     "isim": "Affogato",
@@ -1465,7 +1442,7 @@
   },
   {
     "id": "a69f1952-807d-4fee-b441-a54597985662",
-    "order": 74,
+    "order": 73,
     "anaKategori": "soguk-special",
     "altKategori": "frozen",
     "isim": "Strawberry & Vanilla Frozen",
@@ -1488,7 +1465,7 @@
   },
   {
     "id": 36,
-    "order": 75,
+    "order": 74,
     "anaKategori": "soguk-special",
     "altKategori": "smoothie",
     "isim": "Strawberry Smoothie",
@@ -1511,7 +1488,7 @@
   },
   {
     "id": "a7bb0400-fa8b-4d3e-97d8-cc9de0c9d147",
-    "order": 76,
+    "order": 75,
     "anaKategori": "soguk-special",
     "altKategori": "smoothie",
     "isim": "Strawberry & Mango Smoothie",
@@ -1534,7 +1511,7 @@
   },
   {
     "id": 37,
-    "order": 77,
+    "order": 76,
     "anaKategori": "soguk-special",
     "altKategori": "smoothie",
     "isim": "Mango Smoothie",
@@ -1557,7 +1534,7 @@
   },
   {
     "id": "66193de1-a296-4720-877e-537da2e2cfe0",
-    "order": 78,
+    "order": 77,
     "anaKategori": "soguk-special",
     "altKategori": "smoothie",
     "isim": "Mango & Vanilla Smoothie",
@@ -1580,7 +1557,7 @@
   },
   {
     "id": "2d17d419-d427-4c20-aae4-30dfa0b81d07",
-    "order": 79,
+    "order": 78,
     "anaKategori": "soguk-special",
     "altKategori": "smoothie",
     "isim": "White Chocolate & Strawberry Smoothie",
@@ -1603,7 +1580,7 @@
   },
   {
     "id": "101c3dcb-871a-43c1-9731-3bca74921054",
-    "order": 80,
+    "order": 79,
     "anaKategori": "soguk-special",
     "altKategori": "smoothie",
     "isim": "White Chocolate & Mango Smoothie",
@@ -1626,7 +1603,7 @@
   },
   {
     "id": "b6ba6ca0-9d00-482c-9a9a-7816b4518579",
-    "order": 81,
+    "order": 80,
     "anaKategori": "soguk-special",
     "altKategori": "smoothie",
     "isim": "White Chocolate & Vanilla Smoothie",
@@ -1649,7 +1626,7 @@
   },
   {
     "id": "13c30a43-595b-4dfb-b503-62303466f36c",
-    "order": 82,
+    "order": 81,
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "Chocolate & Vanilla Milkshake",
@@ -1672,7 +1649,7 @@
   },
   {
     "id": "c51c4fff-dfc0-4601-a30f-4b9fc6c59843",
-    "order": 83,
+    "order": 82,
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "Chocolate & Caramel Milkshake",
@@ -1695,7 +1672,7 @@
   },
   {
     "id": "febb8ade-ccca-42db-8ec2-df8deaa11e7e",
-    "order": 84,
+    "order": 83,
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "Mango Milkshake",
@@ -1717,7 +1694,7 @@
   },
   {
     "id": "834236a8-975c-4a9b-9313-01baf65e58f5",
-    "order": 85,
+    "order": 84,
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "Mango & Vanilla Milkshake",
@@ -1740,7 +1717,7 @@
   },
   {
     "id": 21,
-    "order": 86,
+    "order": 85,
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "Strawberry Milkshake",
@@ -1764,7 +1741,7 @@
   },
   {
     "id": "3622192c-eaa9-45cd-81ad-41f777476540",
-    "order": 87,
+    "order": 86,
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "Strawberry & Vanilla Milkshake",
@@ -1787,7 +1764,7 @@
   },
   {
     "id": "f7647fcd-894d-4342-9e89-598f0f87a56b",
-    "order": 88,
+    "order": 87,
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "Hazelnut Milkshake",
@@ -1812,7 +1789,7 @@
   },
   {
     "id": 22,
-    "order": 89,
+    "order": 88,
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "Caramel Milkshake",
@@ -1836,7 +1813,7 @@
   },
   {
     "id": "ebf480bf-2c9a-40c3-9f61-14c585e3cfa1",
-    "order": 90,
+    "order": 89,
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "Caramel & Vanilla Milkshake",
@@ -1859,7 +1836,7 @@
   },
   {
     "id": "426be234-1ef5-4901-911b-569bd6451af3",
-    "order": 91,
+    "order": 90,
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "White Chocolate & Strawberry Milkshake",
@@ -1882,7 +1859,7 @@
   },
   {
     "id": 25,
-    "order": 92,
+    "order": 91,
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "White Chocolate Milkshake",
@@ -1906,7 +1883,7 @@
   },
   {
     "id": "74f37493-d40b-4d33-bb99-6ea4d1ace8e2",
-    "order": 93,
+    "order": 92,
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "White Chocolate & Mango Milkshake",
@@ -1929,7 +1906,7 @@
   },
   {
     "id": 35,
-    "order": 94,
+    "order": 93,
     "anaKategori": "soguk-special",
     "altKategori": "frozen",
     "isim": "Mango Frozen",
@@ -1950,7 +1927,7 @@
   },
   {
     "id": "d5c284eb-f4ec-4f63-9064-a793d34ebc6e",
-    "order": 95,
+    "order": 94,
     "anaKategori": "soguk-special",
     "altKategori": "frozen",
     "isim": "Mango & Vanilla Frozen",
@@ -1961,6 +1938,29 @@
     "icerik": [
       "Tam yağlı süt",
       "mango püresi",
+      "vanilya şurubu"
+    ],
+    "alerjen": [
+      "Süt"
+    ],
+    "kafein": false,
+    "vejetaryen": true,
+    "onerilen": false,
+    "aktif": true
+  },
+  {
+    "id": "b8b73318-039c-4205-8634-21c3869f0285",
+    "order": 95,
+    "anaKategori": "soguk-special",
+    "altKategori": "frozen",
+    "isim": "White Chocolate & Vanilla Frozen",
+    "fiyat": 230,
+    "resim": "white-chocolate-vanilla-frozen.webp",
+    "aciklama": "Beyaz çikolata ve vanilya aromalarıyla hazırlanan, pürüzsüz dokulu serinletici frozen.",
+    "kalori": 335,
+    "icerik": [
+      "Tam yağlı süt",
+      "beyaz çikolata sosu",
       "vanilya şurubu"
     ],
     "alerjen": [
