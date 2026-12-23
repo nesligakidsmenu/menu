@@ -1835,31 +1835,8 @@
     "aktif": true
   },
   {
-    "id": "426be234-1ef5-4901-911b-569bd6451af3",
-    "order": 90,
-    "anaKategori": "soguk-special",
-    "altKategori": "milkshake",
-    "isim": "White Chocolate & Strawberry Milkshake",
-    "fiyat": 230,
-    "resim": "white-chocolate-strawberry-milkshake.webp",
-    "aciklama": "Beyaz çikolata ve çilek aromalarının buluştuğu yumuşak ve ferahlatıcı milkshake.",
-    "kalori": 455,
-    "icerik": [
-      "Tam yağlı süt",
-      "beyaz çikolata sosu",
-      "çilek püresi"
-    ],
-    "alerjen": [
-      "Süt"
-    ],
-    "kafein": false,
-    "vejetaryen": true,
-    "onerilen": false,
-    "aktif": true
-  },
-  {
     "id": 25,
-    "order": 91,
+    "order": 90,
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "White Chocolate Milkshake",
@@ -1872,6 +1849,29 @@
       "Frappe Powder",
       "Beyaz Çikolata Sosu",
       "Buz"
+    ],
+    "alerjen": [
+      "Süt"
+    ],
+    "kafein": false,
+    "vejetaryen": true,
+    "onerilen": false,
+    "aktif": true
+  },
+  {
+    "id": "426be234-1ef5-4901-911b-569bd6451af3",
+    "order": 91,
+    "anaKategori": "soguk-special",
+    "altKategori": "milkshake",
+    "isim": "White Chocolate & Strawberry Milkshake",
+    "fiyat": 230,
+    "resim": "white-chocolate-strawberry-milkshake.webp",
+    "aciklama": "Beyaz çikolata ve çilek aromalarının buluştuğu yumuşak ve ferahlatıcı milkshake.",
+    "kalori": 455,
+    "icerik": [
+      "Tam yağlı süt",
+      "beyaz çikolata sosu",
+      "çilek püresi"
     ],
     "alerjen": [
       "Süt"
