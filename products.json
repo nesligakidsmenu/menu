@@ -998,8 +998,52 @@
     "aktif": true
   },
   {
-    "id": "cd2d4e8a-cb45-4807-bf77-c62caa05ff9c",
+    "id": "b8b73318-039c-4205-8634-21c3869f0285",
     "order": 48,
+    "anaKategori": "soguk-special",
+    "altKategori": "frozen",
+    "isim": "White Chocolate & Vanilla Frozen",
+    "fiyat": 230,
+    "resim": "white-chocolate-vanilla-frozen.webp",
+    "aciklama": "Beyaz çikolata ve vanilya aromalarıyla hazırlanan, pürüzsüz dokulu serinletici frozen.",
+    "kalori": 335,
+    "icerik": [
+      "Tam yağlı süt",
+      "beyaz çikolata sosu",
+      "vanilya şurubu"
+    ],
+    "alerjen": [
+      "Süt"
+    ],
+    "kafein": false,
+    "vejetaryen": true,
+    "onerilen": false,
+    "aktif": true
+  },
+  {
+    "id": 34,
+    "order": 49,
+    "anaKategori": "soguk-special",
+    "altKategori": "frozen",
+    "isim": "Strawberry Frozen",
+    "fiyat": 200,
+    "resim": "strawberry-frozen.webp",
+    "aciklama": "Ferahlatıcı çilek frozen.",
+    "kalori": 210,
+    "icerik": [
+      "Çilek Püresi",
+      "Buz",
+      "Su"
+    ],
+    "alerjen": [],
+    "kafein": false,
+    "vejetaryen": true,
+    "onerilen": false,
+    "aktif": true
+  },
+  {
+    "id": "cd2d4e8a-cb45-4807-bf77-c62caa05ff9c",
+    "order": 50,
     "anaKategori": "soguk-special",
     "altKategori": "frozen",
     "isim": "Strawberry & Mango Frozen",
@@ -1022,7 +1066,7 @@
   },
   {
     "id": "12d149be-6fbb-4fb8-b6af-5a0c7c3f9a6b",
-    "order": 49,
+    "order": 51,
     "anaKategori": "tatlilar",
     "altKategori": "pastalar",
     "isim": "Affogato",
@@ -1044,7 +1088,7 @@
   },
   {
     "id": "a69f1952-807d-4fee-b441-a54597985662",
-    "order": 50,
+    "order": 52,
     "anaKategori": "soguk-special",
     "altKategori": "frozen",
     "isim": "Strawberry & Vanilla Frozen",
@@ -1055,52 +1099,6 @@
     "icerik": [
       "Tam yağlı süt",
       "çilek püresi",
-      "vanilya şurubu"
-    ],
-    "alerjen": [
-      "Süt"
-    ],
-    "kafein": false,
-    "vejetaryen": true,
-    "onerilen": false,
-    "aktif": true
-  },
-  {
-    "id": "d5c284eb-f4ec-4f63-9064-a793d34ebc6e",
-    "order": 51,
-    "anaKategori": "soguk-special",
-    "altKategori": "frozen",
-    "isim": "Mango & Vanilla Frozen",
-    "fiyat": 210,
-    "resim": "mango-vanilla-frozen.webp",
-    "aciklama": "Mango ve vanilya aromasıyla hazırlanan serinletici ve yumuşak içimli frozen.",
-    "kalori": 315,
-    "icerik": [
-      "Tam yağlı süt",
-      "mango püresi",
-      "vanilya şurubu"
-    ],
-    "alerjen": [
-      "Süt"
-    ],
-    "kafein": false,
-    "vejetaryen": true,
-    "onerilen": false,
-    "aktif": true
-  },
-  {
-    "id": "b8b73318-039c-4205-8634-21c3869f0285",
-    "order": 52,
-    "anaKategori": "soguk-special",
-    "altKategori": "frozen",
-    "isim": "White Chocolate & Vanilla Frozen",
-    "fiyat": 230,
-    "resim": "white-chocolate-vanilla-frozen.webp",
-    "aciklama": "Beyaz çikolata ve vanilya aromalarıyla hazırlanan, pürüzsüz dokulu serinletici frozen.",
-    "kalori": 335,
-    "icerik": [
-      "Tam yağlı süt",
-      "beyaz çikolata sosu",
       "vanilya şurubu"
     ],
     "alerjen": [
@@ -1507,8 +1505,52 @@
     "aktif": true
   },
   {
-    "id": "dc623ce3-8a13-4fe4-affc-1a8f4cb1da72",
+    "id": 35,
     "order": 75,
+    "anaKategori": "soguk-special",
+    "altKategori": "frozen",
+    "isim": "Mango Frozen",
+    "fiyat": 200,
+    "resim": "mango-frozen.webp",
+    "aciklama": "Ferahlatıcı mango frozen.",
+    "kalori": 215,
+    "icerik": [
+      "Mango Püresi",
+      "Buz",
+      "Su"
+    ],
+    "alerjen": [],
+    "kafein": false,
+    "vejetaryen": true,
+    "onerilen": true,
+    "aktif": true
+  },
+  {
+    "id": "d5c284eb-f4ec-4f63-9064-a793d34ebc6e",
+    "order": 76,
+    "anaKategori": "soguk-special",
+    "altKategori": "frozen",
+    "isim": "Mango & Vanilla Frozen",
+    "fiyat": 210,
+    "resim": "mango-vanilla-frozen.webp",
+    "aciklama": "Mango ve vanilya aromasıyla hazırlanan serinletici ve yumuşak içimli frozen.",
+    "kalori": 315,
+    "icerik": [
+      "Tam yağlı süt",
+      "mango püresi",
+      "vanilya şurubu"
+    ],
+    "alerjen": [
+      "Süt"
+    ],
+    "kafein": false,
+    "vejetaryen": true,
+    "onerilen": false,
+    "aktif": true
+  },
+  {
+    "id": "dc623ce3-8a13-4fe4-affc-1a8f4cb1da72",
+    "order": 77,
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "White Chocolate & Vanilla Milkshake",
@@ -1531,7 +1573,7 @@
   },
   {
     "id": 1,
-    "order": 76,
+    "order": 78,
     "anaKategori": "kahveler",
     "altKategori": "espresso-bazli",
     "isim": "Espresso",
@@ -1550,7 +1592,7 @@
   },
   {
     "id": 2,
-    "order": 77,
+    "order": 79,
     "anaKategori": "kahveler",
     "altKategori": "espresso-bazli",
     "isim": "Double Espresso",
@@ -1569,7 +1611,7 @@
   },
   {
     "id": 3,
-    "order": 78,
+    "order": 80,
     "anaKategori": "kahveler",
     "altKategori": "espresso-bazli",
     "isim": "Americano",
@@ -1589,7 +1631,7 @@
   },
   {
     "id": 4,
-    "order": 79,
+    "order": 81,
     "anaKategori": "kahveler",
     "altKategori": "espresso-bazli",
     "isim": "Filter Coffee",
@@ -1608,7 +1650,7 @@
   },
   {
     "id": 5,
-    "order": 80,
+    "order": 82,
     "anaKategori": "kahveler",
     "altKategori": "sutlu",
     "isim": "Cappuccino",
@@ -1630,7 +1672,7 @@
   },
   {
     "id": 6,
-    "order": 81,
+    "order": 83,
     "anaKategori": "kahveler",
     "altKategori": "sutlu",
     "isim": "Latte",
@@ -1652,7 +1694,7 @@
   },
   {
     "id": 7,
-    "order": 82,
+    "order": 84,
     "anaKategori": "kahveler",
     "altKategori": "sutlu",
     "isim": "Caramel Latte",
@@ -1675,7 +1717,7 @@
   },
   {
     "id": 8,
-    "order": 83,
+    "order": 85,
     "anaKategori": "kahveler",
     "altKategori": "sutlu",
     "isim": "Vanilla Latte",
@@ -1697,7 +1739,7 @@
   },
   {
     "id": 9,
-    "order": 84,
+    "order": 86,
     "anaKategori": "kahveler",
     "altKategori": "sutlu",
     "isim": "Strawberry Latte",
@@ -1720,7 +1762,7 @@
   },
   {
     "id": 10,
-    "order": 85,
+    "order": 87,
     "anaKategori": "kahveler",
     "altKategori": "sutlu",
     "isim": "Chocolate Mocha",
@@ -1743,7 +1785,7 @@
   },
   {
     "id": 11,
-    "order": 86,
+    "order": 88,
     "anaKategori": "kahveler",
     "altKategori": "sutlu",
     "isim": "White Chocolate Mocha",
@@ -1766,7 +1808,7 @@
   },
   {
     "id": 12,
-    "order": 87,
+    "order": 89,
     "anaKategori": "kahveler",
     "altKategori": "soguk",
     "isim": "Iced Americano",
@@ -1787,7 +1829,7 @@
   },
   {
     "id": 13,
-    "order": 88,
+    "order": 90,
     "anaKategori": "kahveler",
     "altKategori": "soguk",
     "isim": "Iced Latte",
@@ -1810,7 +1852,7 @@
   },
   {
     "id": 14,
-    "order": 89,
+    "order": 91,
     "anaKategori": "kahveler",
     "altKategori": "soguk",
     "isim": "Vanilla Iced Latte",
@@ -1834,7 +1876,7 @@
   },
   {
     "id": 15,
-    "order": 90,
+    "order": 92,
     "anaKategori": "kahveler",
     "altKategori": "soguk",
     "isim": "Caramel Iced Latte",
@@ -1858,7 +1900,7 @@
   },
   {
     "id": 16,
-    "order": 91,
+    "order": 93,
     "anaKategori": "kahveler",
     "altKategori": "soguk",
     "isim": "Strawberry Iced Latte",
@@ -1882,7 +1924,7 @@
   },
   {
     "id": 17,
-    "order": 92,
+    "order": 94,
     "anaKategori": "kahveler",
     "altKategori": "soguk",
     "isim": "Chocolate Iced Latte",
@@ -1906,7 +1948,7 @@
   },
   {
     "id": 18,
-    "order": 93,
+    "order": 95,
     "anaKategori": "kahveler",
     "altKategori": "soguk",
     "isim": "White Chocolate Iced Latte",
@@ -1930,7 +1972,7 @@
   },
   {
     "id": 19,
-    "order": 94,
+    "order": 96,
     "anaKategori": "kahveler",
     "altKategori": "geleneksel",
     "isim": "Türk Kahvesi",
@@ -1949,7 +1991,7 @@
   },
   {
     "id": 20,
-    "order": 95,
+    "order": 97,
     "anaKategori": "kahveler",
     "altKategori": "geleneksel",
     "isim": "Double Türk Kahvesi",
@@ -1968,7 +2010,7 @@
   },
   {
     "id": 23,
-    "order": 96,
+    "order": 98,
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "Vanilla Milkshake",
@@ -1992,7 +2034,7 @@
   },
   {
     "id": 26,
-    "order": 97,
+    "order": 99,
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "Oreo Milkshake",
@@ -2017,7 +2059,7 @@
   },
   {
     "id": 27,
-    "order": 98,
+    "order": 100,
     "anaKategori": "soguk-special",
     "altKategori": "frappe",
     "isim": "Frappe",
@@ -2041,7 +2083,7 @@
   },
   {
     "id": 28,
-    "order": 99,
+    "order": 101,
     "anaKategori": "soguk-special",
     "altKategori": "frappe",
     "isim": "Caramel Frappe",
@@ -2066,7 +2108,7 @@
   },
   {
     "id": 29,
-    "order": 100,
+    "order": 102,
     "anaKategori": "soguk-special",
     "altKategori": "frappe",
     "isim": "Vanilla Frappe",
@@ -2091,7 +2133,7 @@
   },
   {
     "id": 30,
-    "order": 101,
+    "order": 103,
     "anaKategori": "soguk-special",
     "altKategori": "frappe",
     "isim": "Strawberry Frappe",
@@ -2116,7 +2158,7 @@
   },
   {
     "id": 31,
-    "order": 102,
+    "order": 104,
     "anaKategori": "soguk-special",
     "altKategori": "frappe",
     "isim": "Mocha Frappe",
@@ -2141,7 +2183,7 @@
   },
   {
     "id": 32,
-    "order": 103,
+    "order": 105,
     "anaKategori": "soguk-special",
     "altKategori": "frappe",
     "isim": "White Chocolate Frappe",
@@ -2166,7 +2208,7 @@
   },
   {
     "id": 33,
-    "order": 104,
+    "order": 106,
     "anaKategori": "soguk-special",
     "altKategori": "frappe",
     "isim": "Oreo Frappe",
@@ -2188,48 +2230,6 @@
     "kafein": true,
     "vejetaryen": true,
     "onerilen": false,
-    "aktif": true
-  },
-  {
-    "id": 34,
-    "order": 105,
-    "anaKategori": "soguk-special",
-    "altKategori": "frozen",
-    "isim": "Strawberry Frozen",
-    "fiyat": 200,
-    "resim": "strawberry-frozen.webp",
-    "aciklama": "Ferahlatıcı çilek frozen.",
-    "kalori": 210,
-    "icerik": [
-      "Çilek Püresi",
-      "Buz",
-      "Su"
-    ],
-    "alerjen": [],
-    "kafein": false,
-    "vejetaryen": true,
-    "onerilen": false,
-    "aktif": true
-  },
-  {
-    "id": 35,
-    "order": 106,
-    "anaKategori": "soguk-special",
-    "altKategori": "frozen",
-    "isim": "Mango Frozen",
-    "fiyat": 200,
-    "resim": "mango-frozen.webp",
-    "aciklama": "Ferahlatıcı mango frozen.",
-    "kalori": 215,
-    "icerik": [
-      "Mango Püresi",
-      "Buz",
-      "Su"
-    ],
-    "alerjen": [],
-    "kafein": false,
-    "vejetaryen": true,
-    "onerilen": true,
     "aktif": true
   },
   {
