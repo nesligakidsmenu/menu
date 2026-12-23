@@ -1184,8 +1184,31 @@
     "aktif": true
   },
   {
-    "id": "a7bb0400-fa8b-4d3e-97d8-cc9de0c9d147",
+    "id": 36,
     "order": 56,
+    "anaKategori": "soguk-special",
+    "altKategori": "smoothie",
+    "isim": "Strawberry Smoothie",
+    "fiyat": 200,
+    "resim": "strawberry-smoothie.webp",
+    "aciklama": "Çilekli smoothie.",
+    "kalori": 235,
+    "icerik": [
+      "Süt",
+      "Çilek Püresi",
+      "Buz"
+    ],
+    "alerjen": [
+      "Süt"
+    ],
+    "kafein": false,
+    "vejetaryen": true,
+    "onerilen": false,
+    "aktif": true
+  },
+  {
+    "id": "a7bb0400-fa8b-4d3e-97d8-cc9de0c9d147",
+    "order": 57,
     "anaKategori": "soguk-special",
     "altKategori": "smoothie",
     "isim": "Strawberry & Mango Smoothie",
@@ -1207,8 +1230,31 @@
     "aktif": true
   },
   {
+    "id": 37,
+    "order": 60,
+    "anaKategori": "soguk-special",
+    "altKategori": "smoothie",
+    "isim": "Mango Smoothie",
+    "fiyat": 200,
+    "resim": "mango-smoothie.webp",
+    "aciklama": "Mangolu smoothie.",
+    "kalori": 240,
+    "icerik": [
+      "Süt",
+      "Mango Püresi",
+      "Buz"
+    ],
+    "alerjen": [
+      "Süt"
+    ],
+    "kafein": false,
+    "vejetaryen": true,
+    "onerilen": false,
+    "aktif": true
+  },
+  {
     "id": "66193de1-a296-4720-877e-537da2e2cfe0",
-    "order": 57,
+    "order": 61,
     "anaKategori": "soguk-special",
     "altKategori": "smoothie",
     "isim": "Mango & Vanilla Smoothie",
@@ -1231,7 +1277,7 @@
   },
   {
     "id": "2d17d419-d427-4c20-aae4-30dfa0b81d07",
-    "order": 60,
+    "order": 62,
     "anaKategori": "soguk-special",
     "altKategori": "smoothie",
     "isim": "White Chocolate & Strawberry Smoothie",
@@ -1254,7 +1300,7 @@
   },
   {
     "id": "101c3dcb-871a-43c1-9731-3bca74921054",
-    "order": 61,
+    "order": 63,
     "anaKategori": "soguk-special",
     "altKategori": "smoothie",
     "isim": "White Chocolate & Mango Smoothie",
@@ -1277,7 +1323,7 @@
   },
   {
     "id": "b6ba6ca0-9d00-482c-9a9a-7816b4518579",
-    "order": 62,
+    "order": 64,
     "anaKategori": "soguk-special",
     "altKategori": "smoothie",
     "isim": "White Chocolate & Vanilla Smoothie",
@@ -1300,7 +1346,7 @@
   },
   {
     "id": "13c30a43-595b-4dfb-b503-62303466f36c",
-    "order": 63,
+    "order": 65,
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "Chocolate & Vanilla Milkshake",
@@ -1323,7 +1369,7 @@
   },
   {
     "id": "c51c4fff-dfc0-4601-a30f-4b9fc6c59843",
-    "order": 64,
+    "order": 66,
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "Chocolate & Caramel Milkshake",
@@ -1346,7 +1392,7 @@
   },
   {
     "id": "febb8ade-ccca-42db-8ec2-df8deaa11e7e",
-    "order": 65,
+    "order": 67,
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "Mango Milkshake",
@@ -1368,7 +1414,7 @@
   },
   {
     "id": "834236a8-975c-4a9b-9313-01baf65e58f5",
-    "order": 66,
+    "order": 68,
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "Mango & Vanilla Milkshake",
@@ -1391,7 +1437,7 @@
   },
   {
     "id": 21,
-    "order": 67,
+    "order": 69,
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "Strawberry Milkshake",
@@ -1415,7 +1461,7 @@
   },
   {
     "id": "3622192c-eaa9-45cd-81ad-41f777476540",
-    "order": 68,
+    "order": 73,
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "Strawberry & Vanilla Milkshake",
@@ -1438,7 +1484,7 @@
   },
   {
     "id": "f7647fcd-894d-4342-9e89-598f0f87a56b",
-    "order": 69,
+    "order": 74,
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "Hazelnut Milkshake",
@@ -1463,7 +1509,7 @@
   },
   {
     "id": 22,
-    "order": 73,
+    "order": 75,
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "Caramel Milkshake",
@@ -1487,7 +1533,7 @@
   },
   {
     "id": "ebf480bf-2c9a-40c3-9f61-14c585e3cfa1",
-    "order": 74,
+    "order": 76,
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "Caramel & Vanilla Milkshake",
@@ -1510,7 +1556,7 @@
   },
   {
     "id": "426be234-1ef5-4901-911b-569bd6451af3",
-    "order": 75,
+    "order": 77,
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "White Chocolate & Strawberry Milkshake",
@@ -1533,7 +1579,7 @@
   },
   {
     "id": 25,
-    "order": 76,
+    "order": 78,
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "White Chocolate Milkshake",
@@ -1557,7 +1603,7 @@
   },
   {
     "id": "74f37493-d40b-4d33-bb99-6ea4d1ace8e2",
-    "order": 77,
+    "order": 79,
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "White Chocolate & Mango Milkshake",
@@ -1580,7 +1626,7 @@
   },
   {
     "id": 35,
-    "order": 78,
+    "order": 80,
     "anaKategori": "soguk-special",
     "altKategori": "frozen",
     "isim": "Mango Frozen",
@@ -1601,7 +1647,7 @@
   },
   {
     "id": "d5c284eb-f4ec-4f63-9064-a793d34ebc6e",
-    "order": 79,
+    "order": 81,
     "anaKategori": "soguk-special",
     "altKategori": "frozen",
     "isim": "Mango & Vanilla Frozen",
@@ -1624,7 +1670,7 @@
   },
   {
     "id": "dc623ce3-8a13-4fe4-affc-1a8f4cb1da72",
-    "order": 80,
+    "order": 82,
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "White Chocolate & Vanilla Milkshake",
@@ -1647,7 +1693,7 @@
   },
   {
     "id": 1,
-    "order": 81,
+    "order": 83,
     "anaKategori": "kahveler",
     "altKategori": "espresso-bazli",
     "isim": "Espresso",
@@ -1666,7 +1712,7 @@
   },
   {
     "id": 2,
-    "order": 82,
+    "order": 84,
     "anaKategori": "kahveler",
     "altKategori": "espresso-bazli",
     "isim": "Double Espresso",
@@ -1685,7 +1731,7 @@
   },
   {
     "id": 3,
-    "order": 83,
+    "order": 85,
     "anaKategori": "kahveler",
     "altKategori": "espresso-bazli",
     "isim": "Americano",
@@ -1705,7 +1751,7 @@
   },
   {
     "id": 4,
-    "order": 84,
+    "order": 86,
     "anaKategori": "kahveler",
     "altKategori": "espresso-bazli",
     "isim": "Filter Coffee",
@@ -1724,7 +1770,7 @@
   },
   {
     "id": 5,
-    "order": 85,
+    "order": 87,
     "anaKategori": "kahveler",
     "altKategori": "sutlu",
     "isim": "Cappuccino",
@@ -1746,7 +1792,7 @@
   },
   {
     "id": 6,
-    "order": 86,
+    "order": 88,
     "anaKategori": "kahveler",
     "altKategori": "sutlu",
     "isim": "Latte",
@@ -1768,7 +1814,7 @@
   },
   {
     "id": 7,
-    "order": 87,
+    "order": 89,
     "anaKategori": "kahveler",
     "altKategori": "sutlu",
     "isim": "Caramel Latte",
@@ -1791,7 +1837,7 @@
   },
   {
     "id": 8,
-    "order": 88,
+    "order": 90,
     "anaKategori": "kahveler",
     "altKategori": "sutlu",
     "isim": "Vanilla Latte",
@@ -1813,7 +1859,7 @@
   },
   {
     "id": 9,
-    "order": 89,
+    "order": 91,
     "anaKategori": "kahveler",
     "altKategori": "sutlu",
     "isim": "Strawberry Latte",
@@ -1836,7 +1882,7 @@
   },
   {
     "id": 10,
-    "order": 90,
+    "order": 92,
     "anaKategori": "kahveler",
     "altKategori": "sutlu",
     "isim": "Chocolate Mocha",
@@ -1859,7 +1905,7 @@
   },
   {
     "id": 11,
-    "order": 91,
+    "order": 93,
     "anaKategori": "kahveler",
     "altKategori": "sutlu",
     "isim": "White Chocolate Mocha",
@@ -1882,7 +1928,7 @@
   },
   {
     "id": 12,
-    "order": 92,
+    "order": 94,
     "anaKategori": "kahveler",
     "altKategori": "soguk",
     "isim": "Iced Americano",
@@ -1903,7 +1949,7 @@
   },
   {
     "id": 13,
-    "order": 93,
+    "order": 95,
     "anaKategori": "kahveler",
     "altKategori": "soguk",
     "isim": "Iced Latte",
@@ -1926,7 +1972,7 @@
   },
   {
     "id": 14,
-    "order": 94,
+    "order": 96,
     "anaKategori": "kahveler",
     "altKategori": "soguk",
     "isim": "Vanilla Iced Latte",
@@ -1950,7 +1996,7 @@
   },
   {
     "id": 15,
-    "order": 95,
+    "order": 97,
     "anaKategori": "kahveler",
     "altKategori": "soguk",
     "isim": "Caramel Iced Latte",
@@ -1974,7 +2020,7 @@
   },
   {
     "id": 16,
-    "order": 96,
+    "order": 98,
     "anaKategori": "kahveler",
     "altKategori": "soguk",
     "isim": "Strawberry Iced Latte",
@@ -1998,7 +2044,7 @@
   },
   {
     "id": 17,
-    "order": 97,
+    "order": 99,
     "anaKategori": "kahveler",
     "altKategori": "soguk",
     "isim": "Chocolate Iced Latte",
@@ -2022,7 +2068,7 @@
   },
   {
     "id": 18,
-    "order": 98,
+    "order": 100,
     "anaKategori": "kahveler",
     "altKategori": "soguk",
     "isim": "White Chocolate Iced Latte",
@@ -2046,7 +2092,7 @@
   },
   {
     "id": 19,
-    "order": 99,
+    "order": 101,
     "anaKategori": "kahveler",
     "altKategori": "geleneksel",
     "isim": "Türk Kahvesi",
@@ -2065,7 +2111,7 @@
   },
   {
     "id": 20,
-    "order": 100,
+    "order": 102,
     "anaKategori": "kahveler",
     "altKategori": "geleneksel",
     "isim": "Double Türk Kahvesi",
@@ -2084,7 +2130,7 @@
   },
   {
     "id": 23,
-    "order": 101,
+    "order": 103,
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "Vanilla Milkshake",
@@ -2108,7 +2154,7 @@
   },
   {
     "id": 26,
-    "order": 102,
+    "order": 104,
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "Oreo Milkshake",
@@ -2133,7 +2179,7 @@
   },
   {
     "id": 28,
-    "order": 103,
+    "order": 105,
     "anaKategori": "soguk-special",
     "altKategori": "frappe",
     "isim": "Caramel Frappe",
@@ -2158,7 +2204,7 @@
   },
   {
     "id": 29,
-    "order": 104,
+    "order": 106,
     "anaKategori": "soguk-special",
     "altKategori": "frappe",
     "isim": "Vanilla Frappe",
@@ -2183,7 +2229,7 @@
   },
   {
     "id": 30,
-    "order": 105,
+    "order": 107,
     "anaKategori": "soguk-special",
     "altKategori": "frappe",
     "isim": "Strawberry Frappe",
@@ -2208,7 +2254,7 @@
   },
   {
     "id": 33,
-    "order": 106,
+    "order": 108,
     "anaKategori": "soguk-special",
     "altKategori": "frappe",
     "isim": "Oreo Frappe",
@@ -2228,52 +2274,6 @@
       "Gluten"
     ],
     "kafein": true,
-    "vejetaryen": true,
-    "onerilen": false,
-    "aktif": true
-  },
-  {
-    "id": 36,
-    "order": 107,
-    "anaKategori": "soguk-special",
-    "altKategori": "smoothie",
-    "isim": "Strawberry Smoothie",
-    "fiyat": 200,
-    "resim": "strawberry-smoothie.webp",
-    "aciklama": "Çilekli smoothie.",
-    "kalori": 235,
-    "icerik": [
-      "Süt",
-      "Çilek Püresi",
-      "Buz"
-    ],
-    "alerjen": [
-      "Süt"
-    ],
-    "kafein": false,
-    "vejetaryen": true,
-    "onerilen": false,
-    "aktif": true
-  },
-  {
-    "id": 37,
-    "order": 108,
-    "anaKategori": "soguk-special",
-    "altKategori": "smoothie",
-    "isim": "Mango Smoothie",
-    "fiyat": 200,
-    "resim": "mango-smoothie.webp",
-    "aciklama": "Mangolu smoothie.",
-    "kalori": 240,
-    "icerik": [
-      "Süt",
-      "Mango Püresi",
-      "Buz"
-    ],
-    "alerjen": [
-      "Süt"
-    ],
-    "kafein": false,
     "vejetaryen": true,
     "onerilen": false,
     "aktif": true
