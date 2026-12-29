@@ -395,14 +395,15 @@
     "isim": "Hazelnut Filter Coffee",
     "fiyat": 160,
     "resim": "hazelnut-filter-coffee.webp",
-    "aciklama": "Taze demlenmiş filtre kahvenin kendine özgü aroması, kavrulmuş fındık şurubunun yumuşak ve tatlı lezzetiyle buluşuyor.",
-    "kalori": 63,
+    "aciklama": "Kavrulmuş fındık şurubu aromalı sıcak filtre kahve.",
+    "kalori": 52,
     "icerik": [
-      "Filtre kahve",
-      "Monin Roasted Hazelnut şurubu"
+      "Öğütülmüş kahve çekirdeği",
+      "su",
+      "kavrulmuş fındık şurubu"
     ],
     "alerjen": [
-      "Fındık."
+      "SERT KABUKLU MEYVELER (FINDIK)"
     ],
     "kafein": true,
     "vejetaryen": true,
