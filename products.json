@@ -304,15 +304,15 @@
     "isim": "Hazelnut Americano",
     "fiyat": 170,
     "resim": "hazelnut-americano.webp",
-    "aciklama": "Americano kahvesinin yoğun aroması, kavrulmuş fındık şurubunun kendine özgü lezzetiyle buluşuyor.",
-    "kalori": 70,
+    "aciklama": "Kavrulmuş fındık şurubu ile tatlandırılmış sıcak Americano.",
+    "kalori": 57,
     "icerik": [
-      "Çift shot espresso",
-      "sıcak su",
-      "Monin Roasted Hazelnut şurubu"
+      "Kavrulmuş kahve çekirdeği",
+      "su",
+      "kavrulmuş fındık şurubu"
     ],
     "alerjen": [
-      "Fındık"
+      "SERT KABUKLU MEYVELER (FINDIK)"
     ],
     "kafein": true,
     "vejetaryen": true,
