@@ -627,15 +627,15 @@
     "isim": "Iced Latte",
     "fiyat": 180,
     "resim": "iced-latte.webp",
-    "aciklama": "Buzlu latte.",
-    "kalori": 210,
+    "aciklama": "Buz küpleriyle soğutulmuş kremsi süt ve taze çekilmiş espressonun ferahlatıcı uyumu.",
+    "kalori": 141,
     "icerik": [
       "Espresso",
-      "Süt",
-      "Buz"
+      "soğuk süt",
+      "buz"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": true,
     "vejetaryen": true,
