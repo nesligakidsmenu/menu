@@ -2447,17 +2447,16 @@
     "isim": "Strawberry Frappe",
     "fiyat": 210,
     "resim": "strawberry-frappe.webp",
-    "aciklama": "Çilek aromalı frappe.",
-    "kalori": 315,
+    "aciklama": "Ferah çilek aroması, kremsi süt, espresso ve buzun harmanlandığı meyvemsi ve serinletici içecek.",
+    "kalori": 326,
     "icerik": [
-      "Espresso",
-      "Süt",
-      "Çilek Şurubu",
-      "Frappe Powder",
-      "Buz"
+      "Frappe tozu",
+      "soğuk süt",
+      "çilek püresi",
+      "buz"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": true,
     "vejetaryen": true,
