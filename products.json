@@ -372,14 +372,15 @@
     "isim": "Vanilla Filter Coffee",
     "fiyat": 160,
     "resim": "vanilla-filter-coffee.webp",
-    "aciklama": "Taze demlenmiş filtre kahvenin yoğun aroması, Madagaskar vanilyasının yumuşak ve tatlı kokusuyla buluşuyor.",
-    "kalori": 68,
+    "aciklama": "Vanilya şurubu aromalı sıcak filtre kahve.",
+    "kalori": 56,
     "icerik": [
-      "Filtre kahve",
-      "Monin Madagascar Vanilla şurubu"
+      "Öğütülmüş kahve çekirdeği",
+      "su",
+      "vanilya şurubu"
     ],
     "alerjen": [
-      "-"
+      "Alerjen içermez."
     ],
     "kafein": true,
     "vejetaryen": true,
