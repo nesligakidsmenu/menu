@@ -769,16 +769,16 @@
     "isim": "Frappe",
     "fiyat": 200,
     "resim": "frappe.webp",
-    "aciklama": "Soğuk kahve bazlı frappe.",
-    "kalori": 260,
+    "aciklama": "Buz, kremsi süt ve özel frappe dokusuyla harmanlanmış klasik soğuk kahve keyfi.",
+    "kalori": 275,
     "icerik": [
-      "Espresso",
-      "Süt",
-      "Frappe Powder",
-      "Buz"
+      "Frappe tozu",
+      "soğuk süt",
+      "espresso",
+      "buz"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": true,
     "vejetaryen": true,
