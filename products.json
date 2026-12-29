@@ -1537,17 +1537,17 @@
     "isim": "White Chocolate Frappe",
     "fiyat": 220,
     "resim": "white-chocolate-frappe.webp",
-    "aciklama": "Beyaz çikolatalı frappe.",
-    "kalori": 355,
+    "aciklama": "Beyaz çikolatanın kadifemsi tatlılığı ve taze espressonun buzla buluştuğu kremsi serinlik.",
+    "kalori": 348,
     "icerik": [
-      "Espresso",
-      "Süt",
-      "Beyaz Çikolata Sosu",
-      "Frappe Powder",
-      "Buz"
+      "Frappe tozu",
+      "soğuk süt",
+      "espresso",
+      "beyaz çikolata sosu",
+      "buz"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": true,
     "vejetaryen": true,
