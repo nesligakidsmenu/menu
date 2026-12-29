@@ -1637,15 +1637,16 @@
     "isim": "Strawberry & Mango Frozen",
     "fiyat": 210,
     "resim": "strawberry-mango-frozen.webp",
-    "aciklama": "Çilek ve mango püresinin tropikal uyumunu sunan serinletici frozen.",
-    "kalori": 305,
+    "aciklama": "Tatlı çilek ve egzotik mango püresinin buz kristalleriyle buluştuğu tropikal serinlik.",
+    "kalori": 80,
     "icerik": [
-      "Tam yağlı süt",
-      "çilek püresi",
-      "mango püresi"
+      "Çilek püresi",
+      "mango püresi",
+      "su",
+      "buz"
     ],
     "alerjen": [
-      "Süt"
+      "Alerjen içermez"
     ],
     "kafein": false,
     "vejetaryen": true,
