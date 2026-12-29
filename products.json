@@ -722,16 +722,16 @@
     "isim": "Iced Vanilla Latte",
     "fiyat": 190,
     "resim": "iced-vanilla-latte.webp",
-    "aciklama": "Vanilya aromalı buzlu latte.",
-    "kalori": 245,
+    "aciklama": "Zarif vanilya notaları, soğuk süt ve yoğun espressonun buzlu ve yumuşak içimli uyumu.",
+    "kalori": 209,
     "icerik": [
       "Espresso",
-      "Süt",
-      "Vanilya Şurubu",
-      "Buz"
+      "soğuk süt",
+      "vanilya şurubu",
+      "buz"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": true,
     "vejetaryen": true,
