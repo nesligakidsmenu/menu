@@ -487,15 +487,15 @@
     "isim": "Caramel Latte",
     "fiyat": 180,
     "resim": "caramel-latte.webp",
-    "aciklama": "Karamel şuruplu latte.",
-    "kalori": 245,
+    "aciklama": "Karamel şurubu, buharla ısıtılmış süt ve espresso.",
+    "kalori": 152,
     "icerik": [
       "Espresso",
-      "Süt",
-      "Karamel Şurubu"
+      "buharla ısıtılmış süt",
+      "karamel şurubu"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": true,
     "vejetaryen": true,
