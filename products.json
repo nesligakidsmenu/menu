@@ -1683,15 +1683,16 @@
     "isim": "Strawberry & Vanilla Frozen",
     "fiyat": 210,
     "resim": "strawberry-vanilla-frozen.webp",
-    "aciklama": "Çilek ve vanilyanın dengeli aromalarıyla hazırlanan serinletici frozen.",
-    "kalori": 315,
+    "aciklama": "Taze çilek püresi ve zarif vanilya notalarının buzla harmanlandığı yumuşak ve ferah lezzet.",
+    "kalori": 125,
     "icerik": [
-      "Tam yağlı süt",
-      "çilek püresi",
-      "vanilya şurubu"
+      "Çilek püresi",
+      "vanilya şurubu",
+      "su",
+      "buz"
     ],
     "alerjen": [
-      "Süt"
+      "Alerjen içermez."
     ],
     "kafein": false,
     "vejetaryen": true,
