@@ -533,15 +533,15 @@
     "isim": "Strawberry Latte",
     "fiyat": 180,
     "resim": "strawberry-latte.webp",
-    "aciklama": "Çilek şuruplu latte.",
-    "kalori": 260,
+    "aciklama": "Kremsi sıcak süt ve espressonun meyvemsi çilek notalarıyla harmanlandığı tatlı ve farklı bir deneyim.",
+    "kalori": 152,
     "icerik": [
       "Espresso",
-      "Süt",
-      "Çilek Şurubu"
+      "buharla ısıtılmış süt",
+      "çilek şurubu"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": true,
     "vejetaryen": true,
