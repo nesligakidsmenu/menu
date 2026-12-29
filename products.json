@@ -1038,19 +1038,19 @@
     "isim": "Chocolate & Hazelnut Frappe",
     "fiyat": 250,
     "resim": "chocolate-hazelnut-frappe.webp",
-    "aciklama": "Çikolata ve kavrulmuş fındık aromalarının buluştuğu, soğuk ve yoğun kıvamlı frappe. Krema ve çikolata dokunuşuyla tamamlanır.",
-    "kalori": 510,
+    "aciklama": "Zengin çikolata sosu ve kavrulmuş fındık notalarının buzlu frappe dokusuyla taçlandığı özel lezzet.",
+    "kalori": 390,
     "icerik": [
-      "Süt",
-      "frappe powder",
+      "Frappe tozu",
+      "soğuk süt",
+      "espresso",
       "çikolata sosu",
-      "Monin kavrulmuş fındık şurubu",
-      "buz",
-      "krema."
+      "kavrulmuş fındık şurubu",
+      "buz"
     ],
     "alerjen": [
-      "Süt",
-      "fındık. Frappe powder eser miktarda gluten içerebilir."
+      "SÜT",
+      "SERT KABUKLU MEYVELER (FINDIK)"
     ],
     "kafein": false,
     "vejetaryen": true,
