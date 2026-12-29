@@ -2171,15 +2171,16 @@
     "isim": "Mango & Vanilla Frozen",
     "fiyat": 210,
     "resim": "mango-vanilla-frozen.webp",
-    "aciklama": "Mango ve vanilya aromasıyla hazırlanan serinletici ve yumuşak içimli frozen.",
-    "kalori": 315,
+    "aciklama": "Tropikal mango püresi ile kadifemsi vanilya aromasını buzla buluşturan dengeli ve serinletici lezzet.",
+    "kalori": 115,
     "icerik": [
-      "Tam yağlı süt",
-      "mango püresi",
-      "vanilya şurubu"
+      "Mango püresi",
+      "vanilya şurubu",
+      "su",
+      "buz"
     ],
     "alerjen": [
-      "Süt"
+      "Alerjen içermez"
     ],
     "kafein": false,
     "vejetaryen": true,
