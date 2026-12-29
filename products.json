@@ -842,18 +842,18 @@
     "isim": "Hazelnut Frappe",
     "fiyat": 230,
     "resim": "hazelnut-frappe.webp",
-    "aciklama": "Espresso, fındık şurubu ve sütün buluştuğu, buzla harmanlanmış yoğun kıvamlı ve serinletici frappe.",
-    "kalori": 408,
+    "aciklama": "Kavrulmuş fındık aroması ve taze espressonun buzla bütünleştiği ferah ve kremsi lezzet.",
+    "kalori": 338,
     "icerik": [
-      "Espresso",
-      "Frappe Power",
-      "tam yağlı süt",
-      "Monin Roasted Hazelnut şurubu",
-      "buz."
+      "Frappe tozu",
+      "soğuk süt",
+      "espresso",
+      "kavrulmuş fındık şurubu",
+      "buz"
     ],
     "alerjen": [
-      "Süt",
-      "fındık. Eser miktarda gluten içerebilir."
+      "SÜT",
+      "SERT KABUKLU MEYVELER (FINDIK)"
     ],
     "kafein": true,
     "vejetaryen": true,
