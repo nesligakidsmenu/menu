@@ -1485,16 +1485,18 @@
     "isim": "Chocolate & Strawberry Frappe",
     "fiyat": 230,
     "resim": "chocolate-strawberry-frappe.webp",
-    "aciklama": "Çikolata, çilek ve espresso aromalarının dengeli uyumunu sunan zengin içimli frappe.",
-    "kalori": 445,
+    "aciklama": "Yoğun çikolata sosu ile ferah çilek notalarının buzlu kahve dokusunda birleştiği tatlı uyum.",
+    "kalori": 380,
     "icerik": [
-      "Tam yağlı süt",
-      "espresso (1 shot)",
+      "Frappe tozu",
+      "soğuk süt",
+      "espresso",
       "çikolata sosu",
-      "çilek püresi"
+      "çilek püresi",
+      "buz"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": true,
     "vejetaryen": true,
