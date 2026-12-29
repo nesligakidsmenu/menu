@@ -795,17 +795,17 @@
     "isim": "Hazelnut Mocha",
     "fiyat": 200,
     "resim": "hazelnut-mocha.webp",
-    "aciklama": "Espresso, çikolata ve kavrulmuş fındık aromasının sütle buluştuğu, yoğun ve lezzetli bir mocha.",
-    "kalori": 256,
+    "aciklama": "Zengin çikolata sosu ve kavrulmuş fındık aromasının espresso ile bütünleştiği doyurucu ve sıcak keyif.",
+    "kalori": 255,
     "icerik": [
       "Espresso",
-      "süt",
+      "buharla ısıtılmış süt",
       "çikolata sosu",
-      "Monin Roasted Hazelnut şurubu"
+      "kavrulmuş fındık şurubu"
     ],
     "alerjen": [
-      "Süt",
-      "Fındık"
+      "SÜT",
+      "SERT KABUKLU MEYVELER (FINDIK)"
     ],
     "kafein": true,
     "vejetaryen": true,
