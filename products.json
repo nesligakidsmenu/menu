@@ -170,11 +170,14 @@
     "fiyat": 125,
     "resim": "espresso.webp",
     "aciklama": "Yoğun gövdeli, tek shot taze çekilmiş espresso.",
-    "kalori": 2,
+    "kalori": 5,
     "icerik": [
-      "Arabica Kahve"
+      "Kavrulmuş kahve çekirdeği",
+      "su."
     ],
-    "alerjen": [],
+    "alerjen": [
+      "Alerjen İçermez."
+    ],
     "kafein": true,
     "vejetaryen": true,
     "onerilen": false,
