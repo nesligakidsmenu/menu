@@ -463,16 +463,16 @@
     "isim": "Hazelnut Latte",
     "fiyat": 180,
     "resim": "hazelnut-latte.webp",
-    "aciklama": "Kavrulmuş fındık şuruplu latte.",
-    "kalori": 235,
+    "aciklama": "Kavrulmuş fındık şurubu, buharla ısıtılmış süt ve espresso.",
+    "kalori": 164,
     "icerik": [
       "Espresso",
-      "tam yağlı süt",
-      "Monin kavrulmuş fındık şurubu."
+      "buharla ısıtılmış süt",
+      "kavrulmuş fındık şurubu"
     ],
     "alerjen": [
-      "Süt",
-      "fındık."
+      "SÜT",
+      "SERT KABUKLU MEYVELER (FINDIK)"
     ],
     "kafein": true,
     "vejetaryen": true,
