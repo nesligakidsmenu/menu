@@ -941,18 +941,18 @@
     "isim": "Iced Hazelnut Mocha",
     "fiyat": 220,
     "resim": "iced-hazelnut-mocha.webp",
-    "aciklama": "Espresso, çikolata ve kavrulmuş fındık aromasının soğuk süt ve buzla buluştuğu, yoğun ve ferahlatıcı bir mocha.",
-    "kalori": 256,
+    "aciklama": "Zengin çikolata sosu ve kavrulmuş fındık aromasının soğuk süt ve espressoyla buluştuğu buzlu keyif.",
+    "kalori": 276,
     "icerik": [
       "Espresso",
-      "tam yağlı süt",
-      "çikolata aromalı karışım",
-      "Monin Roasted Hazelnut şurubu",
-      "buz."
+      "soğuk süt",
+      "çikolata sosu",
+      "kavrulmuş fındık şurubu",
+      "buz"
     ],
     "alerjen": [
-      "Süt",
-      "Fındık"
+      "SÜT",
+      "SERT KABUKLU MEYVELER (FINDIK)"
     ],
     "kafein": true,
     "vejetaryen": true,
