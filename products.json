@@ -1013,16 +1013,16 @@
     "isim": "Chocolate Milkshake",
     "fiyat": 200,
     "resim": "chocolate-milkshake.webp",
-    "aciklama": "Çikolatalı milkshake.",
-    "kalori": 445,
+    "aciklama": "Yoğun çikolata sosu, kremsi süt ve özel frappe dokusunun buzla harmanlandığı kadifemsi klasik lezzet.",
+    "kalori": 387,
     "icerik": [
-      "Süt",
-      "Frappe Powder",
-      "Çikolata Sosu",
-      "Buz"
+      "Soğuk süt",
+      "frappe tozu",
+      "çikolata sosu",
+      "buz"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
