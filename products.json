@@ -236,14 +236,14 @@
     "fiyat": 170,
     "resim": "caramel-americano.webp",
     "aciklama": "Karamel şurubu ile tatlandırılmış sıcak Americano.",
-    "kalori": 106,
+    "kalori": 45,
     "icerik": [
-      "Double shot espresso",
-      "sıcak su",
-      "karamel sos"
+      "Kavrulmuş kahve çekirdeği",
+      "su",
+      "karamel şurubu."
     ],
     "alerjen": [
-      "-"
+      "Alerjen içermez."
     ],
     "kafein": true,
     "vejetaryen": true,
