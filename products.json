@@ -418,14 +418,15 @@
     "isim": "Cappuccino",
     "fiyat": 170,
     "resim": "cappuccino.webp",
-    "aciklama": "Bol süt köpüklü cappuccino.",
+    "aciklama": "Taze çekilmiş espresso üzerine yoğun kadifemsi süt köpüğü.",
     "kalori": 185,
     "icerik": [
       "Espresso",
-      "Süt Köpüğü"
+      "buharla ısıtılmış süt",
+      "süt köpüğü"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": true,
     "vejetaryen": true,
