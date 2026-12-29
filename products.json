@@ -2179,16 +2179,16 @@
     "isim": "Iced Mocha",
     "fiyat": 200,
     "resim": "iced-mocha.webp",
-    "aciklama": "Çikolatalı buzlu latte.",
-    "kalori": 285,
+    "aciklama": "Yoğun çikolata sosu, soğuk süt ve taze espressonun buzla harmanlandığı serinletici klasik.",
+    "kalori": 249,
     "icerik": [
       "Espresso",
-      "Süt",
-      "Çikolata Sosu",
-      "Buz"
+      "soğuk süt",
+      "çikolata sosu",
+      "buz"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": true,
     "vejetaryen": true,
