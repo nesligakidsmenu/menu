@@ -327,12 +327,15 @@
     "isim": "Filter Coffee",
     "fiyat": 140,
     "resim": "filter-coffee.webp",
-    "aciklama": "Taze demlenmiş filtre kahve.",
+    "aciklama": "Özenle demlenmiş taze filtre kahve.",
     "kalori": 5,
     "icerik": [
-      "Filtre Kahve"
+      "Öğütülmüş kahve çekirdeği",
+      "su"
     ],
-    "alerjen": [],
+    "alerjen": [
+      "Alerjen içermez."
+    ],
     "kafein": true,
     "vejetaryen": true,
     "onerilen": false,
