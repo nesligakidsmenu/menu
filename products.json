@@ -2422,17 +2422,17 @@
     "isim": "Vanilla Frappe",
     "fiyat": 210,
     "resim": "vanilla-frappe.webp",
-    "aciklama": "Vanilya aromalı frappe.",
-    "kalori": 305,
+    "aciklama": "Zarif vanilya aroması, soğuk süt ve espressonun buzlu frappe kıvamında birleştiği hafif lezzet.",
+    "kalori": 343,
     "icerik": [
-      "Espresso",
-      "Süt",
-      "Vanilya Şurubu",
-      "Frappe Powder",
-      "Buz"
+      "Frappe tozu",
+      "soğuk süt",
+      "espresso",
+      "vanilya şurubu",
+      "buz"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": true,
     "vejetaryen": true,
