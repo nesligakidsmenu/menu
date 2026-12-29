@@ -29,7 +29,7 @@
     "anaKategori": "kahveler",
     "altKategori": "sutlu",
     "isim": "Caramel Macchiato",
-    "fiyat": 1,
+    "fiyat": 260,
     "resim": "",
     "aciklama": "Vanilya aromalı kadifemsi süt üzerine dökülen taze espresso ve altın rengi karamel sosun katmanlı uyumu.",
     "kalori": 220,
@@ -45,7 +45,7 @@
     "kafein": true,
     "vejetaryen": true,
     "onerilen": false,
-    "aktif": true
+    "aktif": false
   },
   {
     "id": "d51488af-7b85-4fb0-834f-e39661a1e3a6",
