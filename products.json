@@ -749,15 +749,16 @@
     "isim": "Caffè Mocha",
     "fiyat": 190,
     "resim": "caff-mocha.webp",
-    "aciklama": "Çikolatalı mocha.",
-    "kalori": 295,
+    "aciklama": "Yoğun çikolata sosu, taze espresso ve kadifemsi sütün birleştiği sıcak ve çikolata tutkunlarına özel klasik.",
+    "kalori": 225,
     "icerik": [
       "Espresso",
-      "Süt",
-      "Çikolata Sosu"
+      "buharla ısıtılmış süt",
+      "çikolata sosu"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT",
+      "SOYA"
     ],
     "kafein": true,
     "vejetaryen": true,
