@@ -2471,18 +2471,19 @@
     "isim": "Oreo Frappe",
     "fiyat": 230,
     "resim": "oreo-frappe.webp",
-    "aciklama": "Oreo parçacıklı frappe.",
-    "kalori": 365,
+    "aciklama": "Çıtır Oreo bisküvi parçacıkları, kremsi süt ve buzun harmanlandığı yoğun ve keyifli soğuk lezzet.",
+    "kalori": 285,
     "icerik": [
-      "Espresso",
-      "Süt",
-      "Oreo Bisküvi",
-      "Frappe Powder",
-      "Buz"
+      "Frappe tozu",
+      "soğuk süt",
+      "kakaolu kremalı bisküvi (Oreo)",
+      "çikolata sosu",
+      "buz"
     ],
     "alerjen": [
-      "Süt",
-      "Gluten"
+      "SÜT",
+      "GLUTEN (BUĞDAY)",
+      "SOYA"
     ],
     "kafein": true,
     "vejetaryen": true,
