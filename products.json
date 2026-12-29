@@ -1562,16 +1562,18 @@
     "isim": "White Chocolate & Caramel Frappe",
     "fiyat": 250,
     "resim": "white-chocolate-caramel-frappe.webp",
-    "aciklama": "Beyaz çikolata ve karamel aromalarının espresso ile buluştuğu, yoğun kıvamlı premium frappe.",
-    "kalori": 455,
+    "aciklama": "Beyaz çikolata ve altın rengi karamel sosun buzlu frappe dokusuyla buluştuğu zengin imza lezzet.",
+    "kalori": 395,
     "icerik": [
-      "Tam yağlı süt",
-      "espresso (1 shot)",
+      "Frappe tozu",
+      "soğuk süt",
+      "espresso",
       "beyaz çikolata sosu",
-      "karamel sosu"
+      "karamel sos",
+      "buz"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": true,
     "vejetaryen": true,
