@@ -194,9 +194,12 @@
     "aciklama": "Çift shot yoğun ve taze çekilmiş espresso.",
     "kalori": 4,
     "icerik": [
-      "Arabica Kahve"
+      "Kavrulmuş kahve çekirdeği",
+      "su."
     ],
-    "alerjen": [],
+    "alerjen": [
+      "Alerjen içermez"
+    ],
     "kafein": true,
     "vejetaryen": true,
     "onerilen": false,
