@@ -673,17 +673,17 @@
     "isim": "Iced Hazelnut Latte",
     "fiyat": 210,
     "resim": "iced-hazelnut-latte.webp",
-    "aciklama": "Double shot espresso, süt ve kavrulmuş fındık şurubunun buzla buluştuğu, yumuşak içimli ve aromatik soğuk kahve.",
-    "kalori": 220,
+    "aciklama": "Kavrulmuş fındık aroması, soğuk süt ve taze espressonun buzla buluştuğu ferah lezzet.",
+    "kalori": 204,
     "icerik": [
-      "Double shot espresso",
-      "tam yağlı süt",
-      "Monin Roasted Hazelnut şurubu",
-      "buz."
+      "Espresso",
+      "soğuk süt",
+      "kavrulmuş fındık şurubu",
+      "buz"
     ],
     "alerjen": [
-      "Süt",
-      "Fındık"
+      "SÜT",
+      "SERT KABUKLU MEYVELER (FINDIK)"
     ],
     "kafein": true,
     "vejetaryen": true,
