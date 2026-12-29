@@ -441,14 +441,14 @@
     "isim": "Latte",
     "fiyat": 170,
     "resim": "latte.webp",
-    "aciklama": "Yumuşak içimli espresso ve süt.",
-    "kalori": 210,
+    "aciklama": "Taze çekilmiş espresso ve buharla ısıtılmış kremsi süt.",
+    "kalori": 117,
     "icerik": [
       "Espresso",
-      "Süt"
+      "buharla ısıtılmış süt"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": true,
     "vejetaryen": true,
