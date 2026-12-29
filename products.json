@@ -2155,16 +2155,16 @@
     "isim": "Iced Strawberry Latte",
     "fiyat": 200,
     "resim": "iced-strawberry-latte.webp",
-    "aciklama": "Çilek aromalı buzlu latte.",
-    "kalori": 255,
+    "aciklama": "Ferah çilek notaları, kremsi soğuk süt ve espressonun buzlu ve meyvemsi yorumu.",
+    "kalori": 187,
     "icerik": [
       "Espresso",
-      "Süt",
-      "Çilek Şurubu",
-      "Buz"
+      "soğuk süt",
+      "çilek şurubu",
+      "buz"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": true,
     "vejetaryen": true,
