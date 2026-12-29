@@ -2195,15 +2195,16 @@
     "isim": "White Chocolate & Vanilla Frozen",
     "fiyat": 230,
     "resim": "white-chocolate-vanilla-frozen.webp",
-    "aciklama": "Beyaz çikolata ve vanilya aromalarıyla hazırlanan, pürüzsüz dokulu serinletici frozen.",
-    "kalori": 335,
+    "aciklama": "Beyaz çikolatanın kremsi tatlılığı ile zarif vanilya notalarının buzla harmanlandığı özel imza lezzet.",
+    "kalori": 185,
     "icerik": [
-      "Tam yağlı süt",
-      "beyaz çikolata sosu",
-      "vanilya şurubu"
+      "Beyaz çikolata sosu",
+      "vanilya şurubu",
+      "su",
+      "buz"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
