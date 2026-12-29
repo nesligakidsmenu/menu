@@ -650,14 +650,16 @@
     "isim": "Iced Americano",
     "fiyat": 160,
     "resim": "iced-americano.webp",
-    "aciklama": "Buzlu americano.",
-    "kalori": 5,
+    "aciklama": "Buz ve soğuk su ile inceltilmiş çift shot espressonun berrak ve serinletici lezzeti.",
+    "kalori": 10,
     "icerik": [
       "Espresso",
-      "Su",
-      "Buz"
+      "soğuk su",
+      "buz"
     ],
-    "alerjen": [],
+    "alerjen": [
+      "Alerjen içermez."
+    ],
     "kafein": true,
     "vejetaryen": true,
     "onerilen": false,
