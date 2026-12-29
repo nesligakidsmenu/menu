@@ -53,7 +53,7 @@
     "anaKategori": "kahveler",
     "altKategori": "sutlu",
     "isim": "Flat White",
-    "fiyat": 1,
+    "fiyat": 230,
     "resim": "",
     "aciklama": "Çift shot yoğun espressonun ince mikro köpüklü kadifemsi sütle bütünleştiği, kahve tadı ön planda güçlü klasik.",
     "kalori": 105,
@@ -67,7 +67,7 @@
     "kafein": true,
     "vejetaryen": true,
     "onerilen": false,
-    "aktif": true
+    "aktif": false
   },
   {
     "id": 80,
