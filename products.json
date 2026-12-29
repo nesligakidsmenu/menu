@@ -214,12 +214,14 @@
     "fiyat": 140,
     "resim": "americano.webp",
     "aciklama": "Sıcak su ile inceltilmiş çift shot espresso.",
-    "kalori": 5,
+    "kalori": 10,
     "icerik": [
-      "Espresso",
-      "Sıcak Su"
+      "Kavrulmuş kahve çekirdeği",
+      "su"
     ],
-    "alerjen": [],
+    "alerjen": [
+      "Alerjen içermez."
+    ],
     "kafein": true,
     "vejetaryen": true,
     "onerilen": false,
