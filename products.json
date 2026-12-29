@@ -1511,16 +1511,18 @@
     "isim": "Chocolate & Caramel Frappe",
     "fiyat": 230,
     "resim": "chocolate-caramel-frappe.webp",
-    "aciklama": "Çikolata, karamel ve espresso lezzetinin dengeli uyumuyla hazırlanan yoğun kıvamlı frappe.",
-    "kalori": 450,
+    "aciklama": "Çikolata ve karamel soslarının taze espresso ve buzla harmanlandığı yoğun ve doyurucu soğuk lezzet.",
+    "kalori": 385,
     "icerik": [
-      "Tam yağlı süt",
-      "espresso (1 shot)",
+      "Frappe tozu",
+      "soğuk süt",
+      "espresso",
       "çikolata sosu",
-      "karamel sosu"
+      "karamel sos",
+      "buz"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": true,
     "vejetaryen": true,
