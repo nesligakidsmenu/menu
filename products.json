@@ -817,17 +817,17 @@
     "isim": "Mocha Frappe",
     "fiyat": 220,
     "resim": "mocha-frappe.webp",
-    "aciklama": "Çikolatalı frappe.",
-    "kalori": 340,
+    "aciklama": "Yoğun çikolata sosu, taze espresso ve buz kristallerinin kremsi frappe kıvamında buluşması.",
+    "kalori": 347,
     "icerik": [
-      "Espresso",
-      "Süt",
-      "Çikolata Sosu",
-      "Frappe Powder",
-      "Buz"
+      "Frappe tozu",
+      "soğuk süt",
+      "espresso",
+      "çikolata sosu",
+      "buz"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": true,
     "vejetaryen": true,
