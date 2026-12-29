@@ -372,10 +372,12 @@
     "isim": "Vanilla Filter Coffee",
     "fiyat": 160,
     "resim": "vanilla-filter-coffee.webp",
-    "aciklama": "Vanilya şurubu aromalı sıcak filtre kahve.",
+    "aciklama": "Klasik filtre kahve deneyimine vanilyanın sıcak ve hafif dokunuşunu katan aromatik seçenek.",
     "kalori": 56,
     "icerik": [
-      "Klasik filtre kahve deneyimine vanilyanın sıcak ve hafif dokunuşunu katan aromatik seçenek."
+      "Öğütülmüş kahve çekirdeği",
+      "su",
+      "vanilya şurubu"
     ],
     "alerjen": [
       "Alerjen içermez."
