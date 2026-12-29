@@ -2472,11 +2472,12 @@
     "isim": "Oreo Frappe",
     "fiyat": 230,
     "resim": "oreo-frappe.webp",
-    "aciklama": "Çıtır Oreo bisküvi parçacıkları, kremsi süt ve buzun harmanlandığı yoğun ve keyifli soğuk lezzet.",
-    "kalori": 285,
+    "aciklama": "Çıtır Oreo bisküvi parçacıkları, taze espresso ve kremsi sütün buzla harmanlandığı yoğun soğuk kahve lezzeti.",
+    "kalori": 385,
     "icerik": [
       "Frappe tozu",
       "soğuk süt",
+      "espresso",
       "kakaolu kremalı bisküvi (Oreo)",
       "çikolata sosu",
       "buz"
