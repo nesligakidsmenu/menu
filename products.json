@@ -2203,16 +2203,16 @@
     "isim": "Iced White Chocolate Mocha",
     "fiyat": 210,
     "resim": "iced-white-chocolate-mocha.webp",
-    "aciklama": "Beyaz çikolatalı buzlu latte.",
-    "kalori": 290,
+    "aciklama": "Beyaz çikolatanın kremsi tatlılığı ve yoğun espressonun soğuk süt ve buzla buluştuğu özel lezzet.",
+    "kalori": 251,
     "icerik": [
       "Espresso",
-      "Süt",
-      "Beyaz Çikolata Sosu",
-      "Buz"
+      "soğuk süt",
+      "beyaz çikolata sosu",
+      "buz"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": true,
     "vejetaryen": true,
