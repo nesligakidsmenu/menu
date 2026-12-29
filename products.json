@@ -2397,17 +2397,17 @@
     "isim": "Caramel Frappe",
     "fiyat": 210,
     "resim": "caramel-frappe.webp",
-    "aciklama": "Karamel aromalı frappe.",
-    "kalori": 310,
+    "aciklama": "Tatlı karamel notaları ve taze espressonun buzla harmanlandığı yumuşak içimli soğuk klasik.",
+    "kalori": 322,
     "icerik": [
-      "Espresso",
-      "Süt",
-      "Karamel Şurubu",
-      "Frappe Powder",
-      "Buz"
+      "Frappe tozu",
+      "soğuk süt",
+      "espresso",
+      "karamel şurubu",
+      "buz"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": true,
     "vejetaryen": true,
