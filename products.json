@@ -820,16 +820,16 @@
     "isim": "Strawbery White Mocha",
     "fiyat": 220,
     "resim": "strawbery-white-mocha.webp",
-    "aciklama": "Espresso, beyaz çikolata ve çilek püresinin sütle buluştuğu; yumuşak içimli, tatlı ve meyvemsi aromalara sahip özel bir mocha.",
-    "kalori": 310,
+    "aciklama": "Beyaz çikolatanın kremsi dokusu ile ferah çilek notalarının espressoda buluştuğu özel aromatik lezzet.",
+    "kalori": 262,
     "icerik": [
       "Espresso",
-      "tam yağlı süt",
+      "buharla ısıtılmış süt",
       "beyaz çikolata sosu",
-      "çilek püresi."
+      "çilek şurubu"
     ],
     "alerjen": [
-      "Süt. Eser miktarda gluten içerebilir."
+      "SÜT"
     ],
     "kafein": true,
     "vejetaryen": true,
