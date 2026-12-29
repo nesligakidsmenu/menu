@@ -2131,16 +2131,16 @@
     "isim": "Iced Caramel Latte",
     "fiyat": 190,
     "resim": "iced-caramel-latte.webp",
-    "aciklama": "Karamel aromalı buzlu latte.",
-    "kalori": 250,
+    "aciklama": "Tatlı karamel şurubu, soğuk süt ve taze çekilmiş espressonun buz küpleriyle serinleten buluşması.",
+    "kalori": 188,
     "icerik": [
       "Espresso",
-      "Süt",
-      "Karamel Şurubu",
-      "Buz"
+      "soğuk süt",
+      "karamel şurubu",
+      "buz"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": true,
     "vejetaryen": true,
