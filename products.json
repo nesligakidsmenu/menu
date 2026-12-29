@@ -2148,14 +2148,16 @@
     "isim": "Mango Frozen",
     "fiyat": 200,
     "resim": "mango-frozen.webp",
-    "aciklama": "Ferahlatıcı mango frozen.",
-    "kalori": 215,
+    "aciklama": "Egzotik mango püresi ve ince kırılmış buzun birleştiği yoğun aromalı tropikal ferahlık.",
+    "kalori": 65,
     "icerik": [
-      "Mango Püresi",
-      "Buz",
-      "Su"
+      "Mango püresi",
+      "su",
+      "buz"
     ],
-    "alerjen": [],
+    "alerjen": [
+      "Alerjen içermez."
+    ],
     "kafein": false,
     "vejetaryen": true,
     "onerilen": true,
