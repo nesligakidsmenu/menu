@@ -281,15 +281,15 @@
     "isim": "Vanilla Americano",
     "fiyat": 170,
     "resim": "vanilla-americano.webp",
-    "aciklama": "Americano kahvesinin yoğun aroması, Madagaskar vanilya şurubunun yumuşak ve tatlı aromasıyla buluşuyor.",
-    "kalori": 73,
+    "aciklama": "Vanilya şurubu ile tatlandırılmış sıcak Americano.",
+    "kalori": 60,
     "icerik": [
-      "double shot espresso",
-      "sıcak su",
-      "Monin Madagascar Vanilla şurubu."
+      "Kavrulmuş kahve çekirdeği",
+      "su",
+      "vanilya şurubu."
     ],
     "alerjen": [
-      "-"
+      "Alerjen içermez."
     ],
     "kafein": true,
     "vejetaryen": true,
