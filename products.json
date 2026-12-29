@@ -1614,14 +1614,16 @@
     "isim": "Strawberry Frozen",
     "fiyat": 200,
     "resim": "strawberry-frozen.webp",
-    "aciklama": "Ferahlatıcı çilek frozen.",
-    "kalori": 210,
+    "aciklama": "Gerçek çilek püresi ve ince kırılmış buzun harmanlandığı, ferahlatıcı ve meyvemsi yaz klasiği.",
+    "kalori": 75,
     "icerik": [
-      "Çilek Püresi",
-      "Buz",
-      "Su"
+      "Çilek püresi",
+      "su",
+      "buz"
     ],
-    "alerjen": [],
+    "alerjen": [
+      "Alerjen içermez"
+    ],
     "kafein": false,
     "vejetaryen": true,
     "onerilen": false,
