@@ -349,15 +349,15 @@
     "isim": "Caramel Filter Coffee",
     "fiyat": 160,
     "resim": "caramel-filter-coffee.webp",
-    "aciklama": "Taze demlenmiş filtre kahvenin yoğun aroması, karamel sosun tatlı ve yumuşak lezzetiyle buluşuyor.",
-    "kalori": 107,
+    "aciklama": "Karamel şurubu aromalı sıcak filtre kahve.",
+    "kalori": 40,
     "icerik": [
-      "Filtre kahve",
-      "karamel sos"
+      "Öğütülmüş kahve çekirdeği",
+      "su",
+      "karamel şurubu"
     ],
     "alerjen": [
-      "Süt",
-      "gluten."
+      "Alerjen içermez."
     ],
     "kafein": true,
     "vejetaryen": true,
