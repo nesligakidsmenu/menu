@@ -2164,12 +2164,14 @@
     "isim": "White Chocolate & Mango Milkshake",
     "fiyat": 230,
     "resim": "white-chocolate-mango-milkshake.webp",
-    "aciklama": "Beyaz çikolatanın yumuşak lezzetini mango aromasıyla buluşturan tropikal milkshake.",
-    "kalori": 455,
+    "aciklama": "Beyaz çikolatanın yumuşak tatlılığı ile egzotik mango püresinin birleştiği tropikal ve kremsi lezzet.",
+    "kalori": 427,
     "icerik": [
-      "Tam yağlı süt",
+      "Soğuk süt",
+      "frappe tozu",
       "beyaz çikolata sosu",
-      "mango püresi"
+      "mango püresi",
+      "buz"
     ],
     "alerjen": [
       "Süt"
