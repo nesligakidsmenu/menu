@@ -3346,10 +3346,15 @@
     "aciklama": "Yeşil Elma, Karadut & Frenk Üzümü, Tuzlu Erik, Limon, Greyfurt & Yaban Mersini, Mandalina",
     "kalori": 45,
     "icerik": [
-      "Maden Suyu",
-      "Meyve Aroması"
+      "Doğal mineralli su",
+      "şeker",
+      "karbondioksit",
+      "meyve aroması",
+      "asitlik düzenleyici (sitrik asit)"
     ],
-    "alerjen": [],
+    "alerjen": [
+      "Alerjen içermez"
+    ],
     "kafein": false,
     "vejetaryen": true,
     "onerilen": false,
