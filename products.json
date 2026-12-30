@@ -1779,12 +1779,12 @@
     "isim": "Mango Smoothie",
     "fiyat": 200,
     "resim": "mango-smoothie.webp",
-    "aciklama": "Mangolu smoothie.",
-    "kalori": 240,
+    "aciklama": "Egzotik mango püresi ve soğuk sütün buzla bütünleştiği, yoğun aromalı tropikal ferahlık.",
+    "kalori": 177,
     "icerik": [
-      "Süt",
-      "Mango Püresi",
-      "Buz"
+      "Soğuk süt",
+      "mango püresi",
+      "buz"
     ],
     "alerjen": [
       "Süt"
