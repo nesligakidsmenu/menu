@@ -2137,12 +2137,14 @@
     "isim": "White Chocolate & Strawberry Milkshake",
     "fiyat": 230,
     "resim": "white-chocolate-strawberry-milkshake.webp",
-    "aciklama": "Beyaz çikolata ve çilek aromalarının buluştuğu yumuşak ve ferahlatıcı milkshake.",
-    "kalori": 455,
+    "aciklama": "Beyaz çikolatanın kremsi dokusu ile ferah çilek aromasının soğuk sütte buluştuğu özel imza lezzet.",
+    "kalori": 420,
     "icerik": [
-      "Tam yağlı süt",
+      "Soğuk süt",
+      "frappe tozu",
       "beyaz çikolata sosu",
-      "çilek püresi"
+      "çilek şurubu",
+      "buz"
     ],
     "alerjen": [
       "Süt"
