@@ -1755,12 +1755,13 @@
     "isim": "Strawberry & Mango Smoothie",
     "fiyat": 210,
     "resim": "strawberry-mango-smoothie.webp",
-    "aciklama": "Çilek ve mangonun meyvemsi uyumunu sunan serinletici smoothie",
-    "kalori": 390,
+    "aciklama": "Tatlı çilek ve egzotik mango püresinin kremsi soğuk sütle buluştuğu tropikal uyum.",
+    "kalori": 195,
     "icerik": [
-      "Tam yağlı süt",
+      "Soğuk süt",
       "çilek püresi",
-      "mango püresi"
+      "mango püresi",
+      "buz"
     ],
     "alerjen": [
       "Süt"
