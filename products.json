@@ -2090,12 +2090,14 @@
     "isim": "Caramel & Vanilla Milkshake",
     "fiyat": 220,
     "resim": "caramel-vanilla-milkshake.webp",
-    "aciklama": "Karamel ve vanilyanın dengeli uyumunu yansıtan, yumuşak içimli milkshake.",
-    "kalori": 445,
+    "aciklama": "Karamel ve vanilya notalarının kremsi soğuk sütle harmanlandığı kadifemsi ve tatlı lezzet.",
+    "kalori": 407,
     "icerik": [
-      "Tam yağlı süt",
-      "karamel sosu",
-      "vanilya şurubu"
+      "Soğuk süt",
+      "frappe tozu",
+      "karamel sos",
+      "vanilya şurubu",
+      "buz"
     ],
     "alerjen": [
       "Süt"
