@@ -3237,10 +3237,11 @@
     "isim": "Babyccino",
     "fiyat": 100,
     "resim": "urun.webp",
-    "aciklama": "Yoğun süt köpüğü ve hafif kakao dokunuşuyla hazırlanan, çocuklara özel yumuşak içimli klasik babyccino.",
+    "aciklama": "Kahve içermeyen; minik misafirlerimiz için özel olarak ılıklaştırılmış, yoğun süt köpüğü ve hafif kakao dokunuşlu klasik lezzet.",
     "kalori": 135,
     "icerik": [
-      "Tam yağlı süt",
+      "Ilık süt",
+      "süt köpüğü",
       "kakao"
     ],
     "alerjen": [
@@ -3248,7 +3249,8 @@
     ],
     "kafein": false,
     "vejetaryen": true,
-    "onerilen": false
+    "onerilen": false,
+    "aktif": true
   },
   {
     "id": 64,
