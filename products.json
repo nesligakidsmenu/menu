@@ -1893,12 +1893,14 @@
     "isim": "Chocolate & Vanilla Milkshake",
     "fiyat": 240,
     "resim": "chocolate-vanilla-milkshake.webp",
-    "aciklama": "Çikolata ve vanilyanın klasik uyumunu öne çıkaran kadifemsi içimli milkshake",
-    "kalori": 450,
+    "aciklama": "Yoğun çikolata sosu ve zarif vanilya notalarının kremsi sütle bütünleştiği yumuşak içimli soğuk lezzet.",
+    "kalori": 447,
     "icerik": [
-      "Tam yağlı süt",
+      "Soğuk süt",
+      "frappe tozu",
       "çikolata sosu",
-      "vanilya şurubu"
+      "vanilya şurubu",
+      "buz"
     ],
     "alerjen": [
       "Süt"
