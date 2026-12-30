@@ -1918,12 +1918,14 @@
     "isim": "Chocolate & Caramel Milkshake",
     "fiyat": 240,
     "resim": "chocolate-caramel-milkshake.webp",
-    "aciklama": "Çikolata ve karamelin zengin aromalarını buluşturan, dolgun gövdeli premium milkshake.",
-    "kalori": 470,
+    "aciklama": "Çikolata ve altın rengi karamel soslarının kremsi sütle harmanlandığı yoğun ve doyurucu lezzet.",
+    "kalori": 452,
     "icerik": [
-      "Tam yağlı süt",
+      "Soğuk süt",
+      "frappe tozu",
       "çikolata sosu",
-      "karamel sosu"
+      "karamel sos",
+      "buz"
     ],
     "alerjen": [
       "Süt"
