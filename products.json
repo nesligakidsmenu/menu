@@ -1224,8 +1224,8 @@
     "isim": "Sufle",
     "fiyat": 300,
     "resim": "sufle.webp",
-    "aciklama": "Yoğun bitter çikolata lezzeti ve akışkan iç dokusuyla hazırlanan sıcak sufle, 1 top vanilyalı dondurma ile servis edilir.",
-    "kalori": 650,
+    "aciklama": "Dışı hafif pişmiş kek dokusunda, içi sıcak ve akışkan bitter çikolatalı enfes tatlı keyfi. 1 top vanilyalı dondurma ile servis edilir.",
+    "kalori": 540,
     "icerik": [
       "Yumurta",
       "bitter çikolata",
@@ -1238,10 +1238,10 @@
       "vanilyalı dondurma."
     ],
     "alerjen": [
-      "Süt ve süt ürünleri",
-      "gluten",
-      "yumurta",
-      "soya."
+      "Gluten (Buğday)",
+      "Yumurta",
+      "Süt",
+      "Soya"
     ],
     "kafein": false,
     "vejetaryen": true,
