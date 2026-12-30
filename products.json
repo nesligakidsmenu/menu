@@ -2789,17 +2789,25 @@
     "isim": "Nesliga Paylaşım Tabağı",
     "fiyat": 485,
     "resim": "nesliga-paylasim-tabagi.webp",
-    "aciklama": "Paylaşmalık zengin atıştırmalık tabağı. 2 Kişiliktir.",
-    "kalori": 980,
+    "aciklama": "İki kişilik doyurucu porsiyonda; çıtır tavuk parçaları, altın sarısı patates kızartması, çıtır soğan halkaları ve nuggetların özel soslarla buluştuğu zengin paylaşım şöleni.",
+    "kalori": 1180,
     "icerik": [
-      "Çıtır Tavuk",
-      "Patates",
-      "Nugget",
-      "Soğan Halkası",
-      "Soslar"
+      "Tavuk göğsü",
+      "tavuk nugget",
+      "soğan halkası",
+      "patates",
+      "buğday unu",
+      "mısır gevreği/galeta unu",
+      "yumurta",
+      "süt",
+      "bitkisel kızartma yağı",
+      "tuz",
+      "baharatlar"
     ],
     "alerjen": [
-      "Gluten"
+      "Gluten (Buğday)",
+      "Yumurta",
+      "Süt"
     ],
     "kafein": false,
     "vejetaryen": false,
