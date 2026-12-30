@@ -331,17 +331,17 @@
     "order": 15,
     "anaKategori": "sicak-icecekler",
     "altKategori": "sicak",
-    "isim": "Vanilla Hot Milk",
+    "isim": "Vanilyalı Sıcak Süt",
     "fiyat": 120,
     "resim": "vanilla-hot-milk.webp",
-    "aciklama": "Sıcak sütün yumuşak dokusu, vanilyanın hoş aromasıyla buluşuyor. Hafif ve keyifli bir içecek.",
-    "kalori": 250,
+    "aciklama": "Kadifemsi sıcak sütün zarif vanilya notalarıyla tatlandırıldığı hafif ve rahatlatıcı lezzet.",
+    "kalori": 175,
     "icerik": [
-      "Tam yağlı süt",
-      "Monin vanilya şurubu"
+      "Sıcak süt",
+      "vanilya şurubu"
     ],
     "alerjen": [
-      "laktoz"
+      "süt"
     ],
     "kafein": false,
     "vejetaryen": true,
