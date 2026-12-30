@@ -1256,26 +1256,21 @@
     "isim": "Tiramisu",
     "fiyat": 260,
     "resim": "tiramisu.webp",
-    "aciklama": "Kahve aroması ve kakao dokunuşuyla hazırlanan klasik tiramisu.",
-    "kalori": 241,
+    "aciklama": "Espresso ile ıslatılmış yumuşacık kakaolu kek katmanları, kadifemsi mascarpone kreması ve yoğun kakao dokunuşu.",
+    "kalori": 390,
     "icerik": [
-      "Süt ve süt ürünleri",
-      "bitkisel yağ",
-      "şeker",
+      "Kakaolu pandispanya keki (buğday unu",
       "yumurta",
-      "buğday unu",
-      "kahve aroması",
-      "kakao",
-      "soya ve aroma vericiler."
+      "şeker",
+      "kakao)",
+      "mascarpone/krem peynir",
+      "süt kreması",
+      "espresso kahve"
     ],
     "alerjen": [
-      "Süt ve süt ürünleri",
-      "gluten",
-      "soya ve yumurta. Eser miktarda fındık",
-      "fıstık",
-      "ceviz",
-      "badem",
-      "Antep fıstığı ve susam içerebilir."
+      "• Gluten (Buğday)",
+      "Yumurta",
+      "Süt"
     ],
     "kafein": true,
     "vejetaryen": true,
