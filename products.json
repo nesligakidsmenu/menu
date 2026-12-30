@@ -2731,13 +2731,21 @@
     "isim": "Günün Tavuklu Yemeği",
     "fiyat": 280,
     "resim": "images/gunun-tavuklu-yemegi.webp",
-    "aciklama": "Günün tavuklu ana yemeği.",
-    "kalori": 560,
+    "aciklama": "Taze tavuk parçaları ve sebzelerle günlük olarak pişirilen, hafif ve besleyici ev yapımı ana yemek.",
+    "kalori": 390,
     "icerik": [
-      "Tavuk",
-      "Yan Ürünler"
+      "Tavuk eti",
+      "mevsim sebzeleri",
+      "domates/biber salçası",
+      "soğan",
+      "bitkisel yağ/tereyağı",
+      "su",
+      "tuz",
+      "baharatlar"
     ],
-    "alerjen": [],
+    "alerjen": [
+      "Süt"
+    ],
     "kafein": false,
     "vejetaryen": false,
     "onerilen": false,
