@@ -1528,19 +1528,23 @@
     "isim": "Unicorn Dream",
     "fiyat": 170,
     "resim": "unicorn-dream.webp",
-    "aciklama": "Çilek ve beyaz çikolatanın buluştuğu, yumuşak içimli ve renkli çocuk içeceği.",
-    "kalori": 285,
+    "aciklama": "Kafeinsiz; ferah çilek püresi ve beyaz çikolatanın krem şanti ve renkli şekerlemelerle sunulduğu eğlenceli imza içecek.",
+    "kalori": 265,
     "icerik": [
-      "Tam yağlı süt",
+      "Soğuk süt",
+      "beyaz çikolata sosu",
       "çilek püresi",
-      "beyaz çikolata sosu"
+      "krem şanti",
+      "renkli şekerleme",
+      "buz"
     ],
     "alerjen": [
       "Süt"
     ],
     "kafein": false,
     "vejetaryen": true,
-    "onerilen": true
+    "onerilen": true,
+    "aktif": true
   },
   {
     "id": "46dfa666-3a21-49e3-9dac-a01ab27e8199",
