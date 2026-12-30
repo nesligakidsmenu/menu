@@ -2967,16 +2967,18 @@
     "isim": "Sucuklu Kaşarlı Tost",
     "fiyat": 220,
     "resim": "sucuklu-kasarli-tost.webp",
-    "aciklama": "Sucuklu kaşarlı tost",
-    "kalori": 620,
+    "aciklama": "Özel baharatlı dana sucuk dilimleri ve erimiş kaşar peynirinin çıtır tost ekmeğindeki doyurucu buluşması.",
+    "kalori": 520,
     "icerik": [
-      "Kaşar",
-      "Sucuk",
-      "Tost Ekmeği"
+      "Tost ekmeği (buğday unu",
+      "maya)",
+      "dana sucuk",
+      "kaşar peyniri",
+      "bitkisel margarin"
     ],
     "alerjen": [
-      "Süt",
-      "Gluten"
+      "Gluten (Buğday)",
+      "Süt"
     ],
     "kafein": false,
     "vejetaryen": false,
