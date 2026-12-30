@@ -3441,10 +3441,13 @@
     "isim": "Ayran",
     "fiyat": 60,
     "resim": "ayran.webp",
-    "aciklama": "Soğuk ev yapımı ayran.",
-    "kalori": 70,
+    "aciklama": "Yemeklerin en klasik eşlikçisi, soğuk ve ferahlatıcı geleneksel ev yapımı ayran.",
+    "kalori": 95,
     "icerik": [
-      "Yoğurt"
+      "Yoğurt (pastörize inek sütü",
+      "yoğurt mayası)",
+      "su",
+      "tuz"
     ],
     "alerjen": [
       "Süt"
