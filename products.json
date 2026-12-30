@@ -3151,20 +3151,22 @@
     "isim": "Çıtır Kadayıflı Muhallebi",
     "fiyat": 290,
     "resim": "images/citir-kadayifli-muhallebi.webp",
-    "aciklama": "Kadayıf ve muhallebinin enfes uyumu.",
-    "kalori": 480,
+    "aciklama": "Karamelize kavrulmuş tel kadayıf ve ceviz parçacıkları arasında kadifemsi sütlü muhallebi lezzeti.",
+    "kalori": 440,
     "icerik": [
-      "Muhallebi",
-      "Kadayıf",
-      "Tereyağı",
-      "Şeker",
       "Süt",
-      "Vanilya",
-      "krema"
+      "şeker",
+      "buğday unu",
+      "buğday nişastası",
+      "tereyağı",
+      "tel kadayıf",
+      "ceviz içi",
+      "süt kreması"
     ],
     "alerjen": [
       "Süt",
-      "Gluten"
+      "Gluten (Buğday)",
+      "Sert kabuklu meyveler (Ceviz)"
     ],
     "kafein": false,
     "vejetaryen": true,
