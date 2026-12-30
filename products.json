@@ -2942,15 +2942,17 @@
     "isim": "Kaşarlı Tost",
     "fiyat": 170,
     "resim": "kasarli-tost.webp",
-    "aciklama": "Bol kaşarlı tost.",
-    "kalori": 470,
+    "aciklama": "Tost ekmeği arasında bolca eritilmiş taze kaşar peyniriyle hazırlanan, sıcak ve çıtır klasik lezzet.",
+    "kalori": 410,
     "icerik": [
-      "Kaşar Peyniri",
-      "Tost Ekmeği"
+      "Tost ekmeği (buğday unu",
+      "maya)",
+      "kaşar peyniri",
+      "bitkisel margarin"
     ],
     "alerjen": [
-      "Süt",
-      "Gluten"
+      "Gluten (Buğday)",
+      "Süt"
     ],
     "kafein": false,
     "vejetaryen": true,
