@@ -1165,18 +1165,25 @@
     "isim": "Mini Hamburger Menü",
     "fiyat": 290,
     "resim": "mini-hamburger-menu.webp",
-    "aciklama": "65 g dana köfte, cheddar peyniri ve ketçap ile hazırlanan hamburger; patates kızartması ve meyve suyu ile servis edilir.",
-    "kalori": 850,
+    "aciklama": "Minik ellere uygun yumuşacık burger ekmeği arasında sulu dana köfte, eritilmiş cheddar peyniri, çıtır patates kızartması ve kutu meyve suyu eşliğinde doyurucu çocuk menüsü.",
+    "kalori": 670,
     "icerik": [
-      "Susamlı hamburger ekmeği",
-      "65 g dana köfte",
+      "Dana kıyma",
+      "burger ekmeği (buğday unu",
+      "maya",
+      "susam)",
       "cheddar peyniri",
-      "ketçap ve patates kızartması"
+      "domates",
+      "marul",
+      "patates",
+      "bitkisel kızartma yağı",
+      "tuz",
+      "meyve suyu"
     ],
     "alerjen": [
-      "Gluten",
-      "süt ve süt ürünleri",
-      "susam."
+      "Gluten (Buğday)",
+      "Süt",
+      "Susam"
     ],
     "kafein": false,
     "vejetaryen": false,
