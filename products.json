@@ -1037,17 +1037,18 @@
     "isim": "Chocolate & Hazelnut Milkshake",
     "fiyat": 240,
     "resim": "chocolate-hazelnut-milkshake.webp",
-    "aciklama": "Çikolata ve kavrulmuş fındık aromasının buluştuğu, yoğun kıvamlı ve kremamsı milkshake.",
-    "kalori": 525,
+    "aciklama": "Zengin çikolata sosu ve kavrulmuş fındık aromasının kremsi sütle buluştuğu yoğun ve buzlu keyif.",
+    "kalori": 442,
     "icerik": [
-      "Süt",
-      "frappe powder",
+      "Soğuk süt",
+      "frappe tozu",
       "çikolata sosu",
-      "Monin kavrulmuş fındık şurubu."
+      "kavrulmuş fındık şurubu",
+      "buz"
     ],
     "alerjen": [
       "Süt",
-      "fındık. Frappe powder eser miktarda gluten içerebilir."
+      "Sert kabuklu meyveler (Fındık)"
     ],
     "kafein": false,
     "vejetaryen": true,
