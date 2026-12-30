@@ -2066,13 +2066,13 @@
     "isim": "Caramel Milkshake",
     "fiyat": 210,
     "resim": "caramel-milkshake.webp",
-    "aciklama": "Karamel aromalı yoğun kıvamlı milkshake.",
-    "kalori": 435,
+    "aciklama": "Tatlı karamel aroması ve kremsi soğuk sütün buz küpleriyle buluştuğu yumuşak içimli klasik.",
+    "kalori": 362,
     "icerik": [
-      "Süt",
-      "Frappe Powder",
-      "Karamel Şurubu",
-      "Buz"
+      "Soğuk süt",
+      "frappe tozu",
+      "karamel sos",
+      "buz"
     ],
     "alerjen": [
       "Süt"
