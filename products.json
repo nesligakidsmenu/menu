@@ -286,20 +286,18 @@
     "order": 13,
     "anaKategori": "sicak-icecekler",
     "altKategori": "sicak",
-    "isim": "Strawberry & White Chocolate Hot Chocolate",
+    "isim": "Çilekli Beyaz Sıcak Çikolata",
     "fiyat": 220,
-    "resim": "strawberry-white-chocolate-hot-chocolate.webp",
-    "aciklama": "Beyaz çikolatanın kremsi lezzeti, çileğin meyvemsi aromasıyla buluşuyor. Sıcak sütle hazırlanan, üzeri krema ve beyaz çikolata parçalarıyla süslenmiş çikolatalı özel içecek.",
-    "kalori": 390,
+    "resim": "cilekli-beyaz-sicak-cikolata.webp",
+    "aciklama": "Kremsi beyaz çikolatanın ferah çilek notaları ve sıcak sütle harmanlandığı tatlı ve özel kış lezzeti.",
+    "kalori": 251,
     "icerik": [
-      "Tam yağlı süt",
+      "Sıcak süt",
       "beyaz çikolata sosu",
-      "çilek püresi",
-      "krem şanti."
+      "çilek şurubu"
     ],
     "alerjen": [
-      "Süt",
-      "laktoz. Eser miktarda gluten içerebilir."
+      "Süt"
     ],
     "kafein": false,
     "vejetaryen": true,
