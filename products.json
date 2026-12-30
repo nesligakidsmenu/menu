@@ -2115,13 +2115,13 @@
     "isim": "White Chocolate Milkshake",
     "fiyat": 220,
     "resim": "white-chocolate-milkshake.webp",
-    "aciklama": "Beyaz çikolatalı milkshake.",
-    "kalori": 455,
+    "aciklama": "Beyaz çikolatanın kadifemsi tatlılığı ile kremsi soğuk sütün buluştuğu zengin ve yumuşak lezzet.",
+    "kalori": 392,
     "icerik": [
-      "Süt",
-      "Frappe Powder",
-      "Beyaz Çikolata Sosu",
-      "Buz"
+      "Soğuk süt",
+      "frappe tozu",
+      "beyaz çikolata sosu",
+      "buz"
     ],
     "alerjen": [
       "Süt"
