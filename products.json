@@ -1504,18 +1504,21 @@
     "isim": "White Pearl",
     "fiyat": 160,
     "resim": "",
-    "aciklama": "Beyaz çikolatanın zarif lezzetiyle hazırlanan yumuşak içimli çocuk içeceği.",
-    "kalori": 270,
+    "aciklama": "Kafeinsiz; beyaz çikolatanın kremsi dokusu ve soğuk sütün yumuşak krem şantiyle harmanlandığı özel lezzet.",
+    "kalori": 240,
     "icerik": [
-      "Tam yağlı süt",
-      "beyaz çikolata sosu"
+      "Soğuk süt",
+      "beyaz çikolata sosu",
+      "krem şanti",
+      "buz"
     ],
     "alerjen": [
       "Süt"
     ],
     "kafein": false,
     "vejetaryen": true,
-    "onerilen": false
+    "onerilen": false,
+    "aktif": true
   },
   {
     "id": "9da14329-b5ac-4add-ac35-bbacfea6172d",
