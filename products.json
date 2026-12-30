@@ -2673,13 +2673,23 @@
     "isim": "Günün Etli Yemeği",
     "fiyat": 310,
     "resim": "images/gunun-etli-yemegi.webp",
-    "aciklama": "Günün etli ana yemeği.",
-    "kalori": 650,
+    "aciklama": "Lokum kıvamında pişirilmiş dana eti ve taze sebzelerle hazırlanan, ev sıcaklığında doyurucu günlük ana yemek.",
+    "kalori": 460,
     "icerik": [
-      "Et",
-      "Yan Ürünler"
+      "Dana eti",
+      "mevsim sebzeleri",
+      "domates/biber salçası",
+      "soğan",
+      "sarımsak",
+      "bitkisel yağ/tereyağı",
+      "su",
+      "tuz",
+      "baharatlar"
     ],
-    "alerjen": [],
+    "alerjen": [
+      "Süt",
+      "Gluten (Buğday)"
+    ],
     "kafein": false,
     "vejetaryen": false,
     "onerilen": false,
