@@ -3425,13 +3425,13 @@
     "order": 164,
     "anaKategori": "sicak-icecekler",
     "altKategori": "sicak",
-    "isim": "Sade Süt",
+    "isim": "Sade Sıcak Süt",
     "fiyat": 60,
-    "resim": "sade-sut.webp",
-    "aciklama": "Sıcak veya soğuk sade süt.",
-    "kalori": 120,
+    "resim": "sade-sicak-sut.webp",
+    "aciklama": "İdeal sıcaklıkta buharla ısıtılmış, kremsi köpüklü taze günlük süt.",
+    "kalori": 124,
     "icerik": [
-      "Süt"
+      "Sıcak süt"
     ],
     "alerjen": [
       "Süt"
