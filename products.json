@@ -3181,15 +3181,22 @@
     "isim": "Donut",
     "fiyat": 100,
     "resim": "donut.webp",
-    "aciklama": "Yumuşak hamurlu donut.",
-    "kalori": 310,
+    "aciklama": "Yumuşacık dokusu ve renkli çikolata kaplamasıyla kahve yanına eşlik eden eğlenceli atıştırmalık.",
+    "kalori": 290,
     "icerik": [
-      "Hamur",
-      "Şeker"
+      "Buğday unu",
+      "şeker",
+      "bitkisel yağ",
+      "süt",
+      "yumurta",
+      "maya",
+      "çikolata kaplama"
     ],
     "alerjen": [
-      "Gluten",
-      "Yumurta"
+      "Gluten (Buğday)",
+      "Süt",
+      "Yumurta",
+      "Soya"
     ],
     "kafein": false,
     "vejetaryen": true,
