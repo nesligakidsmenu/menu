@@ -198,12 +198,12 @@
     "isim": "Salep",
     "fiyat": 180,
     "resim": "salep.webp",
-    "aciklama": "Tarçınlı sıcak salep.",
-    "kalori": 240,
+    "aciklama": "Sıcak sütle özenle hazırlanan, mis kokulu tarçın dokunuşuyla taçlandırılmış kadifemsi geleneksel kış klasiği.",
+    "kalori": 236,
     "icerik": [
-      "Süt",
-      "Sale tozu",
-      "Tarçın"
+      "Sıcak süt",
+      "salepli içecek tozu",
+      "tarçın"
     ],
     "alerjen": [
       "Süt"
