@@ -3168,15 +3168,23 @@
     "isim": "Mini Tavuk",
     "fiyat": 240,
     "resim": "mini-tavuk.webp",
-    "aciklama": "Çocuklara özel çıtır tavuk.  Pilav ve patates kızartması ile servis edilir.",
-    "kalori": 540,
+    "aciklama": "Minik misafirlerimiz için özel porsiyonda hazırlanan dışı çıtır içi yumuşacık tavuk dilimleri; tane tane basmati pirinç pilavı ve altın sarısı patates kızartması eşliğinde.",
+    "kalori": 530,
     "icerik": [
-      "Çıtır Tavuk",
-      "Patates",
-      "Pilav"
+      "Tavuk göğsü",
+      "buğday unu",
+      "mısır gevreği/galeta unu",
+      "yumurta",
+      "süt",
+      "basmati pirinç",
+      "patates",
+      "bitkisel yağ",
+      "tuz"
     ],
     "alerjen": [
-      "Gluten"
+      "Gluten (Buğday)",
+      "Yumurta",
+      "Süt"
     ],
     "kafein": false,
     "vejetaryen": false,
