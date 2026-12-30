@@ -1826,12 +1826,13 @@
     "isim": "White Chocolate & Strawberry Smoothie",
     "fiyat": 230,
     "resim": "white-chocolate-strawberry-smoothie.webp",
-    "aciklama": "Beyaz çikolata ve çilek aromalarının dengeli lezzetiyle hazırlanan yumuşak içimli smoothie.",
-    "kalori": 415,
+    "aciklama": "Beyaz çikolatanın kadifemsi tatlılığı ile taze çilek püresinin soğuk sütte buluştuğu özel lezzet.",
+    "kalori": 282,
     "icerik": [
-      "Tam yağlı süt",
+      "Soğuk süt",
       "beyaz çikolata sosu",
-      "çilek püresi"
+      "çilek püresi",
+      "buz"
     ],
     "alerjen": [
       "Süt"
