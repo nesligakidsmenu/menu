@@ -3014,15 +3014,18 @@
     "isim": "Kaşarlı Gözleme",
     "fiyat": 210,
     "resim": "kasarli-gozleme.webp",
-    "aciklama": "İnce hamurlu kaşarlı gözleme.",
-    "kalori": 520,
+    "aciklama": "İncecik açılmış sac yufkası arasında bol erimiş kaşar peyniriyle hazırlanan, sıcak ve çıtır geleneksel lezzet.",
+    "kalori": 435,
     "icerik": [
-      "Kaşar",
-      "Yufka"
+      "Yufka (buğday unu",
+      "su",
+      "tuz)",
+      "kaşar peyniri",
+      "ayçiçek yağı"
     ],
     "alerjen": [
-      "Süt",
-      "Gluten"
+      "Gluten (Buğday)",
+      "Süt"
     ],
     "kafein": false,
     "vejetaryen": true,
