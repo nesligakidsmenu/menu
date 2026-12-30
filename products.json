@@ -221,11 +221,11 @@
     "isim": "Sıcak Çikolata",
     "fiyat": 190,
     "resim": "sicak-cikolata.webp",
-    "aciklama": "Yoğun sıcak çikolata.",
-    "kalori": 310,
+    "aciklama": "Yoğun kakao ve çikolata lezzetinin sıcak sütle bütünleştiği, soğuk günlere eşlik eden ipeksi klasik.",
+    "kalori": 221,
     "icerik": [
-      "Süt",
-      "Çikolata tozu"
+      "Sıcak süt",
+      "sıcak çikolata tozu"
     ],
     "alerjen": [
       "Süt"
