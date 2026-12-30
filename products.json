@@ -2786,14 +2786,16 @@
     "isim": "Pilav",
     "fiyat": 160,
     "resim": "pilav.webp",
-    "aciklama": "Tereyağlı sade basmati pilav.",
-    "kalori": 340,
+    "aciklama": "Tane tane pişirilmiş, hafif ve mis kokulu basmati pirinç pilavı.",
+    "kalori": 330,
     "icerik": [
-      "Pirinç",
-      "Tereyağı"
+      "Basmati pirinç",
+      "su",
+      "bitkisel yağ",
+      "tuz"
     ],
     "alerjen": [
-      "Süt"
+      "Alerjen içermez."
     ],
     "kafein": false,
     "vejetaryen": true,
