@@ -2759,12 +2759,20 @@
     "isim": "Günün Sebzeli Yemeği",
     "fiyat": 260,
     "resim": "images/gunun-sebzeli-yemegi.webp",
-    "aciklama": "Günün sebzeli yemeği.",
-    "kalori": 430,
+    "aciklama": "Mevsimin en taze sebzeleriyle günlük olarak hazırlanan, hafif, sağlıklı ve ev lezzetinde sıcak tabak.",
+    "kalori": 280,
     "icerik": [
-      "Mevsim Sebzeleri"
+      "Mevsim sebzeleri",
+      "soğan",
+      "domates/salça",
+      "zeytinyağı/bitkisel yağ",
+      "su",
+      "tuz",
+      "baharatlar"
     ],
-    "alerjen": [],
+    "alerjen": [
+      "Alerjen içermez."
+    ],
     "kafein": false,
     "vejetaryen": true,
     "onerilen": false,
