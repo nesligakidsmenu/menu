@@ -265,18 +265,16 @@
     "isim": "Fındıklı Sıcak Çikolata",
     "fiyat": 220,
     "resim": "findikli-sicak-cikolata.webp",
-    "aciklama": "Yoğun çikolata lezzetinin kavrulmuş fındık aromasıyla buluştuğu, üzeri krema ve fındık parçalarıyla zenginleştirilmiş sıcak içecek.",
-    "kalori": 400,
+    "aciklama": "Zengin sıcak çikolata ve kavrulmuş fındık aromasının kadifemsi sütte birleştiği doyurucu ve sıcak keyif.",
+    "kalori": 268,
     "icerik": [
-      "Tam yağlı süt",
-      "çikolata sosu",
-      "Monin Roasted Hazelnut şurubu",
-      "krem şanti",
-      "fındık parçaları."
+      "Sıcak süt",
+      "sıcak çikolata tozu",
+      "kavrulmuş fındık şurubu"
     ],
     "alerjen": [
       "Süt",
-      "fındık."
+      "Sert kabuklu meyveler (Fındık)"
     ],
     "kafein": true,
     "vejetaryen": true,
