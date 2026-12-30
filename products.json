@@ -2646,12 +2646,20 @@
     "isim": "Anne Çorbası",
     "fiyat": 150,
     "resim": "anne-corbasi.webp",
-    "aciklama": "Günün ev yapımı çorbası.",
-    "kalori": 180,
+    "aciklama": "Her gün taze malzemelerle özenle pişirilen, sıcacık ve şifa dolu geleneksel ev yapımı anne çorbası.",
+    "kalori": 210,
     "icerik": [
-      "Günün Çorbası"
+      "Günün çorba malzemeleri (bakliyat/sebze)",
+      "su",
+      "bitkisel yağ/tereyağı",
+      "buğday unu",
+      "tuz",
+      "baharatlar"
     ],
-    "alerjen": [],
+    "alerjen": [
+      "Gluten (Buğday)",
+      "Süt"
+    ],
     "kafein": false,
     "vejetaryen": false,
     "onerilen": true,
