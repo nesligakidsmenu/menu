@@ -2016,12 +2016,14 @@
     "isim": "Strawberry & Vanilla Milkshake",
     "fiyat": 210,
     "resim": "strawberry-vanilla-milkshake.webp",
-    "aciklama": "Çilek ve vanilya aromasıyla hazırlanan yumuşak içimli milkshake.",
-    "kalori": 435,
+    "aciklama": "Ferah çilek ve zarif vanilya aromalarının kremsi sütle buluştuğu tatlı ve serinletici uyum.",
+    "kalori": 400,
     "icerik": [
-      "Tam yağlı süt",
-      "çilek püresi",
-      "vanilya şurubu"
+      "Soğuk süt",
+      "frappe tozu",
+      "çilek şurubu",
+      "vanilya şurubu",
+      "buz"
     ],
     "alerjen": [
       "Süt"
