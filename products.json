@@ -1732,12 +1732,12 @@
     "isim": "Strawberry Smoothie",
     "fiyat": 200,
     "resim": "strawberry-smoothie.webp",
-    "aciklama": "Çilekli smoothie.",
-    "kalori": 235,
+    "aciklama": "Gerçek çilek püresi ve kremsi soğuk sütün buzla harmanlandığı, ferah ve meyvemsi lezzet.",
+    "kalori": 187,
     "icerik": [
-      "Süt",
-      "Çilek Püresi",
-      "Buz"
+      "Soğuk süt",
+      "çilek püresi",
+      "buz"
     ],
     "alerjen": [
       "Süt"
