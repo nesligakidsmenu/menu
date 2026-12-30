@@ -1967,12 +1967,14 @@
     "isim": "Mango & Vanilla Milkshake",
     "fiyat": 210,
     "resim": "mango-vanilla-milkshake.webp",
-    "aciklama": "Mango ve vanilya aromasıyla hazırlanan hafif ve tropikal lezzet.",
-    "kalori": 435,
+    "aciklama": "Tropikal mango püresi ve kadifemsi vanilya notalarının soğuk sütle harmanlandığı yumuşak lezzet.",
+    "kalori": 402,
     "icerik": [
-      "Tam yağlı süt",
+      "Soğuk süt",
+      "frappe tozu",
       "mango püresi",
-      "vanilya şurubu"
+      "vanilya şurubu",
+      "buz"
     ],
     "alerjen": [
       "Süt"
