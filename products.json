@@ -1137,20 +1137,20 @@
     "isim": "Karışık Turşu",
     "fiyat": 75,
     "resim": "karisik-tursu.webp",
-    "aciklama": "Havuç, salatalık, lahana ve biber gibi turşuluk sebzelerden oluşan, ekşi ve lezzetli karışık turşu. Orta boy kasede servis edilir.",
+    "aciklama": "Yemeklerin yanına ferahlık ve çıtır lezzet katan, geleneksel usulde hazırlanmış karışık sebze turşusu.",
     "kalori": 25,
     "icerik": [
-      "Karışık turşuluk sebzeler (salatalık",
-      "havuç",
+      "Mevsim sebzeleri (salatalık",
       "lahana",
-      "yeşil ve kırmızı biber",
-      "karnabahar)",
+      "havuç",
+      "biber)",
       "su",
-      "sirke",
-      "tuz."
+      "üzüm sirkesi",
+      "kaya tuzu",
+      "sarımsak"
     ],
     "alerjen": [
-      "sirke içerir."
+      "Alerjen içermez"
     ],
     "kafein": false,
     "vejetaryen": true,
