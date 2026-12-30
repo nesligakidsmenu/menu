@@ -1943,11 +1943,13 @@
     "isim": "Mango Milkshake",
     "fiyat": 200,
     "resim": "mango-milkshake.webp",
-    "aciklama": "Yoğun mango püresiyle hazırlanan serinletici ve kremsi milkshake.",
-    "kalori": 420,
+    "aciklama": "Egzotik mango püresi ve kremsi sütün buzla buluştuğu tropikal, ferah ve yumuşak içimli lezzet.",
+    "kalori": 347,
     "icerik": [
-      "Tam yağlı süt",
-      "mango püresi"
+      "Soğuk süt",
+      "frappe tozu",
+      "mango püresi",
+      "buz"
     ],
     "alerjen": [
       "Süt"
