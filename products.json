@@ -3249,14 +3249,14 @@
     "order": 155,
     "anaKategori": "sicak-icecekler",
     "altKategori": "sicak",
-    "isim": "Caramel Hot Milk",
+    "isim": "Karamelli Sıcak Süt",
     "fiyat": 120,
-    "resim": "caramel-hot-milk.webp",
-    "aciklama": "Karamel aromalı sıcak süt.",
-    "kalori": 190,
+    "resim": "karamelli-sicak-sut.webp",
+    "aciklama": "İpeksi sıcak süt ile tatlı karamel notalarının birleştiği yumuşak içimli sıcak mola.",
+    "kalori": 159,
     "icerik": [
-      "Süt",
-      "Karamel sosu"
+      "Sıcak süt",
+      "karamel şurubu"
     ],
     "alerjen": [
       "Süt"
