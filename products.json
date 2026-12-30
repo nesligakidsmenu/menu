@@ -3576,12 +3576,19 @@
     "isim": "Bitki Çayı",
     "fiyat": 140,
     "resim": "bitki-cayi.webp",
-    "aciklama": "Bitki çayı çeşitleri (Adaçayı / Kuşburnu / Yeşil Çay / Ihlamur) French press ile servis edilir.",
+    "aciklama": "Özenle seçilmiş doğal bitki ve çiçek harmanlarının French Press'te demlenerek sunulduğu rahatlatıcı bitki çayı çeşitleri. (Adaçayı / Kuşburnu / Yeşil Çay / Ihlamur) French press ile servis edilir.",
     "kalori": 5,
     "icerik": [
-      "Bitki Çayı"
+      "Kurutulmuş bitki ve çiçek karışımı (ıhlamur",
+      "adaçayı",
+      "papatya",
+      "nane-limon",
+      "kış çayı vb.)",
+      "su"
     ],
-    "alerjen": [],
+    "alerjen": [
+      "Alerjen içermez."
+    ],
     "kafein": false,
     "vejetaryen": true,
     "onerilen": false,
