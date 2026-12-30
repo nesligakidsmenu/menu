@@ -3507,12 +3507,15 @@
     "isim": "Siyah Çay (Bardak)",
     "fiyat": 50,
     "resim": "siyah-cay-bardak.webp",
-    "aciklama": "Demleme siyah çay.",
+    "aciklama": "Karadeniz'in seçkin çay yapraklarından gün boyu taze demlenen, tavşan kanı geleneksel ince belli bardak çay.",
     "kalori": 2,
     "icerik": [
-      "Siyah Çay"
+      "Siyah çay yaprağı",
+      "su"
     ],
-    "alerjen": [],
+    "alerjen": [
+      "Alerjen içermez"
+    ],
     "kafein": true,
     "vejetaryen": true,
     "onerilen": false,
