@@ -1432,18 +1432,21 @@
     "isim": "Mango Bunny",
     "fiyat": 150,
     "resim": "mango-bunny.webp",
-    "aciklama": "Mango püresinin doğal meyve lezzetiyle hazırlanan ferahlatıcı çocuk içeceği.",
-    "kalori": 250,
+    "aciklama": "Kafeinsiz; tropikal mango püresi ve kremsi sütün bulut gibi krem şantiyle buluştuğu ferahlatıcı çocuk içeceği.",
+    "kalori": 210,
     "icerik": [
-      "Tam yağlı süt",
-      "mango püresi"
+      "Soğuk süt",
+      "mango püresi",
+      "krem şanti",
+      "buz"
     ],
     "alerjen": [
       "Süt"
     ],
     "kafein": false,
     "vejetaryen": true,
-    "onerilen": false
+    "onerilen": false,
+    "aktif": true
   },
   {
     "id": "5a27f11e-ac51-485c-8cc2-ab7490c18e5e",
