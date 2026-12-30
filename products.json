@@ -3199,15 +3199,20 @@
     "isim": "Mini Köfte",
     "fiyat": 270,
     "resim": "mini-kofte.webp",
-    "aciklama": "Çocuklara özel köfte menüsü. Pilav ve patates kızartması ile servis edilir.",
+    "aciklama": "Baharatı çocukların damak tadına göre ayarlanmış ızgara dana köfteler; yanında tane tane basmati pirinç pilavı, patates kızartması eşliğinde.",
     "kalori": 610,
     "icerik": [
-      "Köfte",
-      "Patates",
-      "Pilav"
+      "Dana kıyma",
+      "ekmek içi (buğday unu)",
+      "soğan",
+      "maydanoz",
+      "basmati pirinç",
+      "patates",
+      "bitkisel yağ",
+      "tuz"
     ],
     "alerjen": [
-      "Gluten"
+      "Gluten (Buğday)"
     ],
     "kafein": false,
     "vejetaryen": false,
