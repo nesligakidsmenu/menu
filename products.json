@@ -1480,18 +1480,21 @@
     "isim": "Toffee Tiger",
     "fiyat": 160,
     "resim": "toffee-tiger.webp",
-    "aciklama": "Karamelin yumuşak aromasıyla hazırlanan tatlı ve dengeli çocuk içeceği.",
-    "kalori": 265,
+    "aciklama": "Kafeinsiz; altın rengi karamel aroması ve kremsi sütün krem şanti ve karamel sosla buluştuğu tatlı çocuk favorisi.",
+    "kalori": 235,
     "icerik": [
-      "Tam yağlı süt",
-      "karamel sosu"
+      "Soğuk süt",
+      "karamel sos",
+      "krem şanti",
+      "buz"
     ],
     "alerjen": [
       "Süt"
     ],
     "kafein": false,
     "vejetaryen": true,
-    "onerilen": false
+    "onerilen": false,
+    "aktif": true
   },
   {
     "id": "13ea686b-d359-41ed-b76d-22d617b94433",
