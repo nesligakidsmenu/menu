@@ -2822,16 +2822,23 @@
     "isim": "Çıtır Tavuk",
     "fiyat": 345,
     "resim": "citir-tavuk.webp",
-    "aciklama": "Patates kızartması ile servis edilen çıtır tavuk.",
-    "kalori": 720,
+    "aciklama": "Özel baharatlı çıtır kaplamasıyla dışı altın sarısı, içi yumuşacık tavuk dilimleri; yanında patates kızartması ve özel sos eşliğinde.",
+    "kalori": 680,
     "icerik": [
-      "Tavuk",
-      "Pane Harcı",
-      "Patates",
-      "Soslar"
+      "• Tavuk göğsü",
+      "buğday unu",
+      "mısır gevreği/galeta unu",
+      "yumurta",
+      "süt",
+      "patates",
+      "bitkisel kızartma yağı",
+      "tuz",
+      "baharatlar"
     ],
     "alerjen": [
-      "Gluten"
+      "Gluten (Buğday)",
+      "Yumurta",
+      "Süt"
     ],
     "kafein": false,
     "vejetaryen": false,
