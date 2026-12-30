@@ -1456,18 +1456,21 @@
     "isim": "Cotton Cloud",
     "fiyat": 150,
     "resim": "cotton-cloud.webp",
-    "aciklama": "Vanilya aromasıyla hazırlanan yumuşak, hafif ve bulut gibi içimli çocuk içeceği.\nYaklaşık Kalori",
-    "kalori": 245,
+    "aciklama": "Kafeinsiz; zarif vanilya aroması ve kremsi sütün pamuk gibi krem şantiyle taçlandırıldığı yumuşak içimli lezzet.",
+    "kalori": 215,
     "icerik": [
-      "Tam yağlı süt",
-      "vanilya şurubu"
+      "Soğuk süt",
+      "vanilya şurubu",
+      "krem şanti",
+      "buz"
     ],
     "alerjen": [
       "Süt"
     ],
     "kafein": false,
     "vejetaryen": true,
-    "onerilen": false
+    "onerilen": false,
+    "aktif": true
   },
   {
     "id": "fcc9866f-92b8-49f8-8985-46ef3ede7ec5",
