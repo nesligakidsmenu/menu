@@ -1554,19 +1554,22 @@
     "isim": "Magic Mango",
     "fiyat": 170,
     "resim": "magic-mango.webp",
-    "aciklama": "Mango püresi ve beyaz çikolatanın tropikal uyumuyla hazırlanan eğlenceli çocuk içeceği.",
-    "kalori": 285,
+    "aciklama": "Kafeinsiz; egzotik mango püresi ve kremsi beyaz çikolatanın krem şantiyle taçlandırıldığı neşeli tropikal lezzet.",
+    "kalori": 260,
     "icerik": [
-      "Tam yağlı süt",
+      "Soğuk süt",
+      "beyaz çikolata sosu",
       "mango püresi",
-      "beyaz çikolata sosu"
+      "krem şanti",
+      "buz"
     ],
     "alerjen": [
       "Süt"
     ],
     "kafein": false,
     "vejetaryen": true,
-    "onerilen": false
+    "onerilen": false,
+    "aktif": true
   },
   {
     "id": "a59d35e3-1610-475b-9d9b-edc7ff9f29eb",
