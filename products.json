@@ -1692,11 +1692,11 @@
     "isim": "Affogato",
     "fiyat": 210,
     "resim": "affogato.webp",
-    "aciklama": "2 top vanilyalı dondurma ve 1 shot taze espresso ile hazırlanan İtalyan klasiği.",
-    "kalori": 202,
+    "aciklama": "İki top soğuk vanilyalı dondurma üzerine dökülen sıcak taze espressonun kontrast uyumu.",
+    "kalori": 185,
     "icerik": [
       "Vanilyalı dondurma",
-      "espresso kahve"
+      "espresso"
     ],
     "alerjen": [
       "süt"
