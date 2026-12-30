@@ -1992,13 +1992,13 @@
     "isim": "Strawberry Milkshake",
     "fiyat": 200,
     "resim": "strawberry-milkshake.webp",
-    "aciklama": "Çilek aromalı yoğun kıvamlı milkshake.",
-    "kalori": 420,
+    "aciklama": "Ferah çilek aroması ve kremsi sütün buzla bütünleştiği tatlı ve serinletici klasik favori.",
+    "kalori": 335,
     "icerik": [
-      "Süt",
-      "Frappe Powder",
-      "Çilek Şurubu",
-      "Buz"
+      "Soğuk süt",
+      "frappe tozu",
+      "çilek şurubu",
+      "buz"
     ],
     "alerjen": [
       "Süt"
