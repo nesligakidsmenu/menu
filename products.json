@@ -2041,17 +2041,17 @@
     "isim": "Hazelnut Milkshake",
     "fiyat": 230,
     "resim": "hazelnut-milkshake.webp",
-    "aciklama": "Fındık şurubunun yoğun aroması ve sütün kremsi dokusuyla hazırlanan, bol krem şantili ve soğuk milkshake.",
-    "kalori": 465,
+    "aciklama": "Kavrulmuş fındık aroması ve kremsi soğuk sütün buzla harmanlandığı yoğun aromatik lezzet.",
+    "kalori": 352,
     "icerik": [
-      "Frappe Power",
-      "tam yağlı süt",
-      "Monin Roasted Hazelnut şurubu",
-      "krem şanti ve buz."
+      "Soğuk süt",
+      "frappe tozu",
+      "kavrulmuş fındık şurubu",
+      "buz"
     ],
     "alerjen": [
       "Süt",
-      "fındık. Eser miktarda gluten içerebilir."
+      "Sert kabuklu meyveler (Fındık)"
     ],
     "kafein": false,
     "vejetaryen": true,
