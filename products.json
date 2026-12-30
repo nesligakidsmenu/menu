@@ -2703,13 +2703,21 @@
     "isim": "Günün Kıymalı Yemeği",
     "fiyat": 290,
     "resim": "images/gunun-kiymali-yemegi.webp",
-    "aciklama": "Günün kıymalı yemeği.",
-    "kalori": 610,
+    "aciklama": "Özenle kavrulmuş dana kıyma ve mevsim sebzelerinin geleneksel ev yemeği lezzetiyle buluştuğu günlük sıcak tabak.",
+    "kalori": 420,
     "icerik": [
-      "Kıyma",
-      "Yan Ürünler"
+      "Dana kıyma",
+      "mevsim sebzeleri",
+      "domates/biber salçası",
+      "soğan",
+      "bitkisel yağ/tereyağı",
+      "su",
+      "tuz",
+      "baharatlar"
     ],
-    "alerjen": [],
+    "alerjen": [
+      "Süt"
+    ],
     "kafein": false,
     "vejetaryen": false,
     "onerilen": false,
