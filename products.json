@@ -2425,13 +2425,13 @@
     "isim": "Vanilla Milkshake",
     "fiyat": 200,
     "resim": "vanilla-milkshake.webp",
-    "aciklama": "Vanilya aromalı milkshake.",
-    "kalori": 425,
+    "aciklama": "Zarif vanilya aroması ve kremsi soğuk sütün buzla harmanlandığı sade ve kadifemsi klasik.",
+    "kalori": 352,
     "icerik": [
-      "Süt",
-      "Frappe Powder",
-      "Vanilya Şurubu",
-      "Buz"
+      "Soğuk süt",
+      "frappe tozu",
+      "vanilya şurubu",
+      "buz"
     ],
     "alerjen": [
       "Süt"
