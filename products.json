@@ -3123,22 +3123,20 @@
     "isim": "Çikolatalı Mozaik Pasta",
     "fiyat": 270,
     "resim": "cikolatali-mozaik-pasta.webp",
-    "aciklama": "Ev yapımı çikolata kaplı bol cevizli mozaik pasta. 1 top vanilyalı dondurma ile servis edilir.",
-    "kalori": 510,
+    "aciklama": "Kakaolu krema ile harmanlanmış çıtır bisküvi parçalarının dilimlenmiş nostaljik ve yoğun lezzeti.",
+    "kalori": 430,
     "icerik": [
-      "Bisküvi",
-      "Çikolata",
-      "Tereyağı",
-      "Süt",
-      "Yumurta",
-      "Şeker",
-      "Kakao",
-      "Vanilya",
-      "ceviz"
+      "Buğday unu",
+      "tereyağı",
+      "süt",
+      "şeker",
+      "kakao",
+      "bitter çikolata"
     ],
     "alerjen": [
-      "Gluten",
-      "Süt"
+      "Gluten (Buğday)",
+      "Süt",
+      "Soya"
     ],
     "kafein": false,
     "vejetaryen": true,
