@@ -2886,13 +2886,25 @@
     "isim": "Izgara Köfte",
     "fiyat": 380,
     "resim": "izgara-kofte.webp",
-    "aciklama": "Izgara köfte, tereyağlı pilav, patates kızartması",
-    "kalori": 780,
+    "aciklama": "Özel baharatlarla yoğrulup ızgarada tam kıvamında pişirilen el yapımı dana köfteler; yanında tane tane basmati pirinç pilavı, çıtır patates kızartması eşliğinde.",
+    "kalori": 860,
     "icerik": [
-      "Köfte",
-      "Pilav"
+      "Dana kıyma",
+      "ekmek içi (buğday unu)",
+      "soğan",
+      "sarımsak",
+      "maydanoz",
+      "basmati pirinç",
+      "tereyağı",
+      "patates",
+      "bitkisel yağ",
+      "tuz",
+      "kimyon",
+      "karabiber"
     ],
-    "alerjen": [],
+    "alerjen": [
+      "Gluten (Buğday)"
+    ],
     "kafein": false,
     "vejetaryen": false,
     "onerilen": true,
