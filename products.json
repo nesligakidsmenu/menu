@@ -3465,12 +3465,14 @@
     "isim": "Su (500 ml)",
     "fiyat": 30,
     "resim": "su-500-ml.webp",
-    "aciklama": "500ml içme suyu.",
+    "aciklama": "Doğal kaynak suyu (500 ml cam veya pet şişe).",
     "kalori": 0,
     "icerik": [
-      "Su"
+      "Doğal kaynak suyu"
     ],
-    "alerjen": [],
+    "alerjen": [
+      "Alerjen içermez"
+    ],
     "kafein": false,
     "vejetaryen": true,
     "onerilen": false,
