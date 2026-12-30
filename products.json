@@ -3039,10 +3039,11 @@
     "isim": "Yoğurt (Orta Boy)",
     "fiyat": 60,
     "resim": "yogurt-orta-boy.webp",
-    "aciklama": "Orta boy yoğurt.",
+    "aciklama": "Günlük taze sütten mayalanmış, kıvamlı ve ferahlatıcı kase yoğurt.",
     "kalori": 120,
     "icerik": [
-      "Yoğurt"
+      "Pastörize inek sütü",
+      "yoğurt mayası"
     ],
     "alerjen": [
       "Süt"
