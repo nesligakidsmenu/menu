@@ -2853,16 +2853,25 @@
     "isim": "Atıştırma Tabağı",
     "fiyat": 385,
     "resim": "atistirma-tabagi.webp",
-    "aciklama": "Karışık sıcak atıştırmalık tabağı.",
-    "kalori": 760,
+    "aciklama": "çıtır tavuk parçaları, altın sarısı patates kızartması, çıtır soğan halkaları ve nuggetların özel soslarla buluştuğu sıcak seçki.",
+    "kalori": 640,
     "icerik": [
-      "Patates",
-      "Çıtır Tavuk",
-      "Nugget",
-      "Soğan Halkası"
+      "Tavuk göğsü",
+      "tavuk nugget",
+      "soğan halkası",
+      "patates",
+      "buğday unu",
+      "mısır gevreği/galeta unu",
+      "yumurta",
+      "süt",
+      "bitkisel kızartma yağı",
+      "tuz",
+      "baharatlar"
     ],
     "alerjen": [
-      "Gluten"
+      "Gluten (Buğday)",
+      "Yumurta",
+      "Süt"
     ],
     "kafein": false,
     "vejetaryen": false,
