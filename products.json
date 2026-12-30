@@ -2980,20 +2980,21 @@
     "isim": "Cheesecake",
     "fiyat": 300,
     "resim": "cheesecake.webp",
-    "aciklama": "Kremamsı cheesecake.",
-    "kalori": 520,
+    "aciklama": "Çıtır bisküvi tabanı üzerinde ipeksi labne kreması ve ferah meyve sosuyla dengelenmiş klasik tatlı.",
+    "kalori": 410,
     "icerik": [
-      "Labne",
-      "Bisküvi",
-      "Krema",
-      "Vanilya",
-      "Şeker",
-      "Tereyağı",
-      "Yumurta"
+      "Krem peynir",
+      "süt kreması",
+      "buğday unu",
+      "tereyağı",
+      "şeker",
+      "yumurta",
+      "meyve sosu"
     ],
     "alerjen": [
+      "Gluten (Buğday)",
       "Süt",
-      "Gluten"
+      "Yumurta"
     ],
     "kafein": false,
     "vejetaryen": true,
