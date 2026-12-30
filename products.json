@@ -2449,17 +2449,19 @@
     "isim": "Oreo Milkshake",
     "fiyat": 230,
     "resim": "oreo-milkshake.webp",
-    "aciklama": "Oreo parçacıklı milkshake.",
-    "kalori": 490,
+    "aciklama": "Çıtır Oreo bisküvi parçacıkları ve kremsi soğuk sütün buzla harmanlandığı yoğun ve eğlenceli lezzet.",
+    "kalori": 452,
     "icerik": [
-      "Süt",
-      "Frappe Powder",
-      "Oreo Bisküvi",
-      "Buz"
+      "Soğuk süt",
+      "frappe tozu",
+      "kakaolu kremalı bisküvi (Oreo)",
+      "çikolata sosu",
+      "buz"
     ],
     "alerjen": [
       "Süt",
-      "Gluten"
+      "Gluten (Buğday)",
+      "Soya"
     ],
     "kafein": false,
     "vejetaryen": true,
