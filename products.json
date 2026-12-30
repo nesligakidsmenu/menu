@@ -442,18 +442,18 @@
     "order": 20,
     "anaKategori": "sicak-icecekler",
     "altKategori": "sicak",
-    "isim": "Hazelnut Hot Milk",
+    "isim": "Fındıklı Sıcak Süt",
     "fiyat": 120,
-    "resim": "hazelnut-hot-milk.webp",
-    "aciklama": "Sıcak sütün yumuşak dokusu, kavrulmuş fındığın zengin aromasıyla buluşuyor.",
-    "kalori": 250,
+    "resim": "findikli-sicak-sut.webp",
+    "aciklama": "Buharla ısıtılmış taze sütün kavrulmuş fındık aromasıyla zenginleştiği sıcak ve besleyici içecek.",
+    "kalori": 171,
     "icerik": [
-      "Tam yağlı süt",
-      "Monin kavrulmuş fındık şurubu"
+      "Sıcak süt",
+      "kavrulmuş fındık şurubu"
     ],
     "alerjen": [
-      "loktoz",
-      "fındık"
+      "Süt",
+      "Sert kabuklu meyveler (Fındık)"
     ],
     "kafein": false,
     "vejetaryen": true,
