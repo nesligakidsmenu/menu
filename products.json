@@ -2918,12 +2918,17 @@
     "isim": "Patates Kızartması",
     "fiyat": 150,
     "resim": "patates-kizartmasi.webp",
-    "aciklama": "Çıtır patates kızartması.",
-    "kalori": 430,
+    "aciklama": "ışı altın sarısı çıtır, içi yumuşacık kızartılmış ince kesim patatesler; özel baharat dokunuşuyla.",
+    "kalori": 460,
     "icerik": [
-      "Patates"
+      "Patates",
+      "bitkisel kızartma yağı",
+      "tuz",
+      "baharat karışımı"
     ],
-    "alerjen": [],
+    "alerjen": [
+      "Alerjen içermez."
+    ],
     "kafein": false,
     "vejetaryen": true,
     "onerilen": false,
