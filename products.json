@@ -1384,18 +1384,21 @@
     "isim": "Pink Panda",
     "fiyat": 150,
     "resim": "pink-panda.webp",
-    "aciklama": "Çilek püresinin meyvemsi lezzetiyle hazırlanan, çocukların favorisi olmaya aday özel içecek.",
-    "kalori": 250,
+    "aciklama": "Kafeinsiz; çilek püresi ve kremsi sütün yumuşacık krem şantiyle taçlandırıldığı, minik misafirlerimize özel pembe lezzet.",
+    "kalori": 215,
     "icerik": [
-      "Tam yağlı süt",
-      "çilek püresi"
+      "Soğuk süt",
+      "çilek püresi",
+      "krem şanti",
+      "buz"
     ],
     "alerjen": [
       "Süt"
     ],
     "kafein": false,
     "vejetaryen": true,
-    "onerilen": false
+    "onerilen": false,
+    "aktif": true
   },
   {
     "id": "697eb8f0-60c3-48e3-9d44-05590947e7f7",
