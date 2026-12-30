@@ -2260,12 +2260,14 @@
     "isim": "White Chocolate & Vanilla Milkshake",
     "fiyat": 230,
     "resim": "white-chocolate-vanilla-milkshake.webp",
-    "aciklama": "Beyaz çikolata ve vanilyanın kusursuz uyumuyla hazırlanan, yumuşak içimli ve kremsi milkshake.",
-    "kalori": 460,
+    "aciklama": "Beyaz çikolata ve zarif vanilya notalarının kremsi soğuk sütle bütünleştiği ipeksi serinlik.",
+    "kalori": 447,
     "icerik": [
-      "Tam yağlı süt",
+      "Soğuk süt",
+      "frappe tozu",
       "beyaz çikolata sosu",
-      "vanilya şurubu"
+      "vanilya şurubu",
+      "buz"
     ],
     "alerjen": [
       "Süt"
