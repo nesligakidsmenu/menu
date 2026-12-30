@@ -3529,12 +3529,15 @@
     "isim": "Siyah Çay (Fincan)",
     "fiyat": 75,
     "resim": "siyah-cay-fincan.webp",
-    "aciklama": "Fincanda servis edilen siyah çay.",
-    "kalori": 2,
+    "aciklama": "Uzun süren keyifli sohbetler için büyük fincanda servis edilen, taze demlenmiş klasik Karadeniz siyah çayı.",
+    "kalori": 3,
     "icerik": [
-      "Siyah Çay"
+      "Siyah çay yaprağı",
+      "su"
     ],
-    "alerjen": [],
+    "alerjen": [
+      "Alerjen içermez"
+    ],
     "kafein": true,
     "vejetaryen": true,
     "onerilen": false,
