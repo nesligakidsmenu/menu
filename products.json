@@ -2810,14 +2810,16 @@
     "isim": "Makarna",
     "fiyat": 160,
     "resim": "makarna.webp",
-    "aciklama": "Tereyağlı sade makarna.",
-    "kalori": 390,
+    "aciklama": "Tam kıvamında haşlanmış, çocukların ve büyüklerin favorisi sıcak günlük makarna.",
+    "kalori": 380,
     "icerik": [
-      "Makarna",
-      "Tereyağı"
+      "Makarna (durum buğdayı irmiği",
+      "su)",
+      "tereyağı/bitkisel yağ",
+      "tuz"
     ],
     "alerjen": [
-      "Gluten",
+      "Gluten (Buğday)",
       "Süt"
     ],
     "kafein": false,
