@@ -309,13 +309,13 @@
     "order": 14,
     "anaKategori": "sicak-icecekler",
     "altKategori": "sicak",
-    "isim": "Strawberry Hot Milk",
+    "isim": "Çilekli Sıcak Süt",
     "fiyat": 120,
-    "resim": "strawberry-hot-milk.webp",
-    "aciklama": "Sıcak sütün yumuşak dokusu, çileğin tatlı ve meyvemsi aromasıyla buluşuyor.",
-    "kalori": 250,
+    "resim": "cilekli-sicak-sut.webp",
+    "aciklama": "Buharla ısıtılmış ipeksi sütün tatlı çilek aromasıyla buluştuğu yumuşak ve keyifli içecek.",
+    "kalori": 159,
     "icerik": [
-      "Tam yağlı süt",
+      "Sıcak süt",
       "çilek şurubu"
     ],
     "alerjen": [
