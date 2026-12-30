@@ -1315,25 +1315,20 @@
     "isim": "San Sebastian Cheesecake",
     "fiyat": 350,
     "resim": "san-sebastian-cheesecake.webp",
-    "aciklama": "Karamelize yüzeyi ve yoğun kremamsı dokusuyla San Sebastian Cheesecake.",
-    "kalori": 354,
+    "aciklama": "Karamelize dış yüzeyi ve akışkan, kremsi iç dokusuyla meşhur yanık Bask cheesecake lezzeti.",
+    "kalori": 460,
     "icerik": [
-      "Labne peyniri",
+      "Taze krem peynir",
       "süt kreması",
-      "yoğurt kültürü",
       "yumurta",
       "şeker",
-      "buğday unu ve vanilya aroması."
+      "buğday unu",
+      "vanilya"
     ],
     "alerjen": [
-      "Süt ve süt ürünleri",
-      "yumurta",
-      "soya. Eser miktarda gluten",
-      "ceviz",
-      "badem",
-      "yer fıstığı",
-      "susam",
-      "Antep fıstığı ve fındık içerebilir."
+      "Süt",
+      "Yumurta",
+      "Gluten (Buğday)"
     ],
     "kafein": false,
     "vejetaryen": true,
