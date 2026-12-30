@@ -3371,11 +3371,14 @@
     "aciklama": "Taze limon, soda ve tuzun dengesiyle hazırlanan klasik ve ferahlatıcı içecek.",
     "kalori": 15,
     "icerik": [
-      "Soda",
-      "limon",
-      "tuz"
+      "Doğal mineralli su",
+      "taze sıkılmış limon suyu",
+      "kaya tuzu",
+      "buz"
     ],
-    "alerjen": [],
+    "alerjen": [
+      "Alerjen içermez"
+    ],
     "kafein": false,
     "vejetaryen": true,
     "onerilen": false,
