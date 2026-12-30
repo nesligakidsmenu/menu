@@ -1850,12 +1850,13 @@
     "isim": "White Chocolate & Mango Smoothie",
     "fiyat": 230,
     "resim": "white-chocolate-mango-smoothie.webp",
-    "aciklama": "Beyaz çikolata ile mangonun tropikal uyumunu sunan yumuşak içimli smoothie.",
-    "kalori": 415,
+    "aciklama": "Beyaz çikolatanın kremsi dokusu ve egzotik mango püresinin soğuk sütle harmanlandığı ferah keyif.",
+    "kalori": 272,
     "icerik": [
-      "Tam yağlı süt",
+      "Soğuk süt",
       "beyaz çikolata sosu",
-      "mango püresi"
+      "mango püresi",
+      "buz"
     ],
     "alerjen": [
       "Süt"
