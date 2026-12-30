@@ -3069,16 +3069,19 @@
     "isim": "Sucuklu Kaşarlı Gözleme",
     "fiyat": 250,
     "resim": "sucuklu-kasarli-gozleme.webp",
-    "aciklama": "Sucuk ve kaşarlı gözleme.",
-    "kalori": 690,
+    "aciklama": "Sacda pişirilmiş incecik yufka arasında lezzetli dana sucuk dilimleri ve uzayan kaşar peyniri uyumu.",
+    "kalori": 545,
     "icerik": [
-      "Sucuk",
-      "Kaşar",
-      "Yufka"
+      "Yufka (buğday unu",
+      "su",
+      "tuz)",
+      "dana sucuk",
+      "kaşar peyniri",
+      "ayçiçek yağı"
     ],
     "alerjen": [
-      "Süt",
-      "Gluten"
+      "Gluten (Buğday)",
+      "Süt"
     ],
     "kafein": false,
     "vejetaryen": false,
