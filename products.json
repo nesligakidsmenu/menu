@@ -3234,15 +3234,17 @@
     "isim": "Mini Tost",
     "fiyat": 220,
     "resim": "mini-tost.webp",
-    "aciklama": "Çocuklara özel kaşarlı tost menüsü.",
-    "kalori": 480,
+    "aciklama": "Tost ekmeği arasında bolca eritilmiş taze kaşar peyniriyle hazırlanan, minik misafirlerimize özel sıcak ve çıtır lezzet.",
+    "kalori": 280,
     "icerik": [
-      "Kaşar Peyniri",
-      "Tost Ekmeği"
+      "Tost ekmeği (buğday unu",
+      "maya)",
+      "kaşar peyniri",
+      "bitkisel margarin"
     ],
     "alerjen": [
-      "Süt",
-      "Gluten"
+      "Gluten (Buğday)",
+      "Süt"
     ],
     "kafein": false,
     "vejetaryen": true,
