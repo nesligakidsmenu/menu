@@ -1033,7 +1033,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "Chocolate & Hazelnut Milkshake",
-    "fiyat": 240,
+    "fiyat": 290,
     "resim": "chocolate-hazelnut-milkshake.webp",
     "aciklama": "Zengin çikolata sosu ve kavrulmuş fındık aromasının kremsi sütle buluştuğu yoğun ve buzlu keyif.",
     "kalori": 442,
@@ -1042,7 +1042,7 @@
       "frappe tozu",
       "çikolata sosu",
       "kavrulmuş fındık şurubu",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
       "Süt",
