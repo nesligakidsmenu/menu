@@ -937,14 +937,14 @@
     "anaKategori": "kahveler",
     "altKategori": "sutlu",
     "isim": "Caffè Mocha",
-    "fiyat": 190,
+    "fiyat": 250,
     "resim": "caff-mocha.webp",
     "aciklama": "Yoğun çikolata sosu, taze espresso ve kadifemsi sütün birleştiği sıcak ve çikolata tutkunlarına özel klasik.",
     "kalori": 225,
     "icerik": [
       "Espresso",
       "buharla ısıtılmış süt",
-      "çikolata sosu"
+      "çikolata sosu\nPorsiyon: 330cc"
     ],
     "alerjen": [
       "SÜT"
