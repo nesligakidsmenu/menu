@@ -3453,7 +3453,7 @@
     "alerjen": [
       "Alerjen içermez"
     ],
-    "kafein": true,
+    "kafein": false,
     "vejetaryen": true,
     "onerilen": false,
     "aktif": true
