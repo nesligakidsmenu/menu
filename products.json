@@ -134,7 +134,7 @@
       "Espresso",
       "soğuk süt",
       "soğuk süt köpüğü",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
       "SÜT"
@@ -142,7 +142,7 @@
     "kafein": true,
     "vejetaryen": true,
     "onerilen": false,
-    "aktif": false
+    "aktif": true
   },
   {
     "id": 80,
