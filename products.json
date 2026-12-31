@@ -1939,7 +1939,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "Chocolate & Vanilla Milkshake",
-    "fiyat": 240,
+    "fiyat": 285,
     "resim": "chocolate-vanilla-milkshake.webp",
     "aciklama": "Yoğun çikolata sosu ve zarif vanilya notalarının kremsi sütle bütünleştiği yumuşak içimli soğuk lezzet.",
     "kalori": 447,
@@ -1948,10 +1948,10 @@
       "frappe tozu",
       "çikolata sosu",
       "vanilya şurubu",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
