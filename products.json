@@ -861,7 +861,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "frappe",
     "isim": "Mocha Frappe",
-    "fiyat": 220,
+    "fiyat": 275,
     "resim": "mocha-frappe.webp",
     "aciklama": "Yoğun çikolata sosu, taze espresso ve buz kristallerinin kremsi frappe kıvamında buluşması.",
     "kalori": 347,
@@ -870,7 +870,7 @@
       "soğuk süt",
       "espresso",
       "çikolata sosu",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
       "SÜT"
