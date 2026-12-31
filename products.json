@@ -2866,7 +2866,7 @@
     "anaKategori": "yiyecekler",
     "altKategori": "atistirmaliklar",
     "isim": "Nesliga Paylaşım Tabağı",
-    "fiyat": 485,
+    "fiyat": 620,
     "resim": "nesliga-paylasim-tabagi.webp",
     "aciklama": "İki kişilik doyurucu porsiyonda; çıtır tavuk parçaları, altın sarısı patates kızartması, çıtır soğan halkaları ve nuggetların özel soslarla buluştuğu zengin paylaşım şöleni.",
     "kalori": 1180,
@@ -2881,7 +2881,9 @@
       "süt",
       "bitkisel kızartma yağı",
       "tuz",
-      "baharatlar"
+      "baharatlar / Porsiyon: 2 kişilik; 300 g çıtır tavuk",
+      "350 g patates kızartması",
+      "6 adet nugget ve 6 adet soğan halkası."
     ],
     "alerjen": [
       "Gluten (Buğday)",
