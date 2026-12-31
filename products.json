@@ -2254,7 +2254,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "White Chocolate & Mango Milkshake",
-    "fiyat": 230,
+    "fiyat": 290,
     "resim": "white-chocolate-mango-milkshake.webp",
     "aciklama": "Beyaz çikolatanın yumuşak tatlılığı ile egzotik mango püresinin birleştiği tropikal ve kremsi lezzet.",
     "kalori": 427,
@@ -2263,10 +2263,10 @@
       "frappe tozu",
       "beyaz çikolata sosu",
       "mango püresi",
-      "buz"
+      "buz / Porsiyon: 400cc"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
