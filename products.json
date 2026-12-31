@@ -1796,7 +1796,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "smoothie",
     "isim": "Strawberry & Mango Smoothie",
-    "fiyat": 210,
+    "fiyat": 270,
     "resim": "strawberry-mango-smoothie.webp",
     "aciklama": "Tatlı çilek ve egzotik mango püresinin kremsi soğuk sütle buluştuğu tropikal uyum.",
     "kalori": 195,
@@ -1804,10 +1804,10 @@
       "Soğuk süt",
       "çilek püresi",
       "mango püresi",
-      "buz"
+      "buz / Porsiyon: 400cc"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
