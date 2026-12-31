@@ -299,7 +299,7 @@
       "Süt",
       "Sert kabuklu meyveler (Fındık)"
     ],
-    "kafein": true,
+    "kafein": false,
     "vejetaryen": true,
     "onerilen": false,
     "aktif": true
