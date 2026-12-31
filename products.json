@@ -53,17 +53,17 @@
     "anaKategori": "sicak-icecekler",
     "altKategori": "sicak",
     "isim": "Salep",
-    "fiyat": 180,
+    "fiyat": 225,
     "resim": "salep.webp",
     "aciklama": "Sıcak sütle özenle hazırlanan, mis kokulu tarçın dokunuşuyla taçlandırılmış kadifemsi geleneksel kış klasiği.",
     "kalori": 236,
     "icerik": [
       "Sıcak süt",
       "salepli içecek tozu",
-      "tarçın"
+      "tarçın / Porsiyon: 250cc"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
