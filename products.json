@@ -193,14 +193,14 @@
     "anaKategori": "kahveler",
     "altKategori": "soguk",
     "isim": "Iced Latte",
-    "fiyat": 180,
+    "fiyat": 230,
     "resim": "iced-latte.webp",
     "aciklama": "Buz küpleriyle soğutulmuş kremsi süt ve taze çekilmiş espressonun ferahlatıcı uyumu.",
     "kalori": 141,
     "icerik": [
       "Espresso",
       "soğuk süt",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
       "SÜT"
