@@ -76,16 +76,16 @@
     "anaKategori": "sicak-icecekler",
     "altKategori": "sicak",
     "isim": "Sıcak Çikolata",
-    "fiyat": 190,
+    "fiyat": 235,
     "resim": "sicak-cikolata.webp",
     "aciklama": "Yoğun kakao ve çikolata lezzetinin sıcak sütle bütünleştiği, soğuk günlere eşlik eden ipeksi klasik.",
     "kalori": 221,
     "icerik": [
       "Sıcak süt",
-      "sıcak çikolata tozu"
+      "sıcak çikolata tozu / Porsiyon: 330cc"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
