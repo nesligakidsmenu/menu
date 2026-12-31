@@ -1773,17 +1773,17 @@
     "anaKategori": "soguk-special",
     "altKategori": "smoothie",
     "isim": "Strawberry Smoothie",
-    "fiyat": 200,
+    "fiyat": 255,
     "resim": "strawberry-smoothie.webp",
     "aciklama": "Gerçek çilek püresi ve kremsi soğuk sütün buzla harmanlandığı, ferah ve meyvemsi lezzet.",
     "kalori": 187,
     "icerik": [
       "Soğuk süt",
       "çilek püresi",
-      "buz"
+      "buz / Porsiyon: 400cc"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
