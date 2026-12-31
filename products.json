@@ -719,14 +719,14 @@
     "anaKategori": "kahveler",
     "altKategori": "sutlu",
     "isim": "Strawberry Latte",
-    "fiyat": 180,
+    "fiyat": 240,
     "resim": "strawberry-latte.webp",
     "aciklama": "Kremsi sıcak süt ve espressonun meyvemsi çilek notalarıyla harmanlandığı tatlı ve farklı bir deneyim.",
     "kalori": 152,
     "icerik": [
       "Espresso",
       "buharla ısıtılmış süt",
-      "çilek şurubu"
+      "çilek şurubu\nPorsiyon: 330cc"
     ],
     "alerjen": [
       "SÜT"
@@ -734,7 +734,7 @@
     "kafein": true,
     "vejetaryen": true,
     "onerilen": false,
-    "aktif": false
+    "aktif": true
   },
   {
     "id": "2114879c-a075-4cc6-ae1e-a52574cbda6e",
