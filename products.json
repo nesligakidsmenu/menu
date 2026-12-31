@@ -673,14 +673,14 @@
     "anaKategori": "kahveler",
     "altKategori": "sutlu",
     "isim": "Caramel Latte",
-    "fiyat": 180,
+    "fiyat": 240,
     "resim": "caramel-latte.webp",
     "aciklama": "Kremsi sıcak sütün ve yoğun espressonun tatlı karamel aromasıyla buluştuğu yumuşak içimli klasik.",
     "kalori": 152,
     "icerik": [
       "Espresso",
       "buharla ısıtılmış süt",
-      "karamel şurubu"
+      "karamel şurubu\nPorsiyon: 330cc"
     ],
     "alerjen": [
       "SÜT"
