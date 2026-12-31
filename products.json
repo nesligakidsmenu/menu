@@ -1852,7 +1852,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "frozen",
     "isim": "Strawberry & Vanilla Frozen",
-    "fiyat": 210,
+    "fiyat": 270,
     "resim": "strawberry-vanilla-frozen.webp",
     "aciklama": "Taze çilek püresi ve zarif vanilya notalarının buzla harmanlandığı yumuşak ve ferah lezzet.",
     "kalori": 125,
@@ -1860,7 +1860,7 @@
       "Çilek püresi",
       "vanilya şurubu",
       "su",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
       "Alerjen içermez."
