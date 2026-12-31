@@ -1395,7 +1395,7 @@
     "anaKategori": "yiyecekler",
     "altKategori": "atistirmaliklar",
     "isim": "Nesliga Burger Menü",
-    "fiyat": 390,
+    "fiyat": 480,
     "resim": "nesliga-burger-menu.webp",
     "aciklama": "Özel yapım sulu dana burger köftesi, eritilmiş cheddar peyniri, imza burger sosu, çıtır patates kızartması ve seçeceğiniz soğuk gazlı içecekle tam doyurucu menü.",
     "kalori": 1030,
@@ -1416,7 +1416,8 @@
       "patates",
       "bitkisel kızartma yağı",
       "tuz",
-      "gazlı içecek"
+      "gazlı içecek /Porsiyon: 1 adet burger (90gr çiğ dana köfte)",
+      "150 gr patates kızartması ve 1 adet içecek."
     ],
     "alerjen": [
       "Gluten (Buğday)",
