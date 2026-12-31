@@ -3368,13 +3368,13 @@
     "anaKategori": "soguk-icecekler",
     "altKategori": "soda",
     "isim": "Sade Soda",
-    "fiyat": 50,
+    "fiyat": 65,
     "resim": "sade-soda.webp",
     "aciklama": "Doğal mineralli yapısıyla yemek ve kahve yanına eşlik eden ferahlatıcı maden suyu.",
     "kalori": 0,
     "icerik": [
-      "• Doğal mineralli su",
-      "karbondioksit"
+      "Doğal mineralli su",
+      "karbondioksit  / Porsiyon: 200cc"
     ],
     "alerjen": [
       "Alerjen içermez"
