@@ -2573,7 +2573,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "frappe",
     "isim": "Caramel Frappe",
-    "fiyat": 210,
+    "fiyat": 270,
     "resim": "caramel-frappe.webp",
     "aciklama": "Tatlı karamel notaları ve taze espressonun buzla harmanlandığı yumuşak içimli soğuk klasik.",
     "kalori": 322,
@@ -2582,7 +2582,7 @@
       "soğuk süt",
       "espresso",
       "karamel şurubu",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
       "SÜT"
