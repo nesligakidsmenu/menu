@@ -1820,17 +1820,17 @@
     "anaKategori": "soguk-special",
     "altKategori": "smoothie",
     "isim": "Mango Smoothie",
-    "fiyat": 200,
+    "fiyat": 255,
     "resim": "mango-smoothie.webp",
     "aciklama": "Egzotik mango püresi ve soğuk sütün buzla bütünleştiği, yoğun aromalı tropikal ferahlık.",
     "kalori": 177,
     "icerik": [
       "Soğuk süt",
       "mango püresi",
-      "buz"
+      "buz / Porsiyon: 400cc"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
