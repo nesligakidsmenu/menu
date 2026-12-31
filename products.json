@@ -1843,7 +1843,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "smoothie",
     "isim": "Mango & Vanilla Smoothie",
-    "fiyat": 210,
+    "fiyat": 270,
     "resim": "mango-vanilla-smoothie.webp",
     "aciklama": "Tropikal mango püresi ve zarif vanilya aromasının kremsi sütle harmanlandığı yumuşak içimli lezzet.",
     "kalori": 245,
@@ -1851,10 +1851,10 @@
       "Soğuk süt",
       "mango püresi",
       "vanilya şurubu",
-      "buz"
+      "buz / Porsiyon: 400cc"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
