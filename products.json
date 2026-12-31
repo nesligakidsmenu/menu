@@ -467,14 +467,14 @@
     "anaKategori": "kahveler",
     "altKategori": "espresso-bazli",
     "isim": "Vanilla Americano",
-    "fiyat": 170,
+    "fiyat": 220,
     "resim": "vanilla-americano.webp",
     "aciklama": "Yumuşak içimli sıcak Americano ile zarif vanilya aromasının dengeli buluşması.",
     "kalori": 60,
     "icerik": [
       "Kavrulmuş kahve çekirdeği",
       "su",
-      "vanilya şurubu."
+      "vanilya şurubu.\nPorsiyon: 250cc"
     ],
     "alerjen": [
       "Alerjen içermez."
