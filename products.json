@@ -2382,14 +2382,14 @@
     "anaKategori": "soguk-special",
     "altKategori": "frozen",
     "isim": "Mango Frozen",
-    "fiyat": 200,
+    "fiyat": 255,
     "resim": "mango-frozen.webp",
     "aciklama": "Egzotik mango püresi ve ince kırılmış buzun birleştiği yoğun aromalı tropikal ferahlık.",
     "kalori": 65,
     "icerik": [
       "Mango püresi",
       "su",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
       "Alerjen içermez."
