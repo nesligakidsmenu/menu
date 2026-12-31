@@ -2180,7 +2180,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "Caramel & Vanilla Milkshake",
-    "fiyat": 220,
+    "fiyat": 275,
     "resim": "caramel-vanilla-milkshake.webp",
     "aciklama": "Karamel ve vanilya notalarının kremsi soğuk sütle harmanlandığı kadifemsi ve tatlı lezzet.",
     "kalori": 407,
@@ -2189,10 +2189,10 @@
       "frappe tozu",
       "karamel sos",
       "vanilya şurubu",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
