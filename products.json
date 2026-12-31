@@ -1703,16 +1703,16 @@
     "anaKategori": "tatlilar",
     "altKategori": "pastalar",
     "isim": "Affogato",
-    "fiyat": 210,
+    "fiyat": 250,
     "resim": "affogato.webp",
     "aciklama": "İki top soğuk vanilyalı dondurma üzerine dökülen sıcak taze espressonun kontrast uyumu.",
-    "kalori": 185,
+    "kalori": 184,
     "icerik": [
       "Vanilyalı dondurma",
-      "espresso"
+      "espresso / Porsiyon: 50 g dondurma + 30 ml espresso"
     ],
     "alerjen": [
-      "süt"
+      "SÜT"
     ],
     "kafein": true,
     "vejetaryen": true,
