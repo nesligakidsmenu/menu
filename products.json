@@ -3439,7 +3439,7 @@
     "anaKategori": "soguk-icecekler",
     "altKategori": "mesrubat",
     "isim": "Meşrubat",
-    "fiyat": 90,
+    "fiyat": 110,
     "resim": "mesrubat.webp",
     "aciklama": "Soğuk servis edilen sevilen gazlı içecek ve soğuk çay çeşitleri. (Pepsi, Yedigün, 7Up, Ice Tea çeşitleri)",
     "kalori": 140,
@@ -3448,7 +3448,7 @@
       "şeker/tatlandırıcı",
       "karbondioksit",
       "aroma vericiler",
-      "asitlik düzenleyici"
+      "asitlik düzenleyici / Porsiyon: 330cc"
     ],
     "alerjen": [
       "Alerjen içermez"
