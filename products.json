@@ -3026,13 +3026,16 @@
     "isim": "Kaşarlı Tost",
     "fiyat": 210,
     "resim": "kasarli-tost.webp",
-    "aciklama": "Tost ekmeği arasında bolca eritilmiş taze kaşar peyniriyle hazırlanan, sıcak ve çıtır klasik lezzet.",
+    "aciklama": "Tost ekmeği arasında bolca eritilmiş taze kaşar peyniriyle hazırlanan, sıcak ve çıtır klasik lezzet. Yanında salatalık ve domates ile servis edilir",
     "kalori": 410,
     "icerik": [
       "Tost ekmeği (buğday unu",
       "maya)",
       "kaşar peyniri",
-      "bitkisel margarin"
+      "bitkisel margarin / Porsiyon: 1 adet tost (2 dilim tost ekmeği",
+      "yaklaşık 100 g)",
+      "60 g kaşar peyniri",
+      "yanında 30 g salatalık ve 30 g domates."
     ],
     "alerjen": [
       "Gluten (Buğday)",
