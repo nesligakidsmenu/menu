@@ -3390,7 +3390,7 @@
     "anaKategori": "soguk-icecekler",
     "altKategori": "meyveli-soda",
     "isim": "Meyveli Soda",
-    "fiyat": 75,
+    "fiyat": 90,
     "resim": "meyveli-soda.webp",
     "aciklama": "Yeşil Elma, Karadut & Frenk Üzümü, Tuzlu Erik, Limon, Greyfurt & Yaban Mersini, Mandalina",
     "kalori": 45,
@@ -3399,7 +3399,7 @@
       "şeker",
       "karbondioksit",
       "meyve aroması",
-      "asitlik düzenleyici (sitrik asit)"
+      "asitlik düzenleyici (sitrik asit) / Porsiyon: 200cc"
     ],
     "alerjen": [
       "Alerjen içermez"
