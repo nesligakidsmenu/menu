@@ -1732,7 +1732,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "frappe",
     "isim": "White Chocolate Frappe",
-    "fiyat": 220,
+    "fiyat": 275,
     "resim": "white-chocolate-frappe.webp",
     "aciklama": "Beyaz çikolatanın kadifemsi tatlılığı ve taze espressonun buzla buluştuğu kremsi serinlik.",
     "kalori": 348,
@@ -1741,7 +1741,7 @@
       "soğuk süt",
       "espresso",
       "beyaz çikolata sosu",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
       "SÜT"
