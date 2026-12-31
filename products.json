@@ -1757,7 +1757,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "frappe",
     "isim": "White Chocolate & Caramel Frappe",
-    "fiyat": 250,
+    "fiyat": 295,
     "resim": "white-chocolate-caramel-frappe.webp",
     "aciklama": "Beyaz çikolata ve altın rengi karamel sosun buzlu frappe dokusuyla buluştuğu zengin imza lezzet.",
     "kalori": 395,
@@ -1767,7 +1767,7 @@
       "espresso",
       "beyaz çikolata sosu",
       "karamel sos",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
       "SÜT"
