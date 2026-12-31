@@ -886,7 +886,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "frappe",
     "isim": "Hazelnut Frappe",
-    "fiyat": 230,
+    "fiyat": 280,
     "resim": "hazelnut-frappe.webp",
     "aciklama": "Kavrulmuş fındık aroması ve taze espressonun buzla bütünleştiği ferah ve kremsi lezzet.",
     "kalori": 338,
@@ -895,7 +895,7 @@
       "soğuk süt",
       "espresso",
       "kavrulmuş fındık şurubu",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
       "SÜT",
