@@ -558,14 +558,14 @@
     "anaKategori": "kahveler",
     "altKategori": "espresso-bazli",
     "isim": "Vanilla Filter Coffee",
-    "fiyat": 160,
+    "fiyat": 210,
     "resim": "vanilla-filter-coffee.webp",
     "aciklama": "Klasik filtre kahve deneyimine vanilyanın sıcak ve hafif dokunuşunu katan aromatik seçenek.",
     "kalori": 56,
     "icerik": [
       "Öğütülmüş kahve çekirdeği",
       "su",
-      "vanilya şurubu"
+      "vanilya şurubu\nPorsiyon: 330cc"
     ],
     "alerjen": [
       "Alerjen içermez."
