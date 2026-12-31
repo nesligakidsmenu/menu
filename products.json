@@ -513,13 +513,13 @@
     "anaKategori": "kahveler",
     "altKategori": "espresso-bazli",
     "isim": "Filter Coffee",
-    "fiyat": 140,
+    "fiyat": 190,
     "resim": "filter-coffee.webp",
     "aciklama": "Özenle seçilmiş çekirdeklerin ideal sıcaklıkta demlenmesiyle hazırlanan, berrak ve yumuşak içimli klasik lezzet.",
     "kalori": 5,
     "icerik": [
       "Öğütülmüş kahve çekirdeği",
-      "su"
+      "su\nPorsiyon: 330cc"
     ],
     "alerjen": [
       "Alerjen içermez."
