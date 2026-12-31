@@ -418,13 +418,13 @@
     "anaKategori": "sicak-icecekler",
     "altKategori": "sicak",
     "isim": "Fındıklı Sıcak Süt",
-    "fiyat": 120,
+    "fiyat": 130,
     "resim": "findikli-sicak-sut.webp",
     "aciklama": "Buharla ısıtılmış taze sütün kavrulmuş fındık aromasıyla zenginleştiği sıcak ve besleyici içecek.",
     "kalori": 171,
     "icerik": [
       "Sıcak süt",
-      "kavrulmuş fındık şurubu"
+      "kavrulmuş fındık şurubu / Porsiyon: 330cc"
     ],
     "alerjen": [
       "Süt",
