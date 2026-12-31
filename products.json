@@ -3535,10 +3535,10 @@
     "isim": "Su (Bardak)",
     "fiyat": 25,
     "resim": "su-bardak.webp",
-    "aciklama": "Tek kullanımlık kapalı ambalajında doğal kaynak suyu (200 ml).",
+    "aciklama": "Tek kullanımlık kapalı ambalajında doğal kaynak suyu (200 cc)",
     "kalori": 0,
     "icerik": [
-      "Doğal kaynak suyu"
+      "Doğal kaynak suyu / Porsiyon: 200cc"
     ],
     "alerjen": [
       "Alerjen içermez"
