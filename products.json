@@ -2106,7 +2106,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "Strawberry & Vanilla Milkshake",
-    "fiyat": 210,
+    "fiyat": 270,
     "resim": "strawberry-vanilla-milkshake.webp",
     "aciklama": "Ferah çilek ve zarif vanilya aromalarının kremsi sütle buluştuğu tatlı ve serinletici uyum.",
     "kalori": 400,
@@ -2115,10 +2115,10 @@
       "frappe tozu",
       "çilek şurubu",
       "vanilya şurubu",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
