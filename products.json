@@ -3117,7 +3117,7 @@
     "anaKategori": "tatlilar",
     "altKategori": "pastalar",
     "isim": "Cheesecake",
-    "fiyat": 300,
+    "fiyat": 360,
     "resim": "cheesecake.webp",
     "aciklama": "Çıtır bisküvi tabanı üzerinde ipeksi labne kreması ve ferah meyve sosuyla dengelenmiş klasik tatlı.",
     "kalori": 410,
@@ -3128,7 +3128,7 @@
       "tereyağı",
       "şeker",
       "yumurta",
-      "meyve sosu"
+      "meyve sosu / Porsiyon: 140gr"
     ],
     "alerjen": [
       "Gluten (Buğday)",
