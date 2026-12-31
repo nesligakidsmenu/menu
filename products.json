@@ -837,7 +837,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "frappe",
     "isim": "Frappe",
-    "fiyat": 200,
+    "fiyat": 245,
     "resim": "frappe.webp",
     "aciklama": "Buz, kremsi süt ve özel frappe dokusuyla harmanlanmış klasik soğuk kahve keyfi.",
     "kalori": 275,
@@ -845,7 +845,7 @@
       "Frappe tozu",
       "soğuk süt",
       "espresso",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
       "SÜT"
