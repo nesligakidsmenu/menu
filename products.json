@@ -3415,7 +3415,7 @@
     "anaKategori": "soguk-icecekler",
     "altKategori": "soda",
     "isim": "Churchill",
-    "fiyat": 90,
+    "fiyat": 110,
     "resim": "churchill.webp",
     "aciklama": "Taze limon, soda ve tuzun dengesiyle hazırlanan klasik ve ferahlatıcı içecek.",
     "kalori": 15,
@@ -3423,7 +3423,7 @@
       "Doğal mineralli su",
       "taze sıkılmış limon suyu",
       "kaya tuzu",
-      "buz"
+      "buz / Porsiyon: 200cc"
     ],
     "alerjen": [
       "Alerjen içermez"
