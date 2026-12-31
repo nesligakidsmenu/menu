@@ -1989,16 +1989,16 @@
     "anaKategori": "sicak-icecekler",
     "altKategori": "sicak",
     "isim": "Karamelli Sıcak Süt",
-    "fiyat": 120,
+    "fiyat": 130,
     "resim": "karamelli-sicak-sut.webp",
     "aciklama": "İpeksi sıcak süt ile tatlı karamel notalarının birleştiği yumuşak içimli sıcak mola.",
     "kalori": 159,
     "icerik": [
       "Sıcak süt",
-      "karamel şurubu"
+      "karamel şurubu / Porsiyon: 330cc"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
