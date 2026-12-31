@@ -2229,7 +2229,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "White Chocolate & Strawberry Milkshake",
-    "fiyat": 230,
+    "fiyat": 290,
     "resim": "white-chocolate-strawberry-milkshake.webp",
     "aciklama": "Beyaz çikolatanın kremsi dokusu ile ferah çilek aromasının soğuk sütte buluştuğu özel imza lezzet.",
     "kalori": 420,
@@ -2238,10 +2238,10 @@
       "frappe tozu",
       "beyaz çikolata sosu",
       "çilek şurubu",
-      "buz"
+      "buz / Porsiyon: 400cc"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
