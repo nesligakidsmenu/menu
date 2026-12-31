@@ -2131,7 +2131,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "Hazelnut Milkshake",
-    "fiyat": 230,
+    "fiyat": 255,
     "resim": "hazelnut-milkshake.webp",
     "aciklama": "Kavrulmuş fındık aroması ve kremsi soğuk sütün buzla harmanlandığı yoğun aromatik lezzet.",
     "kalori": 352,
@@ -2139,7 +2139,7 @@
       "Soğuk süt",
       "frappe tozu",
       "kavrulmuş fındık şurubu",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
       "Süt",
