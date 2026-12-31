@@ -2429,7 +2429,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "frozen",
     "isim": "White Chocolate & Vanilla Frozen",
-    "fiyat": 230,
+    "fiyat": 285,
     "resim": "white-chocolate-vanilla-frozen.webp",
     "aciklama": "Beyaz çikolatanın kremsi tatlılığı ile zarif vanilya notalarının buzla harmanlandığı özel imza lezzet.",
     "kalori": 185,
@@ -2437,7 +2437,7 @@
       "Beyaz çikolata sosu",
       "vanilya şurubu",
       "su",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
       "SÜT"
