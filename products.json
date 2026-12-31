@@ -1706,7 +1706,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "frappe",
     "isim": "Chocolate & Caramel Frappe",
-    "fiyat": 230,
+    "fiyat": 290,
     "resim": "chocolate-caramel-frappe.webp",
     "aciklama": "Çikolata ve karamel soslarının taze espresso ve buzla harmanlandığı yoğun ve doyurucu soğuk lezzet.",
     "kalori": 385,
@@ -1716,7 +1716,7 @@
       "espresso",
       "çikolata sosu",
       "karamel sos",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
       "SÜT"
