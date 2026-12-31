@@ -1783,14 +1783,14 @@
     "anaKategori": "soguk-special",
     "altKategori": "frozen",
     "isim": "Strawberry Frozen",
-    "fiyat": 200,
+    "fiyat": 255,
     "resim": "strawberry-frozen.webp",
     "aciklama": "Gerçek çilek püresi ve ince kırılmış buzun harmanlandığı, ferahlatıcı ve meyvemsi yaz klasiği.",
     "kalori": 75,
     "icerik": [
       "Çilek püresi",
       "su",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
       "Alerjen içermez"
