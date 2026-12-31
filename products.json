@@ -1204,7 +1204,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "frappe",
     "isim": "Chocolate & Hazelnut Frappe",
-    "fiyat": 250,
+    "fiyat": 295,
     "resim": "chocolate-hazelnut-frappe.webp",
     "aciklama": "Zengin çikolata sosu ve kavrulmuş fındık notalarının buzlu frappe dokusuyla taçlandığı özel lezzet.",
     "kalori": 390,
@@ -1214,7 +1214,7 @@
       "espresso",
       "çikolata sosu",
       "kavrulmuş fındık şurubu",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
       "SÜT",
