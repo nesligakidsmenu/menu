@@ -216,7 +216,7 @@
     "anaKategori": "kahveler",
     "altKategori": "soguk",
     "isim": "Iced Hazelnut Latte",
-    "fiyat": 210,
+    "fiyat": 250,
     "resim": "iced-hazelnut-latte.webp",
     "aciklama": "Kavrulmuş fındık aroması, soğuk süt ve taze espressonun buzla buluştuğu ferah lezzet.",
     "kalori": 204,
@@ -224,7 +224,7 @@
       "Espresso",
       "soğuk süt",
       "kavrulmuş fındık şurubu",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
       "SÜT",
