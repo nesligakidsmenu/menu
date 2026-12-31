@@ -284,17 +284,17 @@
     "anaKategori": "sicak-icecekler",
     "altKategori": "sicak",
     "isim": "Çilekli Beyaz Sıcak Çikolata",
-    "fiyat": 220,
+    "fiyat": 270,
     "resim": "cilekli-beyaz-sicak-cikolata.webp",
     "aciklama": "Kremsi beyaz çikolatanın ferah çilek notaları ve sıcak sütle harmanlandığı tatlı ve özel kış lezzeti.",
     "kalori": 251,
     "icerik": [
       "Sıcak süt",
       "beyaz çikolata sosu",
-      "çilek şurubu"
+      "çilek şurubu / Porsiyon: 330cc"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
