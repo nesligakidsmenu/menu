@@ -2375,7 +2375,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "White Chocolate & Vanilla Milkshake",
-    "fiyat": 230,
+    "fiyat": 290,
     "resim": "white-chocolate-vanilla-milkshake.webp",
     "aciklama": "Beyaz çikolata ve zarif vanilya notalarının kremsi soğuk sütle bütünleştiği ipeksi serinlik.",
     "kalori": 447,
@@ -2384,10 +2384,10 @@
       "frappe tozu",
       "beyaz çikolata sosu",
       "vanilya şurubu",
-      "buz"
+      "buz / Porsiyon: 400cc"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
