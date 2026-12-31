@@ -2082,7 +2082,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "Strawberry Milkshake",
-    "fiyat": 200,
+    "fiyat": 255,
     "resim": "strawberry-milkshake.webp",
     "aciklama": "Ferah çilek aroması ve kremsi sütün buzla bütünleştiği tatlı ve serinletici klasik favori.",
     "kalori": 335,
@@ -2090,10 +2090,10 @@
       "Soğuk süt",
       "frappe tozu",
       "çilek şurubu",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
