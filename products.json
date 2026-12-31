@@ -377,13 +377,13 @@
     "anaKategori": "kahveler",
     "altKategori": "espresso-bazli",
     "isim": "Double Espresso",
-    "fiyat": 175,
+    "fiyat": 190,
     "resim": "double-espresso.webp",
     "aciklama": "Daha güçlü ve uzun süreli bir kahve deneyimi arayanlar için çift shot yoğun espresso.",
     "kalori": 10,
     "icerik": [
       "Kavrulmuş kahve çekirdeği",
-      "su."
+      "su.\nPorsiyon: 80cc"
     ],
     "alerjen": [
       "Alerjen içermez."
