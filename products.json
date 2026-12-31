@@ -1057,7 +1057,7 @@
     "anaKategori": "kahveler",
     "altKategori": "soguk",
     "isim": "Iced Caramel Latte",
-    "fiyat": 190,
+    "fiyat": 250,
     "resim": "iced-caramel-latte.webp",
     "aciklama": "Tatlı karamel şurubu, soğuk süt ve taze çekilmiş espressonun buz küpleriyle serinleten buluşması.",
     "kalori": 188,
@@ -1065,7 +1065,7 @@
       "Espresso",
       "soğuk süt",
       "karamel şurubu",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
       "SÜT"
