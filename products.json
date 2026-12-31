@@ -2057,7 +2057,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "Mango & Vanilla Milkshake",
-    "fiyat": 210,
+    "fiyat": 270,
     "resim": "mango-vanilla-milkshake.webp",
     "aciklama": "Tropikal mango püresi ve kadifemsi vanilya notalarının soğuk sütle harmanlandığı yumuşak lezzet.",
     "kalori": 402,
@@ -2066,10 +2066,10 @@
       "frappe tozu",
       "mango püresi",
       "vanilya şurubu",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
