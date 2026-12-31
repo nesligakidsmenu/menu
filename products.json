@@ -1806,7 +1806,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "frozen",
     "isim": "Strawberry & Mango Frozen",
-    "fiyat": 210,
+    "fiyat": 270,
     "resim": "strawberry-mango-frozen.webp",
     "aciklama": "Tatlı çilek ve egzotik mango püresinin buz kristalleriyle buluştuğu tropikal serinlik.",
     "kalori": 80,
@@ -1814,7 +1814,7 @@
       "Çilek püresi",
       "mango püresi",
       "su",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
       "Alerjen içermez"
