@@ -696,14 +696,14 @@
     "anaKategori": "kahveler",
     "altKategori": "sutlu",
     "isim": "Vanilla Latte",
-    "fiyat": 180,
+    "fiyat": 240,
     "resim": "images/vanilla-latte.webp",
     "aciklama": "Kadifemsi sıcak süt ve espressonun zarif vanilya dokunuşuyla tatlandırılmış hafif ve ferah hali.",
     "kalori": 168,
     "icerik": [
       "Espresso",
       "buharla ısıtılmış süt",
-      "vanilya şurubu"
+      "vanilya şurubu\nPorsiyon: 330cc"
     ],
     "alerjen": [
       "SÜT"
