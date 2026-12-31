@@ -513,7 +513,7 @@
     "anaKategori": "kahveler",
     "altKategori": "soguk",
     "isim": "Iced Vanilla Latte",
-    "fiyat": 190,
+    "fiyat": 250,
     "resim": "iced-vanilla-latte.webp",
     "aciklama": "Zarif vanilya notaları, soğuk süt ve yoğun espressonun buzlu ve yumuşak içimli uyumu.",
     "kalori": 209,
@@ -521,7 +521,7 @@
       "Espresso",
       "soğuk süt",
       "vanilya şurubu",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
       "SÜT"
