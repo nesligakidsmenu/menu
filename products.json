@@ -104,13 +104,13 @@
     "anaKategori": "kahveler",
     "altKategori": "soguk",
     "isim": "Iced Filter Coffee",
-    "fiyat": 190,
+    "fiyat": 200,
     "resim": "",
     "aciklama": "Özenle demlenip soğutulmuş taze filtre kahvenin buz küpleriyle sunulan sade ve ferah hali.",
     "kalori": 5,
     "icerik": [
       "Soğutulmuş filtre kahve",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
       "Alerjen içermez."
@@ -118,7 +118,7 @@
     "kafein": true,
     "vejetaryen": true,
     "onerilen": false,
-    "aktif": false
+    "aktif": true
   },
   {
     "id": "bb376605-d638-4457-8862-170dddfb8c79",
