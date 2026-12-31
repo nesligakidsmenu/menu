@@ -3464,7 +3464,7 @@
     "anaKategori": "soguk-icecekler",
     "altKategori": "meyve-suyu",
     "isim": "Meyve Suyu",
-    "fiyat": 90,
+    "fiyat": 110,
     "resim": "meyve-suyu.webp",
     "aciklama": "Farklı meyve seçenekleriyle soğuk servis edilen ferahlatıcı ve tatlı meyve suyu çeşitleri.\n(Tropicana meyve suyu çeşitleri. \nKarışık, Vişne, Şeftali)",
     "kalori": 125,
@@ -3472,7 +3472,7 @@
       "Su",
       "meyve püresi/konsantresi",
       "şeker",
-      "asitlik düzenleyici (sitrik asit)"
+      "asitlik düzenleyici (sitrik asit) / Porsiyon: 330cc"
     ],
     "alerjen": [
       "Alerjen içermez."
