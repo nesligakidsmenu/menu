@@ -581,14 +581,14 @@
     "anaKategori": "kahveler",
     "altKategori": "espresso-bazli",
     "isim": "Hazelnut Filter Coffee",
-    "fiyat": 160,
+    "fiyat": 210,
     "resim": "hazelnut-filter-coffee.webp",
     "aciklama": "Taze demlenmiş filtre kahve ile kavrulmuş fındık kokusunun sıcak ve davetkar uyumu.",
     "kalori": 52,
     "icerik": [
       "Öğütülmüş kahve çekirdeği",
       "su",
-      "kavrulmuş fındık şurubu"
+      "kavrulmuş fındık şurubu\nPorsiyon: 330cc"
     ],
     "alerjen": [
       "SERT KABUKLU MEYVELER (FINDIK)"
