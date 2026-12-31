@@ -1129,7 +1129,7 @@
     "anaKategori": "kahveler",
     "altKategori": "soguk",
     "isim": "Iced Hazelnut Mocha",
-    "fiyat": 220,
+    "fiyat": 270,
     "resim": "iced-hazelnut-mocha.webp",
     "aciklama": "Zengin çikolata sosu ve kavrulmuş fındık aromasının soğuk süt ve espressoyla buluştuğu buzlu keyif.",
     "kalori": 276,
@@ -1138,7 +1138,7 @@
       "soğuk süt",
       "çikolata sosu",
       "kavrulmuş fındık şurubu",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
       "SÜT",
