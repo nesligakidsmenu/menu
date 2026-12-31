@@ -355,13 +355,13 @@
     "anaKategori": "kahveler",
     "altKategori": "espresso-bazli",
     "isim": "Espresso",
-    "fiyat": 125,
+    "fiyat": 150,
     "resim": "espresso.webp",
     "aciklama": "Özenle kavrulmuş çekirdeklerden elde edilen, yoğun aromalı ve kadifemsi kremaya sahip klasik İtalyan espressosu.",
     "kalori": 5,
     "icerik": [
       "Kavrulmuş kahve çekirdeği",
-      "su."
+      "su.\nPorsiyon: 80cc"
     ],
     "alerjen": [
       "Alerjen İçermez."
