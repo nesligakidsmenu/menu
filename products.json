@@ -88,7 +88,7 @@
       "soğuk süt",
       "vanilya şurubu",
       "karamel sos",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
       "SÜT"
@@ -96,7 +96,7 @@
     "kafein": true,
     "vejetaryen": true,
     "onerilen": false,
-    "aktif": false
+    "aktif": true
   },
   {
     "id": "4fe85813-2cdf-4490-b8f9-2e70967c4790",
