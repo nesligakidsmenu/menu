@@ -43,9 +43,9 @@
       "SÜT"
     ],
     "kafein": false,
-    "vejetaryen": false,
+    "vejetaryen": true,
     "onerilen": false,
-    "aktif": false
+    "aktif": true
   },
   {
     "id": "f74d3b6e-3b08-43d3-a484-f8a406ce5e83",
