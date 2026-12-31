@@ -2623,7 +2623,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "frappe",
     "isim": "Strawberry Frappe",
-    "fiyat": 210,
+    "fiyat": 270,
     "resim": "strawberry-frappe.webp",
     "aciklama": "Ferah çilek aroması, taze espresso ve kremsi sütün buzla harmanlandığı meyvemsi soğuk kahve keyfi.",
     "kalori": 326,
@@ -2632,7 +2632,7 @@
       "soğuk süt",
       "espresso",
       "çilek püresi",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
       "SÜT"
