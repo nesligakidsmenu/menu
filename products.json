@@ -627,13 +627,13 @@
     "anaKategori": "kahveler",
     "altKategori": "sutlu",
     "isim": "Latte",
-    "fiyat": 170,
+    "fiyat": 220,
     "resim": "latte.webp",
     "aciklama": "Taze çekilmiş espressonun ipeksi sıcak sütle bütünleştiği, yumuşak ve kremsi içimli klasik favori.",
     "kalori": 117,
     "icerik": [
       "Espresso",
-      "buharla ısıtılmış süt"
+      "buharla ısıtılmış süt\nPorsiyon: 330cc"
     ],
     "alerjen": [
       "SÜT"
