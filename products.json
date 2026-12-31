@@ -2478,13 +2478,13 @@
     "anaKategori": "kahveler",
     "altKategori": "geleneksel",
     "isim": "Türk Kahvesi",
-    "fiyat": 125,
+    "fiyat": 150,
     "resim": "turk-kahvesi.webp",
     "aciklama": "İnce öğütülmüş özel çekirdeklerden ağır ateşte pişirilen, bol köpüklü geleneksel Türk kahvesi.",
     "kalori": 7,
     "icerik": [
       "Kavrulmuş ve ince öğütülmüş Türk kahvesi",
-      "su"
+      "su\nPorsiyon: 80cc"
     ],
     "alerjen": [
       "Alerjen içermez."
