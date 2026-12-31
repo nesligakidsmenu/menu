@@ -1009,7 +1009,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "Chocolate Milkshake",
-    "fiyat": 200,
+    "fiyat": 255,
     "resim": "chocolate-milkshake.webp",
     "aciklama": "Yoğun çikolata sosu, kremsi süt ve özel frappe dokusunun buzla harmanlandığı kadifemsi klasik lezzet.",
     "kalori": 387,
@@ -1017,7 +1017,7 @@
       "Soğuk süt",
       "frappe tozu",
       "çikolata sosu",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
       "SÜT"
