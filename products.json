@@ -1008,7 +1008,7 @@
     "anaKategori": "kahveler",
     "altKategori": "sutlu",
     "isim": "Strawberry White Mocha",
-    "fiyat": 220,
+    "fiyat": 280,
     "resim": "strawberry-white-mocha.webp",
     "aciklama": "Beyaz çikolatanın kremsi dokusu ile ferah çilek notalarının espressoda buluştuğu özel aromatik lezzet.",
     "kalori": 262,
@@ -1016,7 +1016,7 @@
       "Espresso",
       "buharla ısıtılmış süt",
       "beyaz çikolata sosu",
-      "çilek şurubu"
+      "çilek şurubu\nPorsiyon: 330cc"
     ],
     "alerjen": [
       "SÜT"
