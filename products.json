@@ -1867,7 +1867,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "smoothie",
     "isim": "White Chocolate & Strawberry Smoothie",
-    "fiyat": 230,
+    "fiyat": 285,
     "resim": "white-chocolate-strawberry-smoothie.webp",
     "aciklama": "Beyaz çikolatanın kadifemsi tatlılığı ile taze çilek püresinin soğuk sütte buluştuğu özel lezzet.",
     "kalori": 282,
@@ -1875,10 +1875,10 @@
       "Soğuk süt",
       "beyaz çikolata sosu",
       "çilek püresi",
-      "buz"
+      "buz / Porsiyon: 400cc"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
