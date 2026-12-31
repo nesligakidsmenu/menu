@@ -2205,7 +2205,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "White Chocolate Milkshake",
-    "fiyat": 220,
+    "fiyat": 275,
     "resim": "white-chocolate-milkshake.webp",
     "aciklama": "Beyaz çikolatanın kadifemsi tatlılığı ile kremsi soğuk sütün buluştuğu zengin ve yumuşak lezzet.",
     "kalori": 392,
@@ -2213,10 +2213,10 @@
       "Soğuk süt",
       "frappe tozu",
       "beyaz çikolata sosu",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
