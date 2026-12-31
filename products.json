@@ -215,16 +215,16 @@
     "anaKategori": "sicak-icecekler",
     "altKategori": "sicak",
     "isim": "Beyaz Sıcak Çikolata",
-    "fiyat": 200,
+    "fiyat": 245,
     "resim": "beyaz-sicak-cikolata.webp",
     "aciklama": "Beyaz çikolatanın kremsi ve vanilyamsı tatlılığının buharla ısıtılmış sıcak sütle buluştuğu yumuşak lezzet.",
     "kalori": 216,
     "icerik": [
       "Sıcak süt",
-      "beyaz çikolata sosu"
+      "beyaz çikolata sosu / Porsiyon: 330cc"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
