@@ -742,7 +742,7 @@
     "anaKategori": "kahveler",
     "altKategori": "sutlu",
     "isim": "Caramel & Hazelnut Latte",
-    "fiyat": 230,
+    "fiyat": 280,
     "resim": "caramel-hazelnut-latte.webp",
     "aciklama": "Kavrulmuş fındık ve karamelin zengin notalarını ipeksi süt ve espressoyla buluşturan özel imza lezzet.",
     "kalori": 215,
@@ -750,7 +750,7 @@
       "Espresso",
       "buharla ısıtılmış süt",
       "kavrulmuş fındık şurubu",
-      "karamel sos"
+      "karamel sos\nPorsiyon: 330cc"
     ],
     "alerjen": [
       "SÜT",
