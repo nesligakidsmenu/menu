@@ -1915,7 +1915,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "smoothie",
     "isim": "White Chocolate & Vanilla Smoothie",
-    "fiyat": 230,
+    "fiyat": 285,
     "resim": "white-chocolate-vanilla-smoothie.webp",
     "aciklama": "Beyaz çikolata ve zarif vanilya notalarının kremsi soğuk sütle bütünleştiği ipeksi ve tatlı lezzet.",
     "kalori": 275,
@@ -1923,10 +1923,10 @@
       "Soğuk süt",
       "beyaz çikolata sosu",
       "vanilya şurubu",
-      "buz"
+      "buz / Porsiyon: 400cc"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
