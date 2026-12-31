@@ -3488,7 +3488,7 @@
     "anaKategori": "soguk-icecekler",
     "altKategori": "ayran",
     "isim": "Ayran",
-    "fiyat": 60,
+    "fiyat": 80,
     "resim": "ayran.webp",
     "aciklama": "Yemeklerin en klasik eşlikçisi, soğuk ve ferahlatıcı geleneksel ev yapımı ayran.",
     "kalori": 95,
@@ -3496,10 +3496,10 @@
       "Yoğurt (pastörize inek sütü",
       "yoğurt mayası)",
       "su",
-      "tuz"
+      "tuz / Porsiyon: 400cc"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
