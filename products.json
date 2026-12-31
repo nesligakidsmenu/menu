@@ -1308,7 +1308,7 @@
     "anaKategori": "tatlilar",
     "altKategori": "pastalar",
     "isim": "Tiramisu",
-    "fiyat": 260,
+    "fiyat": 340,
     "resim": "tiramisu.webp",
     "aciklama": "Espresso ile ıslatılmış yumuşacık kakaolu kek katmanları, kadifemsi mascarpone kreması ve yoğun kakao dokunuşu.",
     "kalori": 390,
@@ -1319,10 +1319,10 @@
       "kakao)",
       "mascarpone/krem peynir",
       "süt kreması",
-      "espresso kahve"
+      "espresso kahve / Porsiyon: 150gr"
     ],
     "alerjen": [
-      "• Gluten (Buğday)",
+      "Gluten (Buğday)",
       "Yumurta",
       "Süt"
     ],
