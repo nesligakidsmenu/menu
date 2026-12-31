@@ -1105,7 +1105,7 @@
     "anaKategori": "kahveler",
     "altKategori": "soguk",
     "isim": "Iced Mocha",
-    "fiyat": 200,
+    "fiyat": 260,
     "resim": "iced-mocha.webp",
     "aciklama": "Yoğun çikolata sosu, soğuk süt ve taze espressonun buzla harmanlandığı serinletici klasik.",
     "kalori": 249,
@@ -1113,7 +1113,7 @@
       "Espresso",
       "soğuk süt",
       "çikolata sosu",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
       "SÜT"
