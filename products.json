@@ -399,13 +399,13 @@
     "anaKategori": "kahveler",
     "altKategori": "espresso-bazli",
     "isim": "Americano",
-    "fiyat": 140,
+    "fiyat": 200,
     "resim": "americano.webp",
     "aciklama": "Sıcak su ile yumuşatılmış çift shot espressonun dengeli ve ferah içimli uyumu.",
     "kalori": 10,
     "icerik": [
       "Kavrulmuş kahve çekirdeği",
-      "su"
+      "su\nPorsiyon: 250cc"
     ],
     "alerjen": [
       "Alerjen içermez."
