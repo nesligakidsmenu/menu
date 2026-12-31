@@ -25,7 +25,13 @@
       "atistirmaliklar",
       "gunluk-lezzetler",
       "ilaveler"
-    ]
+    ],
+    "subCategoryNames": {
+      "atistirmaliklar": "atistirmaliklar"
+    },
+    "subCategoryImages": {
+      "atistirmaliklar": "assets/images/products/alt-kategori-yiyecekler-atistirmaliklar.webp"
+    }
   },
   {
     "id": "soguk-special",
