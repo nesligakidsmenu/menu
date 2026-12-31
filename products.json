@@ -3338,7 +3338,7 @@
     "anaKategori": "tatlilar",
     "altKategori": "donut",
     "isim": "Donut",
-    "fiyat": 100,
+    "fiyat": 140,
     "resim": "donut.webp",
     "aciklama": "Yumuşacık dokusu ve renkli çikolata kaplamasıyla kahve yanına eşlik eden eğlenceli atıştırmalık.",
     "kalori": 290,
@@ -3349,7 +3349,7 @@
       "süt",
       "yumurta",
       "maya",
-      "çikolata kaplama"
+      "çikolata kaplama / Porsiyon: 1 adet (70-80gr)"
     ],
     "alerjen": [
       "Gluten (Buğday)",
