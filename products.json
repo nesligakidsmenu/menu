@@ -2598,7 +2598,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "frappe",
     "isim": "Vanilla Frappe",
-    "fiyat": 210,
+    "fiyat": 270,
     "resim": "vanilla-frappe.webp",
     "aciklama": "Zarif vanilya aroması, soğuk süt ve espressonun buzlu frappe kıvamında birleştiği hafif lezzet.",
     "kalori": 343,
@@ -2607,7 +2607,7 @@
       "soğuk süt",
       "espresso",
       "vanilya şurubu",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
       "SÜT"
