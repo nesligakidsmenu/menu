@@ -3081,17 +3081,17 @@
     "order": 136,
     "anaKategori": "yiyecekler",
     "altKategori": "ilaveler",
-    "isim": "Yoğurt (Orta Boy)",
-    "fiyat": 60,
-    "resim": "yogurt-orta-boy.webp",
+    "isim": "Yoğurt",
+    "fiyat": 75,
+    "resim": "yogurt.webp",
     "aciklama": "Günlük taze sütten mayalanmış, kıvamlı ve ferahlatıcı kase yoğurt.",
     "kalori": 120,
     "icerik": [
       "Pastörize inek sütü",
-      "yoğurt mayası"
+      "yoğurt mayası / Porsiyon: 150 g"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
