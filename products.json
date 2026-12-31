@@ -649,14 +649,14 @@
     "anaKategori": "kahveler",
     "altKategori": "sutlu",
     "isim": "Hazelnut Latte",
-    "fiyat": 180,
+    "fiyat": 240,
     "resim": "hazelnut-latte.webp",
     "aciklama": "İpeksi süt ve espressonun kavrulmuş fındık notalarıyla zenginleştiği sıcak ve aromatik bir lezzet molası.",
     "kalori": 164,
     "icerik": [
       "Espresso",
       "buharla ısıtılmış süt",
-      "kavrulmuş fındık şurubu"
+      "kavrulmuş fındık şurubu\nPorsiyon: 330cc"
     ],
     "alerjen": [
       "SÜT",
