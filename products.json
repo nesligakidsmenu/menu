@@ -2405,7 +2405,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "frozen",
     "isim": "Mango & Vanilla Frozen",
-    "fiyat": 210,
+    "fiyat": 270,
     "resim": "mango-vanilla-frozen.webp",
     "aciklama": "Tropikal mango püresi ile kadifemsi vanilya aromasını buzla buluşturan dengeli ve serinletici lezzet.",
     "kalori": 115,
@@ -2413,7 +2413,7 @@
       "Mango püresi",
       "vanilya şurubu",
       "su",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
       "Alerjen içermez"
