@@ -307,16 +307,16 @@
     "anaKategori": "sicak-icecekler",
     "altKategori": "sicak",
     "isim": "Vanilyalı Sıcak Süt",
-    "fiyat": 120,
+    "fiyat": 130,
     "resim": "vanilyali-sicak-sut.webp",
     "aciklama": "Kadifemsi sıcak sütün zarif vanilya notalarıyla tatlandırıldığı hafif ve rahatlatıcı lezzet.",
     "kalori": 175,
     "icerik": [
       "Sıcak süt",
-      "vanilya şurubu"
+      "vanilya şurubu / Porsiyon: 330cc"
     ],
     "alerjen": [
-      "süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
