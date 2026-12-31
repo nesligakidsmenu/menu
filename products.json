@@ -2033,7 +2033,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "Mango Milkshake",
-    "fiyat": 200,
+    "fiyat": 255,
     "resim": "mango-milkshake.webp",
     "aciklama": "Egzotik mango püresi ve kremsi sütün buzla buluştuğu tropikal, ferah ve yumuşak içimli lezzet.",
     "kalori": 347,
@@ -2041,10 +2041,10 @@
       "Soğuk süt",
       "frappe tozu",
       "mango püresi",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
