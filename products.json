@@ -1680,7 +1680,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "frappe",
     "isim": "Chocolate & Strawberry Frappe",
-    "fiyat": 230,
+    "fiyat": 290,
     "resim": "chocolate-strawberry-frappe.webp",
     "aciklama": "Yoğun çikolata sosu ile ferah çilek notalarının buzlu kahve dokusunda birleştiği tatlı uyum.",
     "kalori": 380,
@@ -1690,7 +1690,7 @@
       "espresso",
       "çikolata sosu",
       "çilek püresi",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
       "SÜT"
