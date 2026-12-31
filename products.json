@@ -421,14 +421,14 @@
     "anaKategori": "kahveler",
     "altKategori": "espresso-bazli",
     "isim": "Caramel Americano",
-    "fiyat": 170,
+    "fiyat": 220,
     "resim": "caramel-americano.webp",
     "aciklama": "Taze çekilmiş çift shot Americano'nun karamel notalarıyla zenginleştirilmiş aromatik yorumu.",
     "kalori": 45,
     "icerik": [
       "Kavrulmuş kahve çekirdeği",
       "su",
-      "karamel şurubu."
+      "karamel şurubu.\nPorsiyon: 250cc"
     ],
     "alerjen": [
       "Alerjen içermez."
