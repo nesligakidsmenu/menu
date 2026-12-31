@@ -158,7 +158,7 @@
       "Espresso",
       "buharla ısıtılmış süt",
       "vanilya şurubu",
-      "karamel sos"
+      "karamel sos\nPorsiyon: 330cc"
     ],
     "alerjen": [
       "SÜT"
@@ -166,7 +166,7 @@
     "kafein": true,
     "vejetaryen": true,
     "onerilen": false,
-    "aktif": false
+    "aktif": true
   },
   {
     "id": "d51488af-7b85-4fb0-834f-e39661a1e3a6",
