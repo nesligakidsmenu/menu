@@ -1155,7 +1155,7 @@
     "anaKategori": "kahveler",
     "altKategori": "soguk",
     "isim": "Iced White Chocolate Mocha",
-    "fiyat": 210,
+    "fiyat": 270,
     "resim": "iced-white-chocolate-mocha.webp",
     "aciklama": "Beyaz çikolatanın kremsi tatlılığı ve yoğun espressonun soğuk süt ve buzla buluştuğu özel lezzet.",
     "kalori": 251,
@@ -1163,7 +1163,7 @@
       "Espresso",
       "soğuk süt",
       "beyaz çikolata sosu",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
       "SÜT"
