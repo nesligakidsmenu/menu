@@ -1964,7 +1964,7 @@
     "anaKategori": "soguk-special",
     "altKategori": "milkshake",
     "isim": "Chocolate & Caramel Milkshake",
-    "fiyat": 240,
+    "fiyat": 290,
     "resim": "chocolate-caramel-milkshake.webp",
     "aciklama": "Çikolata ve altın rengi karamel soslarının kremsi sütle harmanlandığı yoğun ve doyurucu lezzet.",
     "kalori": 452,
@@ -1973,10 +1973,10 @@
       "frappe tozu",
       "çikolata sosu",
       "karamel sos",
-      "buz"
+      "buz\nPorsiyon: 400cc"
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
