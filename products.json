@@ -237,22 +237,22 @@
     "anaKategori": "sicak-icecekler",
     "altKategori": "sicak",
     "isim": "Karamelli Sıcak Çikolata",
-    "fiyat": 265,
+    "fiyat": 260,
     "resim": "",
     "aciklama": "Yoğun sıcak çikolata ve altın rengi karamel notalarının buharla ısıtılmış sütle harmanlandığı tatlı kış lezzeti.",
     "kalori": 256,
     "icerik": [
       "Sıcak süt",
       "sıcak çikolata tozu",
-      "karamel sos"
+      "karamel sos / Porsiyon: 330cc"
     ],
     "alerjen": [
-      "süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
     "onerilen": false,
-    "aktif": false
+    "aktif": true
   },
   {
     "id": "4516c90a-6aed-42db-917f-9cf6944203c2",
