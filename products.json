@@ -3598,7 +3598,7 @@
     "anaKategori": "caylar",
     "altKategori": "meyve-cayi",
     "isim": "Meyve Çayı",
-    "fiyat": 100,
+    "fiyat": 125,
     "resim": "meyve-cayi.webp",
     "aciklama": "Ferahlatıcı meyve aromalarıyla sıcak suda hazırlanan, yumuşak içimli ve tatlı fincan meyve çayı. (Elma / Kuşburnu / Portakal)",
     "kalori": 45,
@@ -3607,7 +3607,7 @@
       "asitlik düzenleyici: sitrik asit",
       "meyve aroması",
       "renklendirici)",
-      "su"
+      "su / Porsiyon: 200cc"
     ],
     "alerjen": [
       "Alerjen içermez."
