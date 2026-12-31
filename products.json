@@ -2011,16 +2011,16 @@
     "anaKategori": "sicak-icecekler",
     "altKategori": "sicak",
     "isim": "Çilekli Sıcak Süt",
-    "fiyat": 120,
+    "fiyat": 130,
     "resim": "cilekli-sicak-sut.webp",
     "aciklama": "Buharla ısıtılmış ipeksi sütün tatlı çilek aromasıyla buluştuğu yumuşak ve keyifli içecek.",
     "kalori": 159,
     "icerik": [
       "Sıcak süt",
-      "çilek şurubu"
+      "çilek şurubu / Porsiyon: 330cc"
     ],
     "alerjen": [
-      "süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
