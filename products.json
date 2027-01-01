@@ -620,30 +620,8 @@
     "aktif": true
   },
   {
-    "id": 6,
-    "order": 28,
-    "anaKategori": "kahveler",
-    "altKategori": "sutlu",
-    "isim": "Latte",
-    "fiyat": 220,
-    "resim": "latte.webp",
-    "aciklama": "Taze çekilmiş espressonun ipeksi sıcak sütle bütünleştiği, yumuşak ve kremsi içimli klasik favori.",
-    "kalori": 117,
-    "icerik": [
-      "Espresso",
-      "buharla ısıtılmış süt\nPorsiyon: 330cc"
-    ],
-    "alerjen": [
-      "SÜT"
-    ],
-    "kafein": true,
-    "vejetaryen": true,
-    "onerilen": false,
-    "aktif": true
-  },
-  {
     "id": "d51488af-7b85-4fb0-834f-e39661a1e3a6",
-    "order": 29,
+    "order": 28,
     "anaKategori": "kahveler",
     "altKategori": "sutlu",
     "isim": "Flat White",
@@ -654,6 +632,28 @@
     "icerik": [
       "Double shot espresso",
       "buharla ısıtılmış süt\nPorsiyon: 250cc"
+    ],
+    "alerjen": [
+      "SÜT"
+    ],
+    "kafein": true,
+    "vejetaryen": true,
+    "onerilen": false,
+    "aktif": true
+  },
+  {
+    "id": 6,
+    "order": 29,
+    "anaKategori": "kahveler",
+    "altKategori": "sutlu",
+    "isim": "Latte",
+    "fiyat": 220,
+    "resim": "latte.webp",
+    "aciklama": "Taze çekilmiş espressonun ipeksi sıcak sütle bütünleştiği, yumuşak ve kremsi içimli klasik favori.",
+    "kalori": 117,
+    "icerik": [
+      "Espresso",
+      "buharla ısıtılmış süt\nPorsiyon: 330cc"
     ],
     "alerjen": [
       "SÜT"
