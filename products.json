@@ -2884,21 +2884,11 @@
     "aciklama": "Minik misafirlerimiz için özel porsiyonda hazırlanan dışı çıtır içi yumuşacık tavuk dilimleri; tane tane basmati pirinç pilavı ve altın sarısı patates kızartması eşliğinde.",
     "kalori": 530,
     "icerik": [
-      "Tavuk göğsü",
-      "buğday unu",
-      "mısır gevreği/galeta unu",
-      "yumurta",
-      "süt",
-      "basmati pirinç",
-      "patates",
-      "bitkisel yağ",
-      "tuz / PORSİYON: 100 g çiğ tavuk göğsü",
-      "150 g pişmiş basmati pilav ve 100 g patates kızartması."
+      "Tavuk göğsü, buğday unu, mısır gevreği/galeta unu, yumurta, süt, basmati pirinç, patates, bitkisel yağ, tuz.",
+      "**Porsiyon**: 100 g çiğ tavuk göğsü, 150 g pişmiş basmati pilav ve 100 g patates kızartması."
     ],
     "alerjen": [
-      "Gluten (Buğday)",
-      "Yumurta",
-      "Süt"
+      "Gluten (Buğday), Yumurta, Süt"
     ],
     "kafein": false,
     "vejetaryen": false,
