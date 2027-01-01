@@ -1526,10 +1526,13 @@
       "Soğuk süt",
       "vanilya şurubu",
       "krem şanti",
-      "buz"
+      "buz / Porsiyon: 250 ml süt",
+      "20 ml vanilya şurubu",
+      "20 g krem şanti",
+      "buz."
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
