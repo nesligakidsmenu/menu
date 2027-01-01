@@ -1066,15 +1066,11 @@
     "aciklama": "Zengin çikolata sosu ve kavrulmuş fındık aromasının soğuk süt ve espressoyla buluştuğu buzlu keyif.",
     "kalori": 276,
     "icerik": [
-      "Espresso",
-      "soğuk süt",
-      "çikolata sosu",
-      "kavrulmuş fındık şurubu",
-      "buz\nPorsiyon: 400cc"
+      "Espresso, soğuk süt, çikolata sosu, kavrulmuş fındık şurubu, buz",
+      "**Porsiyon**: 400ml"
     ],
     "alerjen": [
-      "SÜT",
-      "SERT KABUKLU MEYVELER (FINDIK)"
+      "SÜT, SERT KABUKLU MEYVELER (FINDIK)"
     ],
     "kafein": true,
     "vejetaryen": true,
