@@ -3082,11 +3082,8 @@
     "aciklama": "Soğuk servis edilen sevilen gazlı içecek ve soğuk çay çeşitleri. (Pepsi, Yedigün, 7Up, Ice Tea çeşitleri)",
     "kalori": 140,
     "icerik": [
-      "Su",
-      "şeker/tatlandırıcı",
-      "karbondioksit",
-      "aroma vericiler",
-      "asitlik düzenleyici / Porsiyon: 330cc"
+      "Su, şeker/tatlandırıcı, karbondioksit, aroma vericiler, asitlik düzenleyici.",
+      "**Porsiyon**: 330ml"
     ],
     "alerjen": [
       "Alerjen içermez"
