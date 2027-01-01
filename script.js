@@ -282,6 +282,18 @@ function renderUrunler(alan, liste) {
     `;
 }
 
+
+// Açıklama ve içindekiler alanlarında **metin** biçimini kalın gösterir.
+function menuMetniniBicimlendir(metin) {
+    return String(metin ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;")
+        .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+}
+
 function kartOlustur(u) {
 console.log("kartOlustur çalıştı", u.isim);
     return `
@@ -311,7 +323,7 @@ class="urunResmi"
         <h3>${u.isim}</h3>
 
         <p class="kisaAciklama">
-            ${u.aciklama}
+            ${menuMetniniBicimlendir(u.aciklama)}
         </p>
 
     </div>
@@ -358,7 +370,7 @@ class="urunResmi"
 
                 <h4>İçindekiler</h4>
 
-                <p>${u.icerik.join("\n")}</p>
+                <p>${menuMetniniBicimlendir(u.icerik.join("\n"))}</p>
 
                 ${
                     u.alerjen && u.alerjen.length
