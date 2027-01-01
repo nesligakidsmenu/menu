@@ -2340,16 +2340,11 @@
     "aciklama": "Çıtır Oreo bisküvi parçacıkları ve kremsi soğuk sütün buzla harmanlandığı yoğun ve eğlenceli lezzet.",
     "kalori": 452,
     "icerik": [
-      "Soğuk süt",
-      "frappe tozu",
-      "kakaolu kremalı bisküvi (Oreo)",
-      "çikolata sosu",
-      "buz / Porsiyon: 400cc"
+      "Soğuk süt, frappe tozu, kakaolu kremalı bisküvi (Oreo), çikolata sosu, buz.",
+      "**Porsiyon**: 400ml"
     ],
     "alerjen": [
-      "Süt",
-      "Gluten (Buğday)",
-      "Soya"
+      "Süt, Gluten (Buğday), Soya"
     ],
     "kafein": false,
     "vejetaryen": true,
