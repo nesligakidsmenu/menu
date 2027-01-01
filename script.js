@@ -286,8 +286,8 @@ console.log("kartOlustur çalıştı", u.isim);
    <img
     src="${urunResmi(u.isim)}"
     alt="${u.isim}"
-    onerror="this.src='./assets/images/products/default.webp';"
-    class="urunResmi"
+onerror="this.onerror=null;this.src='./assets/images/logo/gorsel-yok.png';"
+class="urunResmi"
     loading="lazy"
     decoding="async"
     onclick="fotoAc(this.src,this.alt)"
@@ -549,8 +549,8 @@ function aramaSonucKart(u) {
         alt="${u.isim}"
         loading="lazy"
         decoding="async"
-        onerror="this.src='./assets/images/products/default.webp';"
-        style="width:52px;height:52px;object-fit:cover;border-radius:8px;margin-right:12px;flex-shrink:0">
+onerror="this.onerror=null;this.src='./assets/images/logo/gorsel-yok.png';"
+style="width:52px;height:52px;object-fit:cover;border-radius:8px;margin-right:12px;flex-shrink:0">
 
     <div class="categoryInfo">
         <div class="categoryTitle">${u.isim}</div>
@@ -567,8 +567,8 @@ function aramaSonucKart(u) {
         alt="${u.isim}"
         loading="lazy"
         decoding="async"
-        onerror="this.src='./assets/images/products/default.webp';"
-        style="width:52px;height:52px;object-fit:cover;border-radius:8px;margin-right:12px;flex-shrink:0">
+onerror="this.onerror=null;this.src='./assets/images/logo/gorsel-yok.png';"
+style="width:52px;height:52px;object-fit:cover;border-radius:8px;margin-right:12px;flex-shrink:0">
 
     <div class="categoryInfo">
         <div class="categoryTitle">${u.isim}</div>
