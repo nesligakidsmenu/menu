@@ -1472,10 +1472,13 @@
       "Soğuk süt",
       "çikolata sosu",
       "krem şanti",
-      "buz"
+      "buz / Porsiyon: 230 ml süt",
+      "30 g çikolata sosu",
+      "20 g krem şanti",
+      "buz."
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
