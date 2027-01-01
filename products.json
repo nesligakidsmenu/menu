@@ -693,11 +693,8 @@
     "aciklama": "Yoğun çikolata sosu, taze espresso ve buz kristallerinin kremsi frappe kıvamında buluşması.",
     "kalori": 347,
     "icerik": [
-      "Frappe tozu",
-      "soğuk süt",
-      "espresso",
-      "çikolata sosu",
-      "buz\n / Porsiyon: 400cc"
+      "Frappe tozu, soğuk süt, espresso, çikolata sosu, buz",
+      "**Porsiyon**: 400ml"
     ],
     "alerjen": [
       "SÜT"
