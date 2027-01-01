@@ -475,10 +475,8 @@
     "aciklama": "Zarif vanilya notaları, soğuk süt ve yoğun espressonun buzlu ve yumuşak içimli uyumu.",
     "kalori": 209,
     "icerik": [
-      "Espresso",
-      "soğuk süt",
-      "vanilya şurubu",
-      "buz\nPorsiyon: 400cc"
+      "Espresso, soğuk süt, vanilya şurubu, buz",
+      "**Porsiyon**: 400ml"
     ],
     "alerjen": [
       "SÜT"
