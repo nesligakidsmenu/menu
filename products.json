@@ -2618,16 +2618,11 @@
     "aciklama": "Her gün taze malzemelerle özenle pişirilen, sıcacık ve şifa dolu geleneksel ev yapımı anne çorbası.",
     "kalori": 210,
     "icerik": [
-      "Günün çorba malzemeleri (bakliyat/sebze)",
-      "su",
-      "bitkisel yağ/tereyağı",
-      "buğday unu",
-      "tuz",
-      "baharatlar / Porsiyon: 250gr"
+      "Günün çorba malzemeleri (bakliyat/sebze), su, bitkisel yağ/tereyağı, buğday unu, tuz, baharatlar",
+      "**Porsiyon**: 250 g"
     ],
     "alerjen": [
-      "Gluten (Buğday)",
-      "Süt"
+      "Gluten (Buğday), Süt"
     ],
     "kafein": false,
     "vejetaryen": false,
