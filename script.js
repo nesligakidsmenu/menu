@@ -145,7 +145,8 @@ function dinamikAnaKategorileriGoster(kategoriler, urunler) {
         "caylar": "./assets/category-banners/caylar.webp",
         "sicak-icecekler": "./assets/category-banners/sicak-icecekler.webp",
         "soguk-special": "./assets/category-banners/soguk-special-icecekler.webp",
-        "cocuk": "./assets/category-banners/cocuklar-icin.webp"
+        "cocuk": "./assets/category-banners/cocuklar-icin.webp",
+        "oyun-alani": "./assets/category-banners/oyun-alani.webp"
     };
 
     const mevcutKartlar = new Map(
