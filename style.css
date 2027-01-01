@@ -719,6 +719,9 @@ mark{
 
     margin-bottom:16px;
 
+    /* Yönetim panelinde girilen satır sonlarını menüde koru. */
+    white-space:pre-line;
+
 }
 
 
