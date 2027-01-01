@@ -1639,10 +1639,14 @@
       "beyaz çikolata sosu",
       "mango püresi",
       "krem şanti",
-      "buz"
+      "buz / Porsiyon: 220 ml süt",
+      "25 g beyaz çikolata sosu",
+      "35 g mango püresi",
+      "20 g krem şanti",
+      "buz."
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
