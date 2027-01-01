@@ -1553,10 +1553,13 @@
       "Soğuk süt",
       "karamel sos",
       "krem şanti",
-      "buz"
+      "buz / Porsiyon: 230 ml süt",
+      "25 g karamel sos",
+      "20 g krem şanti",
+      "buz."
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
