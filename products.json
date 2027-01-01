@@ -957,15 +957,11 @@
     "aciklama": "Zengin çikolata sosu ve kavrulmuş fındık aromasının kremsi sütle buluştuğu yoğun ve buzlu keyif.",
     "kalori": 442,
     "icerik": [
-      "Soğuk süt",
-      "frappe tozu",
-      "çikolata sosu",
-      "kavrulmuş fındık şurubu",
-      "buz\n / Porsiyon: 400cc"
+      "Soğuk süt, frappe tozu, çikolata sosu, kavrulmuş fındık şurubu, buz.",
+      "**Porsiyon**: 400ml"
     ],
     "alerjen": [
-      "Süt",
-      "Sert kabuklu meyveler (Fındık)"
+      "Süt, Sert kabuklu meyveler (Fındık)"
     ],
     "kafein": false,
     "vejetaryen": true,
