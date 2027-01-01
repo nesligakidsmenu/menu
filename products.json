@@ -1304,31 +1304,12 @@
     "aciklama": "Özel yapım sulu dana burger köftesi, eritilmiş cheddar peyniri, imza burger sosu, çıtır patates kızartması ve seçeceğiniz soğuk gazlı içecekle tam doyurucu menü.",
     "kalori": 1030,
     "icerik": [
-      "Dana kıyma",
-      "burger ekmeği (buğday unu",
-      "maya",
-      "susam)",
-      "cheddar peyniri",
-      "burger sosu (bitkisel yağ",
-      "yumurta sarısı",
-      "hardal",
-      "domates salçası",
-      "baharatlar)",
-      "domates",
-      "marul",
-      "turşu",
-      "patates",
-      "bitkisel kızartma yağı",
-      "tuz",
-      "gazlı içecek / Porsiyon: 1 adet burger (90gr çiğ dana köfte)",
-      "150 gr patates kızartması ve 1 adet içecek."
+      "Dana kıyma, burger ekmeği (buğday unu maya susam), cheddar peyniri, burger sosu (bitkisel yağ, yumurta sarısı, hardal, domates salçası",
+      "baharatlar), domates, marul, turşu, patates, bitkisel kızartma yağı, tuz, gazlı içecek / **Porsiyon**: 1 adet burger (90gr çiğ dana köfte)",
+      "150 gr patates kızartması ve 1 adet 330ml  içecek."
     ],
     "alerjen": [
-      "Gluten (Buğday)",
-      "Süt",
-      "Susam",
-      "Yumurta",
-      "Hardal"
+      "Gluten (Buğday), Süt, Susam, Yumurta, Hardal"
     ],
     "kafein": false,
     "vejetaryen": false,
