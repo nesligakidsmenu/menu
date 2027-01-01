@@ -1260,19 +1260,11 @@
     "aciklama": "Dışı incecik çıtır kabuklu, içi yoğun Belçika çikolatasıyla nemli ve akışkan dokulu otantik Amerikan lezzeti.",
     "kalori": 698,
     "icerik": [
-      "Bitter çikolata",
-      "sütlü çikolata",
-      "tereyağı",
-      "yumurta",
-      "şeker",
-      "buğday unu",
-      "kakao / Porsiyon: 120gr"
+      "Bitter çikolata, sütlü çikolata, tereyağı, yumurta, şeker, buğday unu, kakao",
+      "**Porsiyon**: 120gr"
     ],
     "alerjen": [
-      "Gluten (Buğday)",
-      "Yumurta",
-      "Süt",
-      "Soya"
+      "Gluten (Buğday), Yumurta, Süt, Soya"
     ],
     "kafein": true,
     "vejetaryen": true,
