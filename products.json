@@ -3254,17 +3254,11 @@
     "aciklama": "Kakaolu krema ile harmanlanmış çıtır bisküvi parçalarının dilimlenmiş nostaljik ve yoğun lezzeti.",
     "kalori": 430,
     "icerik": [
-      "Buğday unu",
-      "tereyağı",
-      "süt",
-      "şeker",
-      "kakao",
-      "bitter çikolata / Porsiyon: 130gr"
+      "Buğday unu, tereyağı, süt, şeker, kakao, bitter çikolata",
+      "**Porsiyon**: 130gr"
     ],
     "alerjen": [
-      "Gluten (Buğday)",
-      "Süt",
-      "Soya"
+      "Gluten (Buğday), Süt, Soya"
     ],
     "kafein": false,
     "vejetaryen": true,
