@@ -358,7 +358,7 @@ class="urunResmi"
 
                 <h4>İçindekiler</h4>
 
-                <p>${u.icerik.join(", ")}</p>
+                <p>${u.icerik.join("\n")}</p>
 
                 ${
                     u.alerjen && u.alerjen.length
