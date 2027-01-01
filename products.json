@@ -3309,10 +3309,11 @@
     "icerik": [
       "Ilık süt",
       "süt köpüğü",
-      "kakao"
+      "kakao / Porsiyon: 150 ml süt",
+      "süt köpüğü ve 2 g kakao."
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
