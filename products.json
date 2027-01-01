@@ -1110,11 +1110,8 @@
     "aciklama": "Vanilya aromalı soğuk süt ve buz üzerine dökülen taze espresso ile karamel sosun katmanlı uyumu.",
     "kalori": 244,
     "icerik": [
-      "Espresso",
-      "soğuk süt",
-      "vanilya şurubu",
-      "karamel sos",
-      "buz\nPorsiyon: 400cc"
+      "Espresso, soğuk süt, vanilya şurubu, karamel sos, buz",
+      "**Porsiyon**: 400ml"
     ],
     "alerjen": [
       "SÜT"
