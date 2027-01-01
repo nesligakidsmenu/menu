@@ -828,14 +828,11 @@
     "aciklama": "Kavrulmuş fındık ve karamelin zengin notalarını ipeksi süt ve espressoyla buluşturan özel imza lezzet.",
     "kalori": 215,
     "icerik": [
-      "Espresso",
-      "buharla ısıtılmış süt",
-      "kavrulmuş fındık şurubu",
-      "karamel sos\nPorsiyon: 330cc"
+      "Espresso, buharla ısıtılmış süt, kavrulmuş fındık şurubu, karamel sos",
+      "**Porsiyon**: 330ml"
     ],
     "alerjen": [
-      "SÜT",
-      "SERT KABUKLU MEYVELER (FINDIK)"
+      "SÜT, SERT KABUKLU MEYVELER (FINDIK)"
     ],
     "kafein": true,
     "vejetaryen": true,
