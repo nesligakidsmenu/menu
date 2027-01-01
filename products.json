@@ -2928,10 +2928,8 @@
     "aciklama": "Kahve içermeyen; minik misafirlerimiz için özel olarak ılıklaştırılmış, yoğun süt köpüğü ve hafif kakao dokunuşlu klasik lezzet.",
     "kalori": 135,
     "icerik": [
-      "Ilık süt",
-      "süt köpüğü",
-      "kakao / Porsiyon: 150 ml süt",
-      "süt köpüğü ve 2 g kakao."
+      "Ilık süt, süt köpüğü, kakao.",
+      "**Porsiyon**: 150 ml süt, süt köpüğü ve 2 g kakao."
     ],
     "alerjen": [
       "SÜT"
