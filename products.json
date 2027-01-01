@@ -2027,14 +2027,11 @@
     "aciklama": "Kavrulmuş fındık aroması ve kremsi soğuk sütün buzla harmanlandığı yoğun aromatik lezzet.",
     "kalori": 352,
     "icerik": [
-      "Soğuk süt",
-      "frappe tozu",
-      "kavrulmuş fındık şurubu",
-      "buz\n / Porsiyon: 400cc"
+      "Soğuk süt, frappe tozu, kavrulmuş fındık şurubu, buz.",
+      "**Porsiyon**: 400ml"
     ],
     "alerjen": [
-      "Süt",
-      "Sert kabuklu meyveler (Fındık)"
+      "Süt, Sert kabuklu meyveler (Fındık)"
     ],
     "kafein": false,
     "vejetaryen": true,
