@@ -2918,31 +2918,6 @@
     "aktif": true
   },
   {
-    "id": 57,
-    "order": 149,
-    "anaKategori": "cocuk",
-    "altKategori": "cocuk-menuleri",
-    "isim": "Mini Tost",
-    "fiyat": 220,
-    "resim": "mini-tost.webp",
-    "aciklama": "Tost ekmeği arasında bolca eritilmiş taze kaşar peyniriyle hazırlanan, minik misafirlerimize özel sıcak ve çıtır lezzet.",
-    "kalori": 280,
-    "icerik": [
-      "Tost ekmeği (buğday unu",
-      "maya)",
-      "kaşar peyniri",
-      "bitkisel margarin"
-    ],
-    "alerjen": [
-      "Gluten (Buğday)",
-      "Süt"
-    ],
-    "kafein": false,
-    "vejetaryen": true,
-    "onerilen": false,
-    "aktif": false
-  },
-  {
     "id": 58,
     "order": 150,
     "anaKategori": "cocuk",
