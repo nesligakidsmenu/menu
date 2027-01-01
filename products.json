@@ -3104,10 +3104,8 @@
     "aciklama": "Farklı meyve seçenekleriyle soğuk servis edilen ferahlatıcı ve tatlı meyve suyu çeşitleri.\n(Tropicana meyve suyu çeşitleri. \nKarışık, Vişne, Şeftali)",
     "kalori": 125,
     "icerik": [
-      "Su",
-      "meyve püresi/konsantresi",
-      "şeker",
-      "asitlik düzenleyici (sitrik asit) / Porsiyon: 330cc"
+      "Su, meyve püresi/konsantresi, şeker, asitlik düzenleyici (sitrik asit).",
+      "**Porsiyon**: 330ml"
     ],
     "alerjen": [
       "Alerjen içermez."
