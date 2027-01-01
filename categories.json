@@ -85,7 +85,15 @@
   {
     "id": "oyun-alani",
     "name": "Oyun Alanı",
-    "subCategories": [],
-    "image": "assets/images/products/kategori-oyun-alani.webp"
+    "subCategories": [
+      "oyun-alani-ucreti"
+    ],
+    "image": "assets/images/products/kategori-oyun-alani.webp",
+    "subCategoryNames": {
+      "oyun-alani-ucreti": "Oyun Alanı Ücreti"
+    },
+    "subCategoryImages": {
+      "oyun-alani-ucreti": "assets/images/products/alt-kategori-oyun-alani-oyun-alani-ucreti.webp"
+    }
   }
 ]
