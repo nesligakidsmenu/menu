@@ -401,12 +401,11 @@
     "aciklama": "Buharla ısıtılmış taze sütün kavrulmuş fındık aromasıyla zenginleştiği sıcak ve besleyici içecek.",
     "kalori": 171,
     "icerik": [
-      "Sıcak süt",
-      "kavrulmuş fındık şurubu / Porsiyon: 330cc"
+      "Sıcak süt, kavrulmuş fındık şurubu.",
+      "**Porsiyon**: 330ml"
     ],
     "alerjen": [
-      "Süt",
-      "Sert kabuklu meyveler (Fındık)"
+      "Süt, Sert kabuklu meyveler (Fındık)"
     ],
     "kafein": false,
     "vejetaryen": true,
