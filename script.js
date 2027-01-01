@@ -341,7 +341,7 @@ class="urunResmi"
         : ""}
 
     <div class="temelRozetler">
-        <span class="badge">🔥 ${u.kalori} kcal</span>
+        ${kategori !== "oyun-alani" ? `<span class="badge">🔥 ${u.kalori ?? 0} kcal</span>` : ""}
 
         ${u.vejetaryen
             ? `<span class="badge">🌱 Vejetaryen</span>`
