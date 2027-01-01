@@ -1044,10 +1044,8 @@
     "aciklama": "Yoğun çikolata sosu, soğuk süt ve taze espressonun buzla harmanlandığı serinletici klasik.",
     "kalori": 249,
     "icerik": [
-      "Espresso",
-      "soğuk süt",
-      "çikolata sosu",
-      "buz\nPorsiyon: 400cc"
+      "Espresso, soğuk süt, çikolata sosu, buz",
+      "**Porsiyon**: 400ml"
     ],
     "alerjen": [
       "SÜT"
