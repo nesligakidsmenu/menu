@@ -1445,10 +1445,13 @@
       "Soğuk süt",
       "çilek püresi",
       "krem şanti",
-      "buz"
+      "buz / Porsiyon: 230 ml süt",
+      "30 g çilek püresi",
+      "20 g krem şanti",
+      "buz."
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
