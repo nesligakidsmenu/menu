@@ -1216,21 +1216,11 @@
     "aciklama": "Dışı hafif pişmiş kek dokusunda, içi sıcak ve akışkan bitter çikolatalı enfes tatlı keyfi. 1 top vanilyalı dondurma ile servis edilir.",
     "kalori": 540,
     "icerik": [
-      "Yumurta",
-      "bitter çikolata",
-      "şeker",
-      "bitkisel yağ",
-      "kakao",
-      "buğday unu",
-      "tereyağı",
-      "tuz",
-      "vanilyalı dondurma. / Porsiyon: 120gr"
+      "Yumurta, bitter çikolata, şeker, bitkisel yağ, kakao, buğday unu, tereyağı, tuz, vanilyalı dondurma.",
+      "**Porsiyon**: 120gr"
     ],
     "alerjen": [
-      "Gluten (Buğday)",
-      "Yumurta",
-      "Süt",
-      "Soya"
+      "Gluten (Buğday), Yumurta, Süt, Soya"
     ],
     "kafein": false,
     "vejetaryen": true,
