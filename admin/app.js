@@ -4,7 +4,7 @@
     "use strict";
     console.log("APP JS YENI SURUM CALISTI");
 
-    const DEFAULT_IMAGE = "../assets/images/products/no-image.webp";
+    const DEFAULT_IMAGE = "../assets/images/logo/gorsel-yok.png";
     const state = {
         products: [],
         filteredProducts: [],
