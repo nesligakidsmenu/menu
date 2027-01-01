@@ -96,10 +96,8 @@
     "aciklama": "Buz ve soğuk süt üzerinde yoğun soğuk süt köpüğüyle hazırlanan ferahlatıcı klasik.",
     "kalori": 115,
     "icerik": [
-      "Espresso",
-      "soğuk süt",
-      "soğuk süt köpüğü",
-      "buz\nPorsiyon: 400cc"
+      "Espresso, soğuk süt, soğuk süt köpüğü, buz",
+      "**Porsiyon**: 400ml"
     ],
     "alerjen": [
       "SÜT"
