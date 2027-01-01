@@ -1609,10 +1609,15 @@
       "çilek püresi",
       "krem şanti",
       "renkli şekerleme",
-      "buz"
+      "buz / Porsiyon: 220 ml süt",
+      "25 g beyaz çikolata sosu",
+      "25 g çilek püresi",
+      "20 g krem şanti",
+      "5 g renkli şekerleme",
+      "buz."
     ],
     "alerjen": [
-      "Süt"
+      "SÜT"
     ],
     "kafein": false,
     "vejetaryen": true,
