@@ -3170,7 +3170,8 @@
     "aciklama": "Tek kullanımlık kapalı ambalajında doğal kaynak suyu (200 cc)",
     "kalori": 0,
     "icerik": [
-      "Doğal kaynak suyu / Porsiyon: 200cc"
+      "Doğal kaynak suyu.",
+      "**Porsiyon**: 200ml"
     ],
     "alerjen": [
       "Alerjen içermez"
