@@ -359,6 +359,7 @@ class="urunResmi"
 </div>
 
 
+        ${kategori !== "oyun-alani" ? `
         <div class="urunAccordion">
 
             <button class="accordionBtn">
@@ -384,6 +385,7 @@ class="urunResmi"
             </div>
 
         </div>
+        ` : ""}
 
     </div>
 
