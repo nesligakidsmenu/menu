@@ -1000,10 +1000,8 @@
     "aciklama": "Tatlı karamel şurubu, soğuk süt ve taze çekilmiş espressonun buz küpleriyle serinleten buluşması.",
     "kalori": 188,
     "icerik": [
-      "Espresso",
-      "soğuk süt",
-      "karamel şurubu",
-      "buz\nPorsiyon: 400cc"
+      "Espresso, soğuk süt, karamel şurubu, buz",
+      "**Porsiyon**: 400ml"
     ],
     "alerjen": [
       "SÜT"
