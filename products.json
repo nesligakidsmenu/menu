@@ -3298,19 +3298,11 @@
     "aciklama": "Yumuşacık dokusu ve renkli çikolata kaplamasıyla kahve yanına eşlik eden eğlenceli atıştırmalık.",
     "kalori": 290,
     "icerik": [
-      "Buğday unu",
-      "şeker",
-      "bitkisel yağ",
-      "süt",
-      "yumurta",
-      "maya",
-      "çikolata kaplama / Porsiyon: 1 adet (70-80gr)"
+      "Buğday unu, şeker, bitkisel yağ, süt, yumurta, maya, çikolata kaplama",
+      "**Porsiyon**: 1 adet (70-80gr)"
     ],
     "alerjen": [
-      "Gluten (Buğday)",
-      "Süt",
-      "Yumurta",
-      "Soya"
+      "Gluten (Buğday), Süt, Yumurta, Soya"
     ],
     "kafein": false,
     "vejetaryen": true,
