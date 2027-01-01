@@ -872,9 +872,8 @@
     "aciklama": "Yoğun çikolata sosu, taze espresso ve kadifemsi sütün birleştiği sıcak ve çikolata tutkunlarına özel klasik.",
     "kalori": 225,
     "icerik": [
-      "Espresso",
-      "buharla ısıtılmış süt",
-      "çikolata sosu\nPorsiyon: 330cc"
+      "Espresso, buharla ısıtılmış süt, çikolata sosu",
+      "**Porsiyon**: 330ml"
     ],
     "alerjen": [
       "SÜT"
