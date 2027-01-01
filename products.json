@@ -3092,18 +3092,11 @@
     "aciklama": "Çıtır bisküvi tabanı üzerinde ipeksi labne kreması ve ferah meyve sosuyla dengelenmiş klasik tatlı.",
     "kalori": 410,
     "icerik": [
-      "Krem peynir",
-      "süt kreması",
-      "buğday unu",
-      "tereyağı",
-      "şeker",
-      "yumurta",
-      "meyve sosu / Porsiyon: 140gr"
+      "Krem peynir, süt kreması, buğday unu, tereyağı, şeker, yumurta, meyve sosu",
+      "**Porsiyon**: 140gr"
     ],
     "alerjen": [
-      "Gluten (Buğday)",
-      "Süt",
-      "Yumurta"
+      "Gluten (Buğday), Süt, Yumurta"
     ],
     "kafein": false,
     "vejetaryen": true,
