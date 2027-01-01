@@ -100,8 +100,12 @@ const ALT_KATEGORILER = {
 "cocuk-icecekleri": {
     ad: "Çocuk İçecekleri",
     ikon: "assets/subcategory-banners/cocuk-icecekleri.webp"
-}
+},
 
+"oyun-alani-ucreti": {
+    ad: "Oyun Alanı Ücreti",
+    ikon: "assets/subcategory-banners/oyun-alani-ucreti.webp"
+}
 };
 
 function urunleriSirala(urunler) {
