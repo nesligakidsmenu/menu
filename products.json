@@ -2776,13 +2776,11 @@
     "kalori": 380,
     "icerik": [
       "Makarna (durum buğdayı irmiği",
-      "su)",
-      "tereyağı/bitkisel yağ",
-      "tuz / Porsiyon: 200 g"
+      "su), tereyağı/bitkisel yağ, tuz.",
+      "**Porsiyon**: 200 g"
     ],
     "alerjen": [
-      "Gluten (Buğday)",
-      "Süt"
+      "Gluten (Buğday), Süt"
     ],
     "kafein": false,
     "vejetaryen": true,
