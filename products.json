@@ -1282,17 +1282,11 @@
     "aciklama": "Karamelize dış yüzeyi ve akışkan, kremsi iç dokusuyla meşhur yanık Bask cheesecake lezzeti.",
     "kalori": 460,
     "icerik": [
-      "Taze krem peynir",
-      "süt kreması",
-      "yumurta",
-      "şeker",
-      "buğday unu",
-      "vanilya / Porsiyon: 150gr"
+      "Taze krem peynir, süt kreması, yumurta, şeker, buğday unu, vanilya",
+      "**Porsiyon**: 150gr"
     ],
     "alerjen": [
-      "Süt",
-      "Yumurta",
-      "Gluten (Buğday)"
+      "Süt, Yumurta, Gluten (Buğday)"
     ],
     "kafein": false,
     "vejetaryen": true,
