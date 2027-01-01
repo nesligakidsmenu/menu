@@ -2831,20 +2831,11 @@
     "aciklama": "Özel baharatlı çıtır kaplamasıyla dışı altın sarısı, içi yumuşacık tavuk dilimleri; yanında patates kızartması ve özel sos eşliğinde.",
     "kalori": 680,
     "icerik": [
-      "Tavuk göğsü",
-      "buğday unu",
-      "mısır gevreği/galeta unu",
-      "yumurta",
-      "süt",
-      "patates",
-      "bitkisel kızartma yağı",
-      "tuz",
-      "baharatlar / Porsiyon: 175 g çiğ tavuk eti ve 175 g patates kızartması."
+      "Tavuk göğsü, buğday unu, mısır gevreği/galeta unu, yumurta, süt, patates, bitkisel kızartma yağı, tuz, baharatlar",
+      "**Porsiyon**: 175 g çiğ tavuk eti ve 175 g patates kızartması."
     ],
     "alerjen": [
-      "Gluten (Buğday)",
-      "Yumurta",
-      "Süt"
+      "Gluten (Buğday), Yumurta, Süt"
     ],
     "kafein": false,
     "vejetaryen": false,
