@@ -916,14 +916,11 @@
     "aciklama": "Zengin çikolata sosu ve kavrulmuş fındık aromasının espresso ile bütünleştiği doyurucu ve sıcak keyif.",
     "kalori": 255,
     "icerik": [
-      "Espresso",
-      "buharla ısıtılmış süt",
-      "çikolata sosu",
-      "kavrulmuş fındık şurubu\nPorsiyon: 330cc"
+      "Espresso, buharla ısıtılmış süt, çikolata sosu, kavrulmuş fındık şurubu",
+      "**Porsiyon**: 330ml"
     ],
     "alerjen": [
-      "SÜT",
-      "SERT KABUKLU MEYVELER (FINDIK)"
+      "SÜT, SERT KABUKLU MEYVELER (FINDIK)"
     ],
     "kafein": true,
     "vejetaryen": true,
