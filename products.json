@@ -3276,19 +3276,11 @@
     "aciklama": "Karamelize kavrulmuş tel kadayıf ve ceviz parçacıkları arasında kadifemsi sütlü muhallebi lezzeti.",
     "kalori": 440,
     "icerik": [
-      "Süt",
-      "şeker",
-      "buğday unu",
-      "buğday nişastası",
-      "tereyağı",
-      "tel kadayıf",
-      "ceviz içi",
-      "süt kreması / Porsiyon: 180gr"
+      "Süt, şeker, buğday unu, buğday nişastası,, tereyağı, tel kadayıf, ceviz içi, süt kreması",
+      "**Porsiyon**: 180gr"
     ],
     "alerjen": [
-      "Süt",
-      "Gluten (Buğday)",
-      "Sert kabuklu meyveler (Ceviz)"
+      "Süt, Gluten (Buğday), Sert kabuklu meyveler (Ceviz)"
     ],
     "kafein": false,
     "vejetaryen": true,
