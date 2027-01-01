@@ -247,13 +247,11 @@
     "aciklama": "Zengin sıcak çikolata ve kavrulmuş fındık aromasının kadifemsi sütte birleştiği doyurucu ve sıcak keyif.",
     "kalori": 268,
     "icerik": [
-      "Sıcak süt",
-      "sıcak çikolata tozu",
-      "kavrulmuş fındık şurubu / Porsiyon: 330cc"
+      "Sıcak süt, sıcak çikolata tozu, kavrulmuş fındık şurubu.",
+      "**Porsiyon**: 330ml"
     ],
     "alerjen": [
-      "Süt",
-      "Sert kabuklu meyveler (Fındık)"
+      "Süt, Sert kabuklu meyveler (Fındık)"
     ],
     "kafein": false,
     "vejetaryen": true,
