@@ -122,7 +122,8 @@
     "icerik": [
       "Espresso",
       "soğuk su",
-      "buz\nPorsiyon: 400cc"
+      "buz",
+      "**Porsiyon**: 400cc"
     ],
     "alerjen": [
       "Alerjen içermez."
