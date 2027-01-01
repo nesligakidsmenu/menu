@@ -595,9 +595,8 @@
     "aciklama": "Taze çekilmiş espresso üzerine yoğun kadifemsi süt köpüğü.",
     "kalori": 95,
     "icerik": [
-      "Espresso",
-      "buharla ısıtılmış süt",
-      "süt köpüğü\nPorsiyon: 250cc"
+      "Espresso, buharla ısıtılmış süt, süt köpüğü",
+      "**Porsiyon**: 250ml"
     ],
     "alerjen": [
       "SÜT"
