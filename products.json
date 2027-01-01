@@ -790,32 +790,8 @@
     "aktif": true
   },
   {
-    "id": "018a4dee-6ffb-4a49-b7c9-e556779199c7",
-    "order": 39,
-    "anaKategori": "kahveler",
-    "altKategori": "sutlu",
-    "isim": "Caramel Macchiato",
-    "fiyat": 260,
-    "resim": "",
-    "aciklama": "Vanilya aromalı kadifemsi süt üzerine dökülen taze espresso ve altın rengi karamel sosun katmanlı uyumu.",
-    "kalori": 220,
-    "icerik": [
-      "Espresso",
-      "buharla ısıtılmış süt",
-      "vanilya şurubu",
-      "karamel sos\nPorsiyon: 330cc"
-    ],
-    "alerjen": [
-      "SÜT"
-    ],
-    "kafein": true,
-    "vejetaryen": true,
-    "onerilen": false,
-    "aktif": true
-  },
-  {
     "id": 8,
-    "order": 40,
+    "order": 39,
     "anaKategori": "kahveler",
     "altKategori": "sutlu",
     "isim": "Vanilla Latte",
@@ -838,7 +814,7 @@
   },
   {
     "id": 9,
-    "order": 41,
+    "order": 40,
     "anaKategori": "kahveler",
     "altKategori": "sutlu",
     "isim": "Strawberry Latte",
@@ -861,7 +837,7 @@
   },
   {
     "id": "2114879c-a075-4cc6-ae1e-a52574cbda6e",
-    "order": 42,
+    "order": 41,
     "anaKategori": "kahveler",
     "altKategori": "sutlu",
     "isim": "Caramel & Hazelnut Latte",
@@ -878,6 +854,30 @@
     "alerjen": [
       "SÜT",
       "SERT KABUKLU MEYVELER (FINDIK)"
+    ],
+    "kafein": true,
+    "vejetaryen": true,
+    "onerilen": false,
+    "aktif": true
+  },
+  {
+    "id": "018a4dee-6ffb-4a49-b7c9-e556779199c7",
+    "order": 42,
+    "anaKategori": "kahveler",
+    "altKategori": "sutlu",
+    "isim": "Caramel Macchiato",
+    "fiyat": 260,
+    "resim": "",
+    "aciklama": "Vanilya aromalı kadifemsi süt üzerine dökülen taze espresso ve altın rengi karamel sosun katmanlı uyumu.",
+    "kalori": 220,
+    "icerik": [
+      "Espresso",
+      "buharla ısıtılmış süt",
+      "vanilya şurubu",
+      "karamel sos\nPorsiyon: 330cc"
+    ],
+    "alerjen": [
+      "SÜT"
     ],
     "kafein": true,
     "vejetaryen": true,
