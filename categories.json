@@ -26,11 +26,11 @@
       "gunluk-lezzetler",
       "ilaveler"
     ],
-    "subCategoryNames": {
-      "atistirmaliklar": "atistirmaliklar"
-    },
     "subCategoryImages": {
       "atistirmaliklar": "assets/images/products/alt-kategori-yiyecekler-atistirmaliklar.webp"
+    },
+    "subCategoryNames": {
+      "atistirmaliklar": "atistirmaliklar"
     }
   },
   {
@@ -81,5 +81,11 @@
       "cay",
       "meyve-cayi"
     ]
+  },
+  {
+    "id": "oyun-alani",
+    "name": "Oyun Alanı",
+    "subCategories": [],
+    "image": "assets/images/products/kategori-oyun-alani.webp"
   }
 ]
