@@ -365,7 +365,7 @@
         elements.price.value = product.fiyat ?? "";
         elements.description.value = product.aciklama || "";
         elements.calories.value = product.kalori ?? "";
-        elements.ingredients.value = Array.isArray(product.icerik) ? product.icerik.join(", ") : "";
+        elements.ingredients.value = Array.isArray(product.icerik) ? product.icerik.join("\n") : "";
         elements.allergens.value = Array.isArray(product.alerjen) ? product.alerjen.join(", ") : "";
         elements.caffeine.checked = Boolean(product.kafein);
         elements.vegetarian.checked = Boolean(product.vejetaryen);
@@ -1214,7 +1214,7 @@
 
     function commaSeparatedValues(value) {
         return String(value || "")
-            .split(",")
+            .split(/[\r\n,]+/)
             .map((item) => item.trim())
             .filter(Boolean);
     }
