@@ -1088,10 +1088,8 @@
     "aciklama": "Beyaz çikolatanın kremsi tatlılığı ve yoğun espressonun soğuk süt ve buzla buluştuğu özel lezzet.",
     "kalori": 251,
     "icerik": [
-      "Espresso",
-      "soğuk süt",
-      "beyaz çikolata sosu",
-      "buz\nPorsiyon: 400cc"
+      "Espresso, soğuk süt, beyaz çikolata sosu, buz",
+      "**Porsiyon**: 400ml"
     ],
     "alerjen": [
       "SÜT"
