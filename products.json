@@ -2853,24 +2853,13 @@
     "aciklama": "Çıtır tavuk parçaları, altın sarısı patates kızartması, çıtır soğan halkaları ve nuggetların özel soslarla buluştuğu sıcak seçki.",
     "kalori": 640,
     "icerik": [
-      "Tavuk göğsü",
-      "tavuk nugget",
-      "soğan halkası",
-      "patates",
-      "buğday unu",
-      "mısır gevreği/galeta unu",
-      "yumurta",
-      "süt",
-      "bitkisel kızartma yağı",
-      "tuz",
-      "baharatlar / Porsiyon: 5 adet nugget",
+      "Tavuk göğsü, tavuk nugget, soğan halkası, patates, buğday unu, mısır gevreği/galeta unu, yumurta, süt, bitkisel kızartma yağı, tuz, baharatlar",
+      "**Porsiyon**: 5 adet nugget",
       "çıtır tavuk (120 g)",
       "5 adet soğan halkası ve patates kızartması (175 g)."
     ],
     "alerjen": [
-      "Gluten (Buğday)",
-      "Yumurta",
-      "Süt"
+      "Gluten (Buğday), Yumurta, Süt"
     ],
     "kafein": false,
     "vejetaryen": false,
