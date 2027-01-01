@@ -3281,7 +3281,8 @@
     "aciklama": "İdeal sıcaklıkta buharla ısıtılmış, kremsi köpüklü taze günlük süt.",
     "kalori": 124,
     "icerik": [
-      "Sıcak süt / Porsiyon: 330cc"
+      "Sıcak süt.",
+      "**Porsiyon**: 330ml"
     ],
     "alerjen": [
       "SÜT"
