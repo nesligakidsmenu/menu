@@ -184,14 +184,11 @@
     "aciklama": "Kavrulmuş fındık aroması, soğuk süt ve taze espressonun buzla buluştuğu ferah lezzet.",
     "kalori": 204,
     "icerik": [
-      "Espresso",
-      "soğuk süt",
-      "kavrulmuş fındık şurubu",
-      "buz\nPorsiyon: 400cc"
+      "Espresso, soğuk süt, kavrulmuş fındık şurubu, buz",
+      "**Porsiyon**: 400ml"
     ],
     "alerjen": [
-      "SÜT",
-      "SERT KABUKLU MEYVELER (FINDIK)"
+      "SÜT, SERT KABUKLU MEYVELER (FINDIK)"
     ],
     "kafein": true,
     "vejetaryen": true,
