@@ -1022,10 +1022,8 @@
     "aciklama": "Ferah çilek notaları, kremsi soğuk süt ve espressonun buzlu ve meyvemsi yorumu.",
     "kalori": 187,
     "icerik": [
-      "Espresso",
-      "soğuk süt",
-      "çilek şurubu",
-      "buz\nPorsiyon: 400cc"
+      "Espresso, soğuk süt, çilek şurubu, buz",
+      "**Porsiyon**: 400ml"
     ],
     "alerjen": [
       "SÜT"
