@@ -1565,7 +1565,7 @@
     ],
     "kafein": true,
     "vejetaryen": true,
-    "onerilen": true,
+    "onerilen": false,
     "aktif": true
   },
   {
